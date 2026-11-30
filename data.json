@@ -1,6 +1,491 @@
 {
-  "generated_at": "2026-11-29T16:56:41.176895+00:00",
+  "generated_at": "2026-11-30T21:25:19.491570+00:00",
   "days": [
+    {
+      "date": "2026-11-30",
+      "articles": [
+        {
+          "id": "30b32b8b68d3",
+          "title": "Carole Samaha on the Art of Breaking Free From Her Own Legacy",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/carole-samaha-billboard-arabia-1236391241/",
+          "category": "musique",
+          "published_at": "2026-11-30T21:15:25+00:00",
+          "summary": "The Lebanese star talks about going from Rahbani musicals to Arab pop, fighting to own her masters and writing every song on her next album.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "98be4284289e",
+          "title": "Amazon Just Marked Down the Apple AirPods Max 2 Headphones to Their Lowest Price Ever",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/apple-airpods-max-2-cyber-monday-2026-deals-buy-shop-online-1236391081/",
+          "category": "ia",
+          "published_at": "2026-11-30T21:05:22+00:00",
+          "summary": "For Cyber Monday, the latest premium noise-canceling wireless headphones from Apple are on sale for nearly 30% off for a limited time.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f1b1b3b81f4f",
+          "title": "Hearts2Hearts Explain Why It’s Important For Them to Communicate With Their Fans In Japan & The U.S. | MAMA Awards 2026",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/hearts2hearts-on-why-its-important-for-them-to-communicate/",
+          "category": "musique",
+          "published_at": "2026-11-30T20:39:48+00:00",
+          "summary": "Hearts2Hearts caught up with Billboard’s Tetris Kelly on the red carpet at the MAMA Awards 2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b830577910fd",
+          "title": "Sexyy Red’s Management Settles Security Guard Pay Lawsuit for $86,000",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/sexyy-red-management-settles-security-pay-lawsuit/",
+          "category": "musique",
+          "published_at": "2026-11-30T20:14:12+00:00",
+          "summary": "Label/management firm Rebel Music hopes to get the money back eventually through separate legal proceedings. The rapper is not personally on the hook.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "407cc9748cd8",
+          "title": "Paul McGuinness, Former U2 Manager, Dies at 75",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/paul-mcguinness-u2-dead-at-75/",
+          "category": "musique",
+          "published_at": "2026-11-30T20:09:05+00:00",
+          "summary": "McGuinness helped U2 grow from Dublin pubs to a worldwide phenomenon, attending nearly all of their live shows throughout his 35-plus years as manager.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "09fc76849088",
+          "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ No. 1 as Holiday 100 Jingles Back for 2026 Season",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/mariah-carey-christmas-holiday-100-first-week-2026-1236391035/",
+          "category": "ia",
+          "published_at": "2026-11-30T20:00:35+00:00",
+          "summary": "The classic has led the chart for all but eight weeks since the list launched in 2011.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7d8ef7c01aa7",
+          "title": "‘Flower in a Hurricane’ From ‘GTA VI’ & Wham!’s ‘Last Christmas’ Top Billboard Global Charts",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/wham-flower-hurricane-grand-theft-auto-vi-global-charts-1236390912/",
+          "category": "musique",
+          "published_at": "2026-11-30T19:57:12+00:00",
+          "summary": "“Last Christmas” adds its third week atop the Global 200 and Justice, Tame Impala, SZA and King Gizzard &#38; The Lizard Wizard speed to No. 1 on Global Excl. U.S.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "97e68082251b",
+          "title": "Ariana Grande Set to Release ‘The Eternal Sunshine Tour Live’ Album Alongside Concert Film",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/ariana-grande-eternal-sunshine-tour-live-album-concert-film-1236390861/",
+          "category": "musique",
+          "published_at": "2026-11-30T19:54:43+00:00",
+          "summary": "The tour movie and accompanying live album will arrive in tandem.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7b93e879238e",
+          "title": "Éric Bothorel, bloqué en ADSL, proposé à la présidence de l’Arcep",
+          "source": "Next INpact",
+          "url": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/",
+          "category": "institutionnel",
+          "published_at": "2026-11-30T18:54:13+00:00",
+          "summary": "Alors que plusieurs noms circulaient pour remplacer Laure de La Raudière à la présidence de l’Arcep, c’est Éric Bothorel qui remporte la mise. Il doit encore passer devant des commissions de l’Assemblée nationale et du Sénat avant que le président ne puisse valider sa…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "96f491eb6387",
+          "title": "Spotify has banked over $230M from selling shares in DistroKid – after offloading another $69M-worth in Q3",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/spotify-has-banked-over-230m-from-selling-shares-in-distrokid-after-offloading-another-69m-worth-in-q3/",
+          "category": "musique",
+          "published_at": "2026-11-30T17:17:07+00:00",
+          "summary": "The skinny: Spotify sold part of its remaining stake in DistroKid for EUR €60 million (approx. USD $69 million) in the third calendar quarter of 2026.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6033d68b2e98",
+          "title": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html",
+          "category": "ia",
+          "published_at": "2026-11-30T17:00:00+00:00",
+          "summary": "La BMW i3 est la première Série 3 100&nbsp;% électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59&nbsp;900 €. Sur le papier, elle se classerait bien à la tête des meilleures berlines. J'ai roulé 425 km avec la version 50 xDrive et je peux assurer qu'on se…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "044a0f63b1d6",
+          "title": "Cyber Monday : avant que les prix remontent, voici les meilleures offres Amazon, Fnac, Boulanger et Cdiscount (EN DIRECT)",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2385563-cyber-monday-les-dernieres-offres-du-black-friday-chez-amazon-fnac-boulanger-et-cdiscount-en-direct.html",
+          "category": "ia",
+          "published_at": "2026-11-30T16:56:26+00:00",
+          "summary": "Vous avez laissé passer le Black Friday ? Le Cyber Monday vous offre une dernière chance. Ce lundi, Amazon, la Fnac, Boulanger et Cdiscount jouent leurs ultimes cartes, et nous ajoutons en direct les meilleures offres du jour.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2d859d33ec63",
+          "title": "☕️ Flock : partenariat de Stockholm entre presse et IA",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/",
+          "category": "ia",
+          "published_at": "2026-11-30T16:55:21+00:00",
+          "summary": "La fin de vie pour la presse ressemble-t-elle à une sédation profonde et indolore ? Une solution à un problème insoluble qui ne manquera pas de cachets.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3a8d364c9b8f",
+          "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+          "category": "ia",
+          "published_at": "2026-11-30T16:35:28+00:00",
+          "summary": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "77397b541573",
+          "title": "IA dans les soins : la CNIL et la HAS joignent leurs forces dans un guide",
+          "source": "Next INpact",
+          "url": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/",
+          "category": "ia",
+          "published_at": "2026-11-30T16:18:00+00:00",
+          "summary": "Le 27 novembre 2026, la Haute Autorité de santé (HAS) et la CNIL ont publié un guide commun sur l&#8217;usage des systèmes d&#8217;intelligence artificielle dans les soins. Il rassemble en onze fiches les obligations découlant déjà du règlement européen sur l&#8217;IA, du RGPD…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "57e206a70006",
+          "title": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
+          "category": "ia",
+          "published_at": "2026-11-30T16:16:01+00:00",
+          "summary": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "32fc5bca157c",
+          "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ?  21 cryptographes créent un collectif pour gérer la crise si elle arrive",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
+          "category": "ia",
+          "published_at": "2026-11-30T16:08:40+00:00",
+          "summary": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f883fb45fe2b",
+          "title": "☕️ Google veut faire évoluer son moteur de recherche vers un agent IA personnel",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/google-veut-faire-evoluer-son-moteur-de-recherche-vers-un-agent-ia-personnel/",
+          "category": "ia",
+          "published_at": "2026-11-30T16:02:00+00:00",
+          "summary": "Sa domination sur le marché du moteur de recherche étant remise en question depuis l&#8217;arrivée des chatbots IA puis des agents IA, l&#8217;entreprise de Mountain View réfléchit à l&#8217;avenir de son outil le plus connu et le plus rentable. Dans un document obtenu par…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5056e3f4d910",
+          "title": "« Je n’en dirai pas plus » : un cryptographe français affirme avoir vu la percée de Claude qu’Anthropic s’apprêterait à dévoiler, et ce n’est pas ce que l’on croyait",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html",
+          "category": "ia",
+          "published_at": "2026-11-30T15:55:58+00:00",
+          "summary": "Après l&#8217;hypothèse de Riemann, Claude aurait frappé en cryptographie. Le cryptographe Nadim Kobeissi a affirmé, le 30 novembre, avoir lu la percée qu&#8217;Anthropic s&#8217;apprêterait à dévoiler cette semaine. Il la juge « très significative », mais elle ne ressemble pas…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "49bc14eaa0c8",
+          "title": "AEG Presents appoints B:Music’s Chris Proctor as Programming Director for four UK venues, including British Airways ARC",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/proctor-who-spent-18-years-at-the-birmingham-music-charity-will-report-to-lucy-noble-aeg-presents-svp-uk-venues-from-december-7/",
+          "category": "musique",
+          "published_at": "2026-11-30T15:55:08+00:00",
+          "summary": "Proctor, who spent 18 years at the Birmingham music charity, will report to Lucy Noble, AEG Presents' SVP, UK Venues, from December 7.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "68ae1e5bcbfc",
+          "title": "From Roblox royalties to a GTA VI buyout offer: Inside the music industry’s fight to fix gaming’s broken licensing model",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/from-roblox-royalties-to-a-gta-vi-buyout-offer-inside-the-music-industrys-fight-to-fix-gamings-broken-licensing-model/",
+          "category": "musique",
+          "published_at": "2026-11-30T15:54:41+00:00",
+          "summary": "PRS's push for recurring royalties gains ground as GTA VI's record launch puts one-off payments back in the spotlight.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2e85eec46b6b",
+          "title": "Apple Music Replay 2026 est disponible : comment accéder à votre rétrospective de l’année ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2388137-apple-music-replay-2026-est-disponible-comment-acceder-a-votre-retrospective-de-lannee.html",
+          "category": "musique",
+          "published_at": "2026-11-30T15:54:00+00:00",
+          "summary": "Quelques heures après Deezer, Apple Music dégaine à son tour sa rétrospective annuelle. Apple Music Replay 2026 arrive avec un « Highlight Reel » repensé et un nouveau tableau de bord qui retrace toutes vos écoutes depuis votre inscription. Apple améliore son interface face à la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6470dc653e58",
+          "title": "Bandai Namco and CJ ENM team up to create a virtual K-pop boy band via Mnet survival show",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/bandai-namco-and-cj-enm-team-up-to-create-a-virtual-k-pop-boy-band-via-mnet-survival-show/",
+          "category": "ia",
+          "published_at": "2026-11-30T15:53:38+00:00",
+          "summary": "A global audition for the 2028 show opened on Mnet Plus on Friday, with applications closing in February 2027.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ef459212c164",
+          "title": "GTA VI album becomes the first video game soundtrack to top the Billboard 200 – with 57,000 vinyl sales in week one",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/gta-vi-album-becomes-the-first-video-game-soundtrack-to-top-the-billboard-200-with-57000-vinyl-sales-in-week-one/",
+          "category": "musique",
+          "published_at": "2026-11-30T15:51:21+00:00",
+          "summary": "The Atlantic Records and Rockstar Games release earned 165,000 equivalent album units in the US in the week ending November 26, according to Luminate.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1f6272b7c845",
+          "title": "The MBW Podcast: Warner’s Big Year, Tidal’s AI Ban, and What 2027 Holds",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-ep-1-2026/",
+          "category": "musique",
+          "published_at": "2026-11-30T15:35:10+00:00",
+          "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2ac3b611bb0a",
+          "title": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public",
+          "source": "Next INpact",
+          "url": "https://next.ink/270951/infomaniak-annonce-une-hausse-de-tarifs-sur-les-instances-de-son-cloud-public/",
+          "category": "ia",
+          "published_at": "2026-11-30T15:31:00+00:00",
+          "summary": "L&#8217;hébergeur suisse Infomaniak annonce la révision à la hausse des tarifs de son offre de cloud public. Les prix sont multipliés par trois pour les instances qui mobilisent plus de 4 Go de mémoire vive, avec une entrée en vigueur planifiée au 1ᵉʳ janvier 2027. En France,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b1ab38ca973f",
+          "title": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html",
+          "category": "ia",
+          "published_at": "2026-11-30T15:15:56+00:00",
+          "summary": "Depuis une semaine, la polémique enfle sur X autour de Claude Code. Anthropic dément tout sabotage, mais reconnaît avoir déjà bridé son modèle par le passé.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "042aaa9ab5d3",
+          "title": "☕️ Apple fait appel à la presse du monde entier pour améliorer les réponses de Siri AI",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/apple-fait-appel-a-la-presse-du-monde-entier-pour-ameliorer-les-reponses-de-siri-ai/",
+          "category": "ia",
+          "published_at": "2026-11-30T15:12:19+00:00",
+          "summary": "Siri AI est bien plus capable que Siri tout court : l&#8217;assistant d&#8217;Apple, qui fonctionne avec l&#8217;aide de modèles de Google, sait consulter le contenu affiché sur l&#8217;écran et piocher dans les données de l&#8217;utilisateur pour les requêtes d&#8217;ordre…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f489ba057560",
+          "title": "GTA 6 reçoit une mise à jour avec 117 correctifs",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2387871-gta-6-recoit-une-mise-a-jour-avec-117-correctifs.html",
+          "category": "ia",
+          "published_at": "2026-11-30T14:54:30+00:00",
+          "summary": "La semaine débute par une nouvelle mise à jour de GTA 6, déployée ce lundi 30 novembre 2026 sur PS5, Xbox Series S et Xbox Series X. Rockstar Games y liste 117 correctifs.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b67989e2441a",
+          "title": "57% of South Korea’s current Top-100 hits are catalogue tracks",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/57-of-south-koreas-current-top-100-hits-are-catalogue-tracks/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:45:00+00:00",
+          "summary": "The growing streaming-share of catalogue music isn’t just a western thing. Analysis in South Korea shows tracks that are more than 18 months old are also riding high in the country’s music charts.\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "682b09548c4c",
+          "title": "Dutch PRO BumaStemra is set to sue AI-music firm YourNeuroTune",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/dutch-pro-bumastemra-is-set-to-sue-ai-music-firm-yourneurotune/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:45:00+00:00",
+          "summary": "The latest AI-music lawsuit has been brewing in the Netherlands, where collecting society BumaStemra is set to do battle with startup YourNeuroTune.\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "dad6b9491d08",
+          "title": "Fantasy game My Virtual Music Label opens up for public testing",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/fantasy-game-my-virtual-music-label-opens-up-for-public-testing/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:45:00+00:00",
+          "summary": "Turning music discovery into a fantasy sports-style game, a virtual stock exchange or a multiplayer labels battle has been a popular startup idea down the years. Most struggled to make it popular enough with fans to be a success though.\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "56d6b1113298",
+          "title": "Drake may be Fortnite’s mysterious ‘Captain X’ character",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/drake-may-be-fortnites-mysterious-captain-x-character/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:45:00+00:00",
+          "summary": "Exciting times for Fortnite players this week, as the game’s ‘Out of Time’ chapter prepares for its grand finale on Saturday (5 December).\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "38e7013bc73d",
+          "title": "Mariah Carey to livestream Christmastime concert on TikTok",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/mariah-carey-to-livestream-christmastime-concert-on-tiktok/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:45:00+00:00",
+          "summary": "If you’re one of the hardline ‘no Christmas cheer until December’ people, we suspect you’re not going to Maria Carey’s ‘Christmastime’ concert at London’s O2 Arena tonight. Nor will you be watching it on TikTok.\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "92523399113f",
+          "title": "Audience travel may be 41% of arts sector’s carbon footprint",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/audience-travel-may-be-41-of-arts-sectors-carbon-footprint/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:45:00+00:00",
+          "summary": "A new report from Julie’s Bicycle and Arts Council England has been exploring the carbon footprint of organisations funded by the latter – including music, but also arts, theatre and museums among other categories.\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fe31b4adbb64",
+          "title": "☕️ Facebook et Instagram vont simplifier le signalement des contenus illicites dans l’UE",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/facebook-et-instagram-vont-simplifier-le-signalement-des-contenus-illicites-dans-lue/",
+          "category": "justice",
+          "published_at": "2026-11-30T14:41:18+00:00",
+          "summary": "Meta s&#8217;est engagé à mettre en place dans l&#8217;Union européenne des mécanismes sur Facebook et Instagram afin que les utilisateurs puissent signaler les contenus illicites et contester une décision de modération. Jusqu&#8217;à présent, il fallait de 11 à 20 étapes pour…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a8a4ba0e6bda",
+          "title": "No Man’s Sky va devenir beaucoup plus beau sur PS5 grâce à une nouvelle technologie de Sony",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2387787-no-mans-sky-va-devenir-beaucoup-plus-beau-sur-ps5-grace-a-une-nouvelle-technologie-de-sony.html",
+          "category": "ia",
+          "published_at": "2026-11-30T14:24:21+00:00",
+          "summary": "Sorti en 2016, No Man’s Sky continue de recevoir des mises à jour et de s'améliorer au fil des années. Le jeu de Hello Games va bientôt profiter d'une amélioration graphique importante sur PS5 grâce au QSSR, une technologie de mise à l'échelle par intelligence artificielle…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "17e0be0efe70",
+          "title": "Le Japon a vidé son budget d’aides à la voiture électrique : Tesla empoche plus que Nissan et Honda",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2387735-le-japon-a-vide-son-budget-daides-a-la-voiture-electrique-tesla-empoche-plus-que-nissan-et-honda.html",
+          "category": "ia",
+          "published_at": "2026-11-30T14:20:00+00:00",
+          "summary": "Le Japon a cessé d'accepter les demandes d'aide à l'achat de voitures électriques, faute d'argent. Le programme ne rouvrira pas avant janvier 2027 au mieux, et Tesla figure parmi ses plus gros bénéficiaires.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "10665bdd944a",
+          "title": "Ariane 6 n’a qu’à bien se tenir : voilà la fusée européenne Spectrum Super Heavy, deux fois plus puissante",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2387867-ariane-6-na-qua-bien-se-tenir-voila-la-fusee-europeenne-spectrum-super-heavy-deux-fois-plus-puissante.html",
+          "category": "ia",
+          "published_at": "2026-11-30T14:12:32+00:00",
+          "summary": "Isar Aerospace a présenté ce lundi 30 novembre 2026 la Spectrum Super Heavy, une fusée de 101 mètres en partie réutilisable, censée placer 50 tonnes en orbite basse à partir de 2031. La start-up allemande n'a atteint l'orbite pour la première fois qu'en septembre, avec une fusée…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "350e33e4b83e",
+          "title": "Three biggest DSP partners increase their share of WMG revenues",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/11/30/three-biggest-dsp-partners-increase-their-share-of-wmg-revenues/",
+          "category": "musique",
+          "published_at": "2026-11-30T14:00:00+00:00",
+          "summary": "Warner Music Group’s latest annual report has plenty of interesting data-points, including an update on how much of its business comes from its three biggest streaming partners: Spotify, YouTube and Apple Music.\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "54eccd8ee3aa",
+          "title": "Les ordinateurs ne savent pas bien compter, et ça perturbe les IA génératives",
+          "source": "Next INpact",
+          "url": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/",
+          "category": "ia",
+          "published_at": "2026-11-30T12:40:29+00:00",
+          "summary": "Même avec toute la meilleure volonté du monde, les réponses des IA ont une part d’aléatoire. Ce n’est (pour une fois) pas entièrement de leur faute, mais celle des ordinateurs qui ne peuvent pas toujours calculer de manière exacte de simples additions, entrainant l’effondrement…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "487b042b0d3e",
+          "title": "Un astronaute de la Nasa photographie une magnifique aurore polaire depuis l’ISS avec un iPhone",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2387785-un-astronaute-de-la-nasa-photographie-une-magnifique-aurore-polaire-depuis-liss-avec-un-simple-iphone.html",
+          "category": "ia",
+          "published_at": "2026-11-30T12:20:00+00:00",
+          "summary": "L'astronaute de la Nasa Anil Menon a publié le 28 novembre 2026 une photo d'aurore polaire prise depuis la Station spatiale internationale (ISS) avec un iPhone, sans aucune retouche selon lui. Le cliché montre aussi le bras robotique Canadarm2, qui doit bientôt attraper un cargo.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8e8d759821b7",
+          "title": "« Pas d’incidents pertinents » : le Tesla FSD fait ses preuves aux Pays-Bas après 24 millions de kilomètres",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2387729-pas-dincidents-pertinents-le-tesla-fsd-fait-ses-preuves-aux-pays-bas-apres-24-millions-de-kilometres.html",
+          "category": "ia",
+          "published_at": "2026-11-30T11:45:00+00:00",
+          "summary": "Depuis l'autorisation du FSD de Tesla le 10 avril 2026, le régulateur néerlandais RDW n'a eu à intervenir sur aucun incident «&nbsp;pertinent&nbsp;» lié au système. Il avait déjà fait ce constat en juin, après environ 24 millions de kilomètres parcourus.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "15a3521ed49b",
+          "title": "L’Iran aurait utilisé Starlink pour attaquer les États-Unis, SpaceX nie",
+          "source": "Next INpact",
+          "url": "https://next.ink/270776/liran-aurait-utilise-starlink-pour-attaquer-les-etats-unis-spacex-nie/",
+          "category": "ia",
+          "published_at": "2026-11-30T10:20:16+00:00",
+          "summary": "Starlink utilisé par l&#8217;Iran pour contre-attaquer après le déclenchement de la guerre par Donald Trump ? Le Washington Post raconte qu&#8217;Elon Musk aurait fulminé en mars dernier lorsqu&#8217;il l&#8217;aurait appris. SpaceX affirme que « cela ne s&#8217;est jamais…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3a5a0435eb45",
+          "title": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+          "source": "Next INpact",
+          "url": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
+          "category": "institutionnel",
+          "published_at": "2026-11-30T09:26:00+00:00",
+          "summary": "La bêta publique de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée «&#160;Adrien&#160;», embarque bon nombre de nouveautés, dont…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "98cb6be3f21e",
+          "title": "☕️ Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/microsoft-se-prepare-a-supprimer-le-client-telnet-dans-une-prochaine-version-de-windows/",
+          "category": "ia",
+          "published_at": "2026-11-30T09:03:07+00:00",
+          "summary": "Microsoft vient d&#8217;ajouter le client Telnet à la liste des fonctions obsolètes de Windows. L&#8217;éditeur se prépare donc à évincer le vénérable telnet.exe de son système d&#8217;exploitation. Il ne fournit toutefois aucune date, se contentant d&#8217;indiquer que Telnet…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5b704f9a50d7",
+          "title": "La RAM hors de prix pourrait durer jusqu’en 2028",
+          "source": "Next INpact",
+          "url": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
+          "category": "ia",
+          "published_at": "2026-11-30T08:04:16+00:00",
+          "summary": "C&#8217;est la question à 1&#160;000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de tout ce qui a besoin d&#8217;un peu de RAM et de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8304b526c414",
+          "title": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
+          "source": "Next INpact",
+          "url": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/",
+          "category": "ia",
+          "published_at": "2026-11-30T07:12:13+00:00",
+          "summary": "Plus de 4 actifs de la zone euro sur 10 se servent de l&#8217;IA au moins une fois par semaine pour le travail, selon la Banque centrale européenne. Une adoption rapide, mais qui ne se traduit pas nécessairement par un gain de productivité. L&#8217;adoption de l&#8217;IA par les…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "articles": [
