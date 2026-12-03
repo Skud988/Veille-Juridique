@@ -1,9 +1,594 @@
 {
-  "generated_at": "2026-12-02T05:46:54.376245+00:00",
+  "generated_at": "2026-12-03T10:14:45.078223+00:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "articles": [
+        {
+          "id": "c285d63f9ff9",
+          "title": "L’Europe vote le 15 décembre sur le FSD de Tesla, mais une ONG demande aux États de dire non",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2390795-leurope-vote-le-15-decembre-sur-le-fsd-de-tesla-mais-une-ong-demande-aux-etats-de-dire-non.html",
+          "category": "ia",
+          "published_at": "2026-12-03T10:09:02+00:00",
+          "summary": "Le Conseil européen pour la sécurité des transports (ETSC) a demandé aux États membres de refuser l'autorisation du FSD de Tesla dans toute l'Union européenne. Le vote pourrait avoir lieu le 15 décembre, alors que douze pays ont déjà accepté le système sur leurs routes.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "33dbd66a010f",
+          "title": "SNCF Connect sort son « Wrapped » 2026 : 5 bilans pour revivre votre année en train",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2390867-sncf-connect-sort-son-wrapped-2026-5-bilans-pour-revivre-votre-annee-en-train.html",
+          "category": "musique",
+          "published_at": "2026-12-03T10:01:29+00:00",
+          "summary": "Comme Spotify avec son Wrapped, SNCF Connect a lancé ce jeudi 3 décembre 2026 son bilan de fin d'année : la cinquième édition de Ma Rétrainspective est ouverte à plus de 11 millions d'utilisateurs jusqu'au 4 janvier 2027.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d076edb6a379",
+          "title": "☕️ LIDD : vous reprendrez bien un peu du défragmenteur de disque de Windows XP ?",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/lidd-vous-reprendrez-bien-un-peu-du-defragmenteur-de-disque-de-windows-xp/",
+          "category": "ia",
+          "published_at": "2026-12-03T09:49:19+00:00",
+          "summary": "En attendant que les découvertes récentes qui menacent le chiffrement sur Internet provoquent le Retour des ténèbres (lisez la nouvelle d&#8217;Asimov si ce n&#8217;est pas déjà fait), profitons de ce que nos boussoles numériques indiquent encore le nord pour nous replonger avec…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8bd595e86a54",
+          "title": "« C’est peut-être l’annonce eBay la plus dingue de tous les temps » : GameStop vend 33 ans de jeu vidéo et les enchères sont déjà à 100 millions de dollars",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2390759-cest-peut-etre-lannonce-ebay-la-plus-dingue-de-tous-les-temps-gamestop-vend-33-ans-de-jeu-video-et-les-encheres-sont-deja-a-100-millions-de-dollars.html",
+          "category": "ia",
+          "published_at": "2026-12-03T09:45:00+00:00",
+          "summary": "7 mois après avoir tenté de s'offrir eBay pour 56 milliards de dollars, GameStop s'en sert pour vendre le trésor de Game Informer, le magazine qu'il a fermé en 2024. Plus de 14 000 objets partent en un seul lot. Le compteur a bondi jusqu'à 100 millions de dollars en quelques…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2095f84d5cc3",
+          "title": "GTA 6 signe un lancement physique record malgré l’absence de disque",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2390781-gta-6-signe-un-lancement-physique-record-malgre-labsence-de-disque.html",
+          "category": "ia",
+          "published_at": "2026-12-03T09:40:54+00:00",
+          "summary": "Même sans disque dans sa boîte, GTA 6 réalise un démarrage historique dans les magasins. Aux États-Unis, le jeu de Rockstar signe le plus gros lancement physique depuis The Legend of Zelda: Tears of the Kingdom, sorti en 2023. Une performance similaire dans le monde.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2a7ca7e375c1",
+          "title": "Google change ses réglages : le geste simple pour continuer à voir Numerama dans les résultats",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2390741-google-change-ses-reglages-le-geste-simple-pour-continuer-a-voir-numerama-dans-les-resultats.html",
+          "category": "ia",
+          "published_at": "2026-12-03T09:15:00+00:00",
+          "summary": "Depuis le 1er décembre 2026, Google réunit les «&nbsp;sources préférées&nbsp;» de son moteur de recherche et les médias suivis dans Discover sous un seul réglage, baptisé «&nbsp;Favoris&nbsp;». Et un simple réglage vous permet de continuer à voir Numerama.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2ee32a57b78a",
+          "title": "« On nous a briefés » : le gotha de la tech appelle à migrer d’urgence vers un chiffrement « post-IA »",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2390739-on-nous-a-briefes-le-gotha-de-la-tech-appelle-a-migrer-durgence-vers-un-chiffrement-post-ia.html",
+          "category": "ia",
+          "published_at": "2026-12-03T09:07:53+00:00",
+          "summary": "Dans la nuit du 2 au 3 décembre 2026, Amazon, Apple, Google, Microsoft, Anthropic ou encore OpenAI ont soutenu d'une même voix l'appel du gouvernement américain à migrer vers la cryptographie post-quantique. Une alerte déclenchée par les progrès des modèles d'IA les plus…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "80c8e54f7140",
+          "title": "Starlink va sacrifier 1 000 satellites dans l’atmosphère, une première à cette échelle",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2390745-starlink-va-sacrifier-1-000-satellites-dans-latmosphere-une-premiere-a-cette-echelle.html",
+          "category": "ia",
+          "published_at": "2026-12-03T09:03:52+00:00",
+          "summary": "Starlink a annoncé ce mardi 1er décembre 2026 qu'il allait faire redescendre environ 1&nbsp;000 de ses satellites, qui ne respectent plus ses nouvelles règles de sécurité. SpaceX n'avait jamais annoncé un retrait de cette taille d'un coup. En 2024, le précédent portait sur une…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cd9308e9333f",
+          "title": "Oubliez Google Maps : cette application française cartographie maintenant la montagne à 15 cm par pixel",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2383113-oubliez-google-maps-cette-application-francaise-cartographie-maintenant-la-montagne-a-15-cm-par-pixel.html",
+          "category": "ia",
+          "published_at": "2026-12-03T09:00:00+00:00",
+          "summary": "L'an dernier, Whympr affichait le Mont-Blanc en satellite HD à 30 cm par pixel. Cet hiver, l'application née à Chamonix descend à 15 cm, couvre 30 destinations en Europe et en Amérique du Nord, et fait passer sa 3D LiDAR de 6 à 32 pays.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "30c3759a1835",
+          "title": "Un tiers des R4, R5 et Twingo électriques privées de bonus dès 2028 ? Renault alerte",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2390721-un-tiers-des-r4-r5-et-twingo-electriques-privees-de-bonus-des-2028-renault-alerte.html",
+          "category": "musique",
+          "published_at": "2026-12-03T08:59:58+00:00",
+          "summary": "Renault a prévenu ce mercredi 2 décembre que, si le projet européen de label «&nbsp;made in Europe&nbsp;» passe en l'état, plus de 30&nbsp;% de la production de ses R4, R5 et Twingo électriques n'aurait plus droit aux aides publiques dès 2028.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e3e52dce36c7",
+          "title": "Après PlayStation, Nintendo semble à son tour vouloir enterrer les jeux physiques",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2390719-apres-playstation-nintendo-semble-a-son-tour-vouloir-enterrer-les-jeux-physiques.html",
+          "category": "ia",
+          "published_at": "2026-12-03T08:43:21+00:00",
+          "summary": "Les jeux physiques ont-ils encore un avenir ? Après Sony, Nintendo semble lui aussi prendre ses distances avec les supports traditionnels. Les Game Key Cards de la Switch 2 pourraient même devenir de plus en plus fréquentes, au grand dam des collectionneurs.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3a3f085160f9",
+          "title": "Fortnite débarque officiellement sur Linux",
+          "source": "Next INpact",
+          "url": "https://next.ink/271838/fortnite-debarque-officiellement-sur-linux/",
+          "category": "ia",
+          "published_at": "2026-12-03T08:33:50+00:00",
+          "summary": "À peine six semaines après avoir «&#160;teasé&#160;» l’arrivée de Fortnite sur Linux, Epic Games a lancé officiellement son titre phare sur la plateforme. Tout le monde ne peut cependant pas en profiter : il faut en effet montrer patte blanche devant le logiciel anti-triche.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cdbe653adf2b",
+          "title": "La nouvelle adaptation d’Orgueil et Préjugés par Netflix éclipse-t-elle le film de 2005 ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2389601-orgueil-et-prejuges-la-nouvelle-adaptation-netflix-eclipse-t-elle-le-film-de-2005.html",
+          "category": "ia",
+          "published_at": "2026-12-03T08:01:00+00:00",
+          "summary": "Assoiffée de séries d’époque, Netflix s’est lancée dans une nouvelle adaptation d’Orgueil et Préjugés, le classique romantique de Jane Austen. Signée Dolly Alderton, la mini-série, aussi attendue que redoutée par les fans, débarque le 3 décembre sur la plateforme. Défi relevé ou…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b027fe9f9efe",
+          "title": "Des codes QR sur des imprimantes Xerox redirigent vers un site porno",
+          "source": "Next INpact",
+          "url": "https://next.ink/271799/des-codes-qr-sur-des-imprimantes-xerox-redirigent-vers-un-site-porno/",
+          "category": "ia",
+          "published_at": "2026-12-03T07:59:00+00:00",
+          "summary": "Les codes QR ne sont pas tous innocents. Au Royaume-Uni, en scannant un de ces codes collés sur des imprimantes Xerox, des utilisateurs en entreprise ont eu la surprise de tomber non pas sur l&#8217;assistance du constructeur comme cela aurait dû être le cas, mais… sur un site…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d045f330dfac",
+          "title": "Robots humanoïdes : la Chine restreint les exportations, XPENG se lance en production",
+          "source": "Next INpact",
+          "url": "https://next.ink/271734/robots-humanoides-la-chine-restreint-les-exportations-xpeng-se-lance-en-production/",
+          "category": "ia",
+          "published_at": "2026-12-03T07:28:00+00:00",
+          "summary": "Le constructeur automobile chinois a récemment annoncé la mise en production dès le début de 2027 de son robot humanoïde Iron. De leur côté, les autorités chinoises ont décidé de poser certaines règles concernant les exportations de ces robots pour éviter qu&#8217;ils soient…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "dcc8946d08cc",
+          "title": "GTA 6 a failli piquer une grande idée de GTA 5",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2390707-gta-6-a-failli-piquer-une-grande-idee-de-gta-5.html",
+          "category": "ia",
+          "published_at": "2026-12-03T07:22:59+00:00",
+          "summary": "Rockstar Games a failli reprendre le même schéma que GTA 5 pour le casting de GTA 6, avec trois personnages jouables et liés d'une certaine manière. L'idée du couple n'est venue qu'ensuite.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c35bcfa0c2a1",
+          "title": "Snoop Dogg Checks In For Christmas With All-Star Special",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/",
+          "category": "musique",
+          "published_at": "2026-12-03T06:52:02+00:00",
+          "summary": "NBC's \"Christmas Music Snoop\" featured such music guests as Jamie Foxx, Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "59bf5098534c",
+          "title": "☕️ Le Steam Next Fest annulé, itch.io organise son propre festival de démos",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/le-steam-next-fest-annule-itch-io-organise-son-propre-festival-de-demos/",
+          "category": "ia",
+          "published_at": "2026-12-03T06:26:00+00:00",
+          "summary": "La nature trouve toujours un chemin. Steam a dû annuler le prochain Next Fest ? Pas grave : itch.io ouvrira les portes de son propre festival de démos fin février 2027. Avec cette première édition, la boutique de jeux indépendants n&#8217;a pas perdu de temps pour prendre la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2cc6cf8595c0",
+          "title": "☕️ [MàJ] Shadow reprend progressivement du service",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
+          "category": "ia",
+          "published_at": "2026-12-03T05:55:08+00:00",
+          "summary": "Mise à jour, 3 décembre, 7h : Lentement mais sûrement ? La page statut de Shadow a été mise à jour mercredi vers 22 heures pour signaler la reprise progressive des activités, d&#8217;abord avec les serveurs hébergés à Francfort, redémarrés «&#160;un par un&#160;». «&#160;Les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d0e84c847552",
+          "title": "Kelly Clarkson, Ejae Ring In NBC’s All-Star Rockefeller Center Special",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/kelly-clarkson-ejae-nbc-all-star-rockefeller-center-special-1236393662/",
+          "category": "ia",
+          "published_at": "2026-12-03T04:59:24+00:00",
+          "summary": "Kelly Clarkson, Ejae, Wynonna Judd, Alanis Morissette, Brad Paisley and others spread the Christmas spirit.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "66eab2796c82",
+          "title": "Calvin Harris and Dua Lipa’s ‘One Kiss’ Passes 1 Billion Views on YouTube",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/calvin-harris-dua-lipas-one-kiss-1-billion-views-youtube-1236393653/",
+          "category": "musique",
+          "published_at": "2026-12-03T04:02:16+00:00",
+          "summary": "Five videos, including three electronic music cuts, pass the one billion views threshold.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7226cbc928bc",
+          "title": "Bath & Body Works’ 15th Annual Candle Day Is Back With New TikTok-Inspired Scents at the Year’s Lowest Prices",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/bath-body-works-2026-candle-day-sales-shop-online-1236393196/",
+          "category": "ia",
+          "published_at": "2026-12-03T01:15:11+00:00",
+          "summary": "The shopping event will take place Dec. 3-6, with a virtual waiting room opening at 7:30 p.m. ET on launch day.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5004d6074690",
+          "title": "New Edition’s Johnny Gill Sues UMG Over Ownership of 1990 Solo Album",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/new-edition-johnny-gill-umg-lawsuit-album-ownership/",
+          "category": "musique",
+          "published_at": "2026-12-03T00:56:43+00:00",
+          "summary": "The R&#38;B singer alleges his decades-old masters should revert to him under copyright termination rules. UMG disagrees.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f760dc64bbdf",
+          "title": "‘Christmas With Snoop’: Here’s Where to Watch the Holiday Special Online Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/christmas-with-snoop-2026-stream-watch-online-free-1236392884/",
+          "category": "ia",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "summary": "Hosted by Snoop Dogg, you can stream the holiday TV special on Wednesday, Dec. 2.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "articles": [
+        {
+          "id": "80aa1b2956e3",
+          "title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+          "category": "musique",
+          "published_at": "2026-12-02T22:45:23+00:00",
+          "summary": "In a rare cover interview with The Hollywood Reporter, one of the world’s biggest artists voiced her position on AI in the music industry.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7e1f1cfda5de",
+          "title": "Head of Music, Canada – Amazon Music – Toronto, Canada",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/head-of-music-canada-amazon-music-toronto-canada/",
+          "category": "musique",
+          "published_at": "2026-12-02T22:15:54+00:00",
+          "summary": "Role details: About the role:&#160;This person will lead the whole Amazon Music business in Canada. They&#8217;ll own Label Relations, Artist Relations (including Amazon Originals), Content Programming and Editorial. They&#8217;ll also [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "202dd1ee50c8",
+          "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
+          "category": "ia",
+          "published_at": "2026-12-02T20:20:38+00:00",
+          "summary": "Dans un extrait publié par LCP le 1er décembre 2026, la neuropsychologue Sylvie Chokron a affirmé qu'une réponse d'IA avait « de fortes chances » d'être fausse. Les hallucinations existent bel et bien, mais cette généralisation ne tient compte ni de la question posée, ni du…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a84f49085a31",
+          "title": "En attendant Avengers: Doomsday, on vous résume X-Men 2",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2389237-en-attendant-avengers-doomsday-on-vous-resume-x-men-2.html",
+          "category": "ia",
+          "published_at": "2026-12-02T17:00:00+00:00",
+          "summary": "Le 16 décembre 2026, les Avengers feront leur grand retour au cinéma dans Avengers: Doomsday. Pour vous préparer, Marvel et Disney+ ont dévoilé une sélection officielle de 15 films et séries à (re)voir. On s'occupe de vous les résumer dans notre calendrier de l'Avent spécial.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2d4ba312ea2a",
+          "title": "☕️ BRED Banque Populaire victime d’une cyberattaque, le site web et les apps suspendus",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/",
+          "category": "ia",
+          "published_at": "2026-12-02T16:25:35+00:00",
+          "summary": "À chaque jour ou presque sa cyberattaque. BRED Banque Populaire (groupe BPCE) a suspendu temporairement l&#8217;accès à son site web ainsi qu&#8217;à ses applications mobiles. Certaines opérations et transactions ont aussi été suspendues «&#160;pour prévenir tout mouvement…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a5e1155144e5",
+          "title": "[MàJ] Les contenus générés par IA devront être tatoués, sauf s’ils sont vérifiés par un humain",
+          "source": "Next INpact",
+          "url": "https://next.ink/237971/les-contenus-generes-par-ia-devront-etre-tatoues-sauf-sils-sont-verifies-par-un-humain/",
+          "category": "ia",
+          "published_at": "2026-12-02T16:21:00+00:00",
+          "summary": "L&#8217;article 50 de l&#8217;AI Act oblige les fournisseurs et exploitants de contenus (textes, images, sons, vidéos) synthétiques générés par IA à les marquer comme tels, de façon indélébile et « de manière claire et identifiable » au premier coup d&#8217;œil, afin de lutter…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a3d8b6798a79",
+          "title": "KIDS Act : les petits réseaux européens dénoncent des règles trop lourdes",
+          "source": "Next INpact",
+          "url": "https://next.ink/271746/kids-act-les-petits-reseaux-europeens-denoncent-des-regles-trop-lourdes/",
+          "category": "ia",
+          "published_at": "2026-12-02T15:52:17+00:00",
+          "summary": "Avec le KIDS Act, la Commission européenne veut mieux protéger les mineurs sur les réseaux sociaux. Mais les règles envisagées s’appliqueraient aussi à des services bien plus modestes qu’Instagram ou TikTok. Dans une lettre ouverte, Mastodon, Framasoft et des acteurs du logiciel…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "01e7a5f5e6ab",
+          "title": "☕️ L’ESA publie la cartographie la plus complète de la Voie lactée grâce au satellite Gaia",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/lesa-publie-la-cartographie-la-plus-complete-de-la-voie-lactee-grace-au-satellite-gaia/",
+          "category": "ia",
+          "published_at": "2026-12-02T15:05:44+00:00",
+          "summary": "Nous en savons encore un peu plus sur la Voie lactée grâce aux données du satellite Gaia. En janvier 2025, celui-ci cessait ses observations après 11 ans à scruter les étoiles de notre galaxie et les astéroïdes. Son but était de « construire la carte la plus détaillée et la plus…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "656f07d9ead1",
+          "title": "☕️ Home Assistant renvoie désormais les nouvelles intégrations à sa Marketplace",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/home-assistant-renvoie-desormais-les-nouvelles-integrations-a-sa-marketplace/",
+          "category": "ia",
+          "published_at": "2026-12-02T14:37:50+00:00",
+          "summary": "«&#160;La vérité simple, c’est que nous n’arrivons pas à suivre&#160;». C’est ainsi que Franck Nijhof présente la situation. À la tête du projet Home Assistant, il explique dans un billet publié le 1ᵉʳ&#160;décembre que le projet n’accepte désormais plus de nouvelles…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f2017bb36390",
+          "title": "Spotify Wrapped 2026: Bad Bunny tops global artists list with 19.5bn streams",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/spotify-wrapped-2026-bad-bunny-tops-global-artists-list-with-19-5bn-streams/",
+          "category": "musique",
+          "published_at": "2026-12-02T14:25:11+00:00",
+          "summary": "Spotify has launched its annual end-of-year promotion, Spotify Wrapped, including charts of its top artists, songs and albums of 2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e713fe4e3368",
+          "title": "Warner Chappell Music hires Kobalt’s Kenny McGoff as EVP, Head of International A&R",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/warner-chappell-music-hires-kobalts-kenny-mcgoff-as-evp-head-of-international-ar/",
+          "category": "musique",
+          "published_at": "2026-12-02T14:00:49+00:00",
+          "summary": "The role will focus on WCM's international A&#038;R strategy across the EMEA and APAC regions.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9d003ece6f06",
+          "title": "Bad Bunny is Spotify’s most-streamed artist globally for a record fifth time, with over 19.5B streams in 2026",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/",
+          "category": "musique",
+          "published_at": "2026-12-02T13:48:32+00:00",
+          "summary": "Bad Bunny as Spotify's Global Top Artist for the fifth time, with more than 19.5 billion streams globally in 2026.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ce5c6f0e889c",
+          "title": "China’s Soda Music has 167m active users (and now a Merlin deal)",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/chinas-soda-music-has-167m-active-users-and-now-a-merlin-deal/",
+          "category": "musique",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "ByteDance’s Soda Music service is giving the giants of Chinese music-streaming a scare this year, having grown to 167 million monthly active users (MAUs)",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3528f30d16be",
+          "title": "Deezer says its payouts will be 100% user-centric by end of 2027",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/deezer-says-its-payouts-will-be-100-user-centric-by-end-of-2027/",
+          "category": "musique",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "Dreams of a ‘user-centric’ future – where each streaming subscriber’s royalties are paid only to the music they listen to – seemed to be dashed by the major labels’ dislike of the model.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f51eabd4e3e5",
+          "title": "Sweden gets a single-agreement music licence for podcasters",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/sweden-gets-a-single-agreement-music-licence-for-podcasters/",
+          "category": "justice",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "Clearing music for podcasts has been famously challenging for shows below the top tier. However, a new collective licence rolling out in Sweden may show the way for other countries to ease the pain.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4d7aa967a2d4",
+          "title": "K-Pop music firm MuseM raises KRW 43.3bn Series B funding round",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/k-pop-music-firm-musem-raises-krw-43-3bn-series-b-funding-round/",
+          "category": "musique",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "If you’re looking for Christmas presents for the K-Pop stan in your life, how about a plushie doll or key-chain based on Hello Kitty and Blackpink member Jisoo?",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ec1aea9d6850",
+          "title": "Distribution roundup: DistroKid API, Domino x CID, Symphonic payouts",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/distribution-roundup-distrokid-api-domino-x-cid-symphonic-payouts/",
+          "category": "musique",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "It’s a busy day for music-distribution news: starting with DistroKid’s first API partnership. It’s integrating with music-tech firm [untitled], which is used by artists including Hayley Williams, PinkPantheress and Geese.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f691298e3b8b",
+          "title": "StubHub International hits back at UK’s plans to ban ticket resale for profit",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/stubhub-hits-back-at-uks-plans-to-ban-ticket-resale-for-profit/",
+          "category": "ia",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "We heard from Viagogo in our report yesterday on the UK government’s plans to ban reselling tickets for profit. Now StubHub has also put a statement out, and as you’d expect it is similarly unhappy with the announcement.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d3b98ba5d988",
+          "title": "YouTube, Amazon Music and Audiomack launch end-of-2026 recaps",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/youtube-amazon-music-and-audiomack-launch-end-of-2026-recaps/",
+          "category": "musique",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "Another day, another three end-of-year recaps from music-streaming services. YouTube, Amazon Music and Audiomack rolled out their Wrapped rivals yesterday, joining Apple Music and Deezer in getting ahead of Spotify’s end-of-year bonanza.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "db25eccbea19",
+          "title": "Meta’s new IRL app shows grassroots gigs and other local events",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/metas-new-irl-app-shows-grassroots-gigs-and-other-local-events/",
+          "category": "ia",
+          "published_at": "2026-12-02T13:30:00+00:00",
+          "summary": "Meta loves to launch new, standalone mobile apps for stuff that might get lost in Facebook and Instagram. That said, it also has a long record of quietly shutting down those apps when they turn out to be not that popular.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3564e862b134",
+          "title": "Trainium3SR : la mémoire HBM est trop lente, Amazon passe à la SRAM",
+          "source": "Next INpact",
+          "url": "https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram/",
+          "category": "ia",
+          "published_at": "2026-12-02T13:03:17+00:00",
+          "summary": "Pour exploiter au mieux son modèle d’IA générative Ergo, Amazon présente sa nouvelle puce dédiée à l’inférence : Trainium3SR, dopée à la SRAM, qui travaille de concert avec Trainium3. Comment et pourquoi ? Next vous explique. On en profite pour revenir sur les annonces autour de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "336bea5b730b",
+          "title": "Report: Independent labels take 73% market share in Global South",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/report-independent-labels-take-73-market-share-in-global-south/",
+          "category": "musique",
+          "published_at": "2026-12-02T12:30:00+00:00",
+          "summary": "As the music industry looks to the future for music-streaming and subscriptions, there’s a consensus that much of the growth will come from the ‘Global South’ – a term covering emerging and developing markets mostly in Africa, Latin America and Asia.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "35a1bf2df961",
+          "title": "Japan’s Avex sees H1 revenues rise 14.8% YoY to around $450M, as operating profit more than triples",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/japans-avex-sees-h1-revenues-rise-14-8-yoy-to-around-450m-as-operating-profit-more-than-triples/",
+          "category": "musique",
+          "published_at": "2026-12-02T12:23:26+00:00",
+          "summary": "Merchandise revenue in Avex's Music Business segment jumped 65.7% YoY, while its Anime &#038; Visual Content segment grew revenues 47.7%.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f07ea31f2c54",
+          "title": "Redeye extends Drag City partnership to UK and Ireland, as distributor says its UK revenue has doubled since 2023",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/redeye-extends-drag-city-partnership-to-uk-and-ireland-as-distributor-says-its-uk-revenue-has-doubled-since-2023/",
+          "category": "musique",
+          "published_at": "2026-12-02T11:27:26+00:00",
+          "summary": "The Exceleration Music-owned distributor will start handling physical distribution for the Chicago-based independent label in both markets from January 2027.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "64664a4239d1",
+          "title": "Google attaquée en justice pour l’intégration forcée de Gemini dans les écoles américaines",
+          "source": "Next INpact",
+          "url": "https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/",
+          "category": "ia",
+          "published_at": "2026-12-02T11:27:18+00:00",
+          "summary": "L&#8217;entreprise est accusée d&#8217;utiliser sa position dominante dans l&#8217;éducation aux États-Unis pour imposer son IA générative auprès du jeune public. Des parents ont déposé plainte aux États-Unis mardi 1er décembre contre Google. Ils l&#8217;accusent d&#8217;avoir…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f23d3b21392a",
+          "title": "Stim and IFPI Sweden launch ‘world’s first’ collective license covering songs and recordings in podcasts, with Universal Music on board",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/stim-and-ifpi-sweden-launch-worlds-first-collective-license-for-music-in-podcasts-with-universal-music-on-board/",
+          "category": "musique",
+          "published_at": "2026-12-02T11:22:50+00:00",
+          "summary": "Podcasters can now clear the song and the recording in one deal, covering around 5 million tracks at launch.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7d3a49444f8a",
+          "title": "Udio ordered to hand Sony Music a sample of its ‘prompt and output logs’ by December 18",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+          "category": "musique",
+          "published_at": "2026-12-02T11:18:09+00:00",
+          "summary": "The records of user prompts and the tracks the AI platform generated are the latest evidence in Sony Music's copyright fight with Udio.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a4bdc08f6307",
+          "title": "AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique",
+          "source": "Next INpact",
+          "url": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/",
+          "category": "ia",
+          "published_at": "2026-12-02T10:36:31+00:00",
+          "summary": "Dans le cadre de sa conférence re:Invent, AWS a déployé un déluge d’annonces de nouveaux produits. La plupart concernent l’intelligence artificielle, avec notamment l’arrivée du tout premier modèle à poids ouverts de l’entreprise, Ergo. re:Invent est la grand-messe annuelle…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1bbbc48b51e3",
+          "title": "Semi-conducteurs : le plan de la France pour renforcer sa souveraineté",
+          "source": "Next INpact",
+          "url": "https://next.ink/270993/semi-conducteurs-le-plan-de-la-france-pour-renforcer-sa-souverainete/",
+          "category": "ia",
+          "published_at": "2026-12-02T09:48:52+00:00",
+          "summary": "Le gouvernement vient de présenter sa « stratégie électronique » pour les 10 ans à venir, visant à faire de la France rien de moins qu’un leader dans plusieurs domaines. Trois piliers avec des objectifs ambitieux sont détaillés, avec une enveloppe de 550 millions d’euros… déjà…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f281457b03c4",
+          "title": "Apple accuse OpenAI d’avoir dérobé 481 secrets d’affaires",
+          "source": "Next INpact",
+          "url": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/",
+          "category": "ia",
+          "published_at": "2026-12-02T08:28:00+00:00",
+          "summary": "La bataille de prétoire entre Apple et OpenAI lancée par le constructeur de Cupertino en juillet se poursuit. La plainte s&#8217;est enrichie le 30 novembre avec l&#8217;ajout de nouveaux détails visant à démontrer l&#8217;ampleur du vol de secrets industriels par le créateur de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0a9b830eb790",
+          "title": "Times Music to spotlight rising Indian rap talent via OnePlus Audio Sessions",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/times-music-to-spotlight-rising-indian-rap-talent-via-oneplus-audio-sessions/",
+          "category": "musique",
+          "published_at": "2026-12-02T08:20:19+00:00",
+          "summary": "Another week and another brand has announced an Indian hip-hop-focused IP. This time, its mobile maker OnePlus that’s tied up with the label Times Music to launch the OnePlus Audio [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "36cc909bd4db",
+          "title": "Meta lance la commercialisation du Charm, un galet pour parler à Muse sans smartphone",
+          "source": "Next INpact",
+          "url": "https://next.ink/271476/meta-lance-la-commercialisation-du-charm-un-galet-pour-parler-a-muse-sans-smartphone/",
+          "category": "ia",
+          "published_at": "2026-12-02T08:00:00+00:00",
+          "summary": "Après une présentation surprise fin septembre, Meta a lancé à la vente son Muse Charm. Ce petit boîtier qui rappelle un Tamagotchi est vendu 299 dollars aux États-Unis. C&#8217;est une nouvelle tentative de prouver que les appareils entièrement dédiés à l&#8217;IA ont un avenir.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "93fc0ba514b6",
+          "title": "Delhi restaurant Kaméi has launched an “electronic-first” record label",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/02/delhi-restaurant-kamei-has-launched-an-electronic-first-record-label/",
+          "category": "musique",
+          "published_at": "2026-12-02T06:55:26+00:00",
+          "summary": "Delhi-based pan-Asian restaurant and bar Kaméi has launched an “electronic-first” label, Kaméi Records, whose “signature sound seamlessly blends Asian-inspired rhythms with house music”. Each release from the establishment, which hosts [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d8e2f097311d",
+          "title": "NVIDIA : Jensen Huang admet « de graves erreurs », mais il a du mal à convaincre",
+          "source": "Next INpact",
+          "url": "https://next.ink/271488/nvidia-jensen-huang-admet-de-graves-erreurs-mais-il-a-du-mal-a-convaincre/",
+          "category": "ia",
+          "published_at": "2026-12-02T06:45:45+00:00",
+          "summary": "Jensen Huang était auditionné ce mardi 1er décembre par la commissions des affaires étrangères et la commission de la Chine de la Chambre des représentants. L&#8217;événement se déroulait à huis clos, mais le grand public aura l&#8217;occasion d&#8217;entendre les explications…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "534081e34b14",
           "title": "‘A Real Inspiration’: Rick Astley, Bros, Nik Kershaw & More Remember Go West’s Richard Drummie",
