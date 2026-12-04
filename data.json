@@ -1,9 +1,614 @@
 {
-  "generated_at": "2026-12-03T10:14:45.078223+00:00",
+  "generated_at": "2026-12-04T16:59:51.510284+00:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "articles": [
+        {
+          "id": "c8f26482bda4",
+          "title": "Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA",
+          "source": "Next INpact",
+          "url": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
+          "category": "ia",
+          "published_at": "2026-12-04T16:58:00+00:00",
+          "summary": "Free a annoncé par mail à ses abonnés une mise à jour de la politique de confidentialité qui encadre l&#8217;utilisation de leurs données personnelles. L&#8217;opérateur invoque l&#8217;intérêt légitime pour justifier l&#8217;entraînement de ses IA, et mentionne le fait que ces…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "354aa63e0164",
+          "title": "Wikipédia lance son opération « Noël sans IA »",
+          "source": "Next INpact",
+          "url": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
+          "category": "ia",
+          "published_at": "2026-12-04T16:40:00+00:00",
+          "summary": "Suite au récent partenariat entre Next et Wikimédia, l&#8217;encyclopédie se retrouve à devoir nettoyer, corriger ou remplacer plus de 30 000 références et notes de bas de page émanant de 2 187 sites d’infos identifiés par Next comme étant générés par IA. Elle propose aux…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ecd4ed595457",
+          "title": "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
+          "category": "ia",
+          "published_at": "2026-12-04T16:30:36+00:00",
+          "summary": "Intermarché prépare le retour de son loup « mal-aimé ». Une nouvelle publicité est attendue. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce défectueuse, la peluche ne sera pas livrée avant Noël 2026.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c1a068efefab",
+          "title": "Le PDG du CNRS impose sa réorganisation malgré les réticences de certaines communautés",
+          "source": "Next INpact",
+          "url": "https://next.ink/271511/le-pdg-du-cnrs-impose-sa-reorganisation-malgre-les-reticences-de-certaines-communautes/",
+          "category": "ia",
+          "published_at": "2026-12-04T16:23:33+00:00",
+          "summary": "Le nouveau PDG du CNRS, Thierry Dauxois, veut imposer son projet de réorganisation de l&#8217;organisme de manière intégrale. Le conseil scientifique s&#8217;est pourtant prononcé contre la fusion des instituts de maths et informatique et estime le calendrier « irréaliste ».…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d4cc870dc41e",
+          "title": "Cynthia Erivo Continues Her Bond Theme Campaign & Clarifies One Important Detail: ‘I’m Not Interested in Playing Bond’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/cynthia-erivo-doubles-down-james-bond-theme-campaign-watch-1236395400/",
+          "category": "ia",
+          "published_at": "2026-12-04T16:22:57+00:00",
+          "summary": "\"I know people have put that out there,\" she said on The Tonight Show Starring Jimmy Fallon about suggestions that she wanted to be in the next 007 film.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3530ece25039",
+          "title": "La Lenovo Legion Go S revient à un super prix grâce à une promotion, à temps pour Noël",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2392389-la-lenovo-legion-go-s-revient-a-un-super-prix-grace-a-une-promotion-a-temps-pour-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-04T15:57:23+00:00",
+          "summary": "[Deal du jour] Juste après le Black Friday, PC Componentes fait passer la Lenovo Legion Go S à 552,21 €. Cette console portable tourne sous SteamOS, le système du Steam Deck, et vous permet d'emporter votre bibliothèque Steam partout.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "30eb4874c532",
+          "title": "Kubii et DoorDash victimes de fuites de données",
+          "source": "Next INpact",
+          "url": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
+          "category": "ia",
+          "published_at": "2026-12-04T15:49:13+00:00",
+          "summary": "Les fuites de données se suivent sans nécessairement se ressembler. Au tour de Kubii et DoorDash d&#8217;être touchés par des incidents de sécurité qui vont alimenter des campagnes de hameçonnage. Kubii, revendeur de produits électroniques (dont Raspberry Pi en France), a…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ec3592de74a6",
+          "title": "La France votera en faveur de la conduite assistée de Tesla",
+          "source": "Next INpact",
+          "url": "https://next.ink/272345/la-france-votera-en-faveur-de-la-conduite-assistee-de-tesla/",
+          "category": "ia",
+          "published_at": "2026-12-04T15:42:52+00:00",
+          "summary": "La France votera en faveur du déploiement du système de conduite assistée de Tesla dans l&#8217;Union européenne. Il manque encore quelques voix des États membres pour que le vote, prévu le 15 décembre, aboutisse à une autorisation du FSD. En juillet, Philippe Tabarot, le…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4e9cfebce976",
+          "title": "Ne vous laissez pas avoir par les réseaux sociaux : vous pourrez faire des virements à Noël",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-04T15:35:00+00:00",
+          "summary": "Comme tous les ans, des titres alarmistes annoncent des virements bancaires « impossibles » pendant les fêtes. La fermeture du système européen ne dure pourtant que trois jours à Noël, soit un simple week-end prolongé, et ne concerne pas les virements instantanés ou Wero.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b457ce29c10e",
+          "title": "Pourquoi BYD s’intéresse à un second terrain en France ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2392473-pourquoi-byd-sinteresse-a-un-second-terrain-en-france.html",
+          "category": "ia",
+          "published_at": "2026-12-04T15:21:46+00:00",
+          "summary": "Quelques jours après avoir confirmé ses discussions pour reprendre l’usine d’Hambach en Moselle, le patron de BYD a été aperçu arpentant un terrain de 150 hectares à Rivesaltes, près de Perpignan. BYD y envisage une usine de batteries.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7e8bc81f78aa",
+          "title": "Bluesky & co : le protocole AT a maintenant ses Spaces privés",
+          "source": "Next INpact",
+          "url": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/",
+          "category": "ia",
+          "published_at": "2026-12-04T15:11:00+00:00",
+          "summary": "Le protocole sur lequel repose Bluesky permet désormais de publier des contenus réservés à un cercle choisi. Disponibles en bêta, ces « Spaces » filtrent l&#8217;accès, mais les données ne sont pas chiffrées. Sur le protocole AT – souvent appelé atproto –, chaque compte stocke…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "aa8d9e6f2334",
+          "title": "GALE Joins Billboard No. 1s Spain, Part of Starlite Occident Madrid Programming",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/gale-joins-billboard-no-1s-spain-starlite-occident-madrid-1236395370/",
+          "category": "musique",
+          "published_at": "2026-12-04T15:00:00+00:00",
+          "summary": "Previously announced performers include Antonio Orozco, Niña Pastori, Abraham Mateo and more.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "70a901ca7e05",
+          "title": "Travis Malloy Partners With gamma. as Label’s First Inspirational Artist",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/travis-malloy-partners-gamma-first-inspirational-artist/",
+          "category": "musique",
+          "published_at": "2026-12-04T15:00:00+00:00",
+          "summary": "\"Total Praise (ATL Mix)\" is the first release under the new partnership.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e5a9fa93309e",
+          "title": "Pourquoi Next se dote d’une charte sur l’IA générative",
+          "source": "Next INpact",
+          "url": "https://next.ink/271836/pourquoi-next-se-dote-dune-charte-sur-lia-generative/",
+          "category": "ia",
+          "published_at": "2026-12-04T14:35:00+00:00",
+          "summary": "Next publie la charte qui encadre les usages de l&#8217;IA générative au sein de sa rédaction. Ce document formalise l&#8217;engagement, jusqu&#8217;ici tacite, selon lequel la rédaction s&#8217;interdit de recourir à des outils d&#8217;IA générative dans la rédaction ou…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "642d9e014c92",
+          "title": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html",
+          "category": "ia",
+          "published_at": "2026-12-04T14:25:28+00:00",
+          "summary": "D'après le New York Times de ce jeudi 3 décembre 2026, la NSA a demandé ces dernières semaines à OpenAI et Anthropic de suspendre leurs recherches en cryptographie. Elle voudrait aussi que la suite de ces travaux revienne à une petite équipe en lien étroit avec elle.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "dbeb7d93dfd5",
+          "title": "« Made in Europe » ou « Made with Europe » : les Vingt-Sept n’arrivent pas toujours à trancher pour l’automobile",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2392173-made-in-europe-ou-made-with-europe-les-vingt-sept-narrivent-pas-toujours-a-trancher-pour-lautomobile.html",
+          "category": "ia",
+          "published_at": "2026-12-04T14:21:00+00:00",
+          "summary": "Ce jeudi 3 décembre à Bruxelles, les Vingt-Sept ne se sont pas mis d'accord sur la liste des pays hors UE dont les pièces compteront comme européennes pour les voitures électriques aidées. L'Irlande, qui préside le Conseil de l'UE, veut un accord d'ici le 9 décembre.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e48357975be8",
+          "title": "Don Toliver’s ‘NITROUS’: All 16 Tracks Ranked",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/don-toliver-nitrous-tracks-ranked/",
+          "category": "musique",
+          "published_at": "2026-12-04T14:16:59+00:00",
+          "summary": "Toliver spins the block for round two in 2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1d64066a7be0",
+          "title": "Retour du loup d’Intermarché : à quelle heure et sur quelle chaîne sera dévoilée la nouvelle publicité de Noël ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/politique/2391845-retour-du-loup-dintermarche-a-quelle-heure-et-sur-quelle-chaine-sera-devoilee-la-nouvelle-publicite-de-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-04T14:15:45+00:00",
+          "summary": "Intermarché va enfin diffuser Le Mal-Aimé 2, la suite de sa précédente publicité de Noël qui avait ému Internet fin 2025. La nouvelle publicité sera révélée ce samedi 5 décembre 2026. Mais à quelle heure exacte, et où pourra-t-on la découvrir ? Intermarché a donné les détails à…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c5718fe3ed75",
+          "title": "1 004 secondes de feu : le moteur de New Glenn bat son record, pendant que la fusée reste clouée au sol",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2392297-1-004-secondes-de-feu-le-moteur-de-new-glenn-bat-son-record-pendant-que-la-fusee-reste-clouee-au-sol.html",
+          "category": "ia",
+          "published_at": "2026-12-04T14:15:34+00:00",
+          "summary": "Le BE-3U, le moteur de l'étage supérieur de la fusée New Glenn, a tourné 1&nbsp;004 secondes d'affilée lors d'un essai au sol. Pour Dave Limp, CEO de Blue Origin, c'est un record pour ce programme, alors que la fusée elle-même n'a plus volé depuis avril 2026 et reste clouée au…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e13ce6321583",
+          "title": "Datacenters dans l’espace : le plan de NVIDIA et SpaceX, Google tempère, l’Europe avance",
+          "source": "Next INpact",
+          "url": "https://next.ink/272141/datacenters-dans-lespace-le-plan-de-nvidia-et-spacex-google-tempere-leurope-avance/",
+          "category": "ia",
+          "published_at": "2026-12-04T14:04:19+00:00",
+          "summary": "Sur beaucoup de projets, l’acceptation est un sujet sensible. Centrale nucléaire, déchetterie, centre de traitement des eaux, usines chimiques et datacenters sont des exemples que l’on peut résumer à une expression : « Pas dans mon arrière-cour ». Pour les datacenters, pour…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9644aaf93707",
+          "title": "Britney Spears Overjoyed to Spend Holidays With Sons, Says Watching Them Grow into Strong, Smart Men Is ‘A Dream Come True For a Mom’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/britney-spears-talks-spending-thanksgiving-louisiana-sons-1236395272/",
+          "category": "ia",
+          "published_at": "2026-12-04T13:50:49+00:00",
+          "summary": "Spears said she went back home to Louisiana for Thanksgiving and took her eldest, Sean Preston, 21, to New York.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "802df5913395",
+          "title": "comScore says ‘creator media’ is much better value than TV ads",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/comscore-says-creator-media-is-much-better-value-than-tv-ads/",
+          "category": "ia",
+          "published_at": "2026-12-04T13:30:00+00:00",
+          "summary": "Research firm comScore has been digging into the comparative value of TV ads and ‘creator media’ campaigns, claiming that “the $11.6 billion spent on advertising in creator content in 2026 would have cost $61.6 billion on linear TV to deliver the same level of advertising…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5d691f850ed9",
+          "title": "‘Music Upfront’ event aims to sell brands on artist partnerships",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/music-upfront-event-aims-to-sell-brands-on-artist-partnerships/",
+          "category": "musique",
+          "published_at": "2026-12-04T13:30:00+00:00",
+          "summary": "In TV-land, the ‘upfronts’ are the annual events where broadcasters and video-streaming services pitch their upcoming shows to brands and media buyers, seeking advertising commitments before those series launch.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "87bb939cc594",
+          "title": "TikTok Awards US reveal its breakthrough music artists of 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/tiktok-awards-us-reveal-its-breakthrough-music-artists-of-2026/",
+          "category": "musique",
+          "published_at": "2026-12-04T13:30:00+00:00",
+          "summary": "TikTok’s US arm is holding its latest awards in January, with a glitzy Los Angeles event as well as an on-platform livestream. Music will be part of the night in a couple of categories.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "aad77cb83d36",
+          "title": "Roblox bolsters its music catalogue with Epidemic Sound deal",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/roblox-bolsters-its-music-catalogue-with-epidemic-sound-deal/",
+          "category": "musique",
+          "published_at": "2026-12-04T13:30:00+00:00",
+          "summary": "One of Roblox’s key music moves in recent years has been to grow the catalogue of tracks available in its Creator Store, which its community of developers can use in their games on a royalty-free basis.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fe056b61c726",
+          "title": "Now owned by UMG, distributor CD Baby gets a major revamp",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/now-owned-by-umg-distributor-cd-baby-gets-a-major-revamp/",
+          "category": "musique",
+          "published_at": "2026-12-04T13:30:00+00:00",
+          "summary": "When UMG’s Virgin Music Group was preparing to acquire Downtown Music Holdings, it promised more investment for its infrastructure and services. Distributor CD Baby’s relaunch this week is one of the first signs of what that means.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "65de225ed047",
+          "title": "Tesla FSD : la France change d’avis et soutiendra son déploiement au vote européen",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2392281-tesla-fsd-la-france-change-davis-et-soutiendra-son-deploiement-au-vote-europeen.html",
+          "category": "ia",
+          "published_at": "2026-12-04T12:39:58+00:00",
+          "summary": "La France votera en faveur du FSD, la conduite assistée de Tesla, lors du vote européen du 15 décembre 2026. Le ministre des Transports, Philippe Tabarot, l’a annoncé ce vendredi 4 décembre, après des essais sur route menés par ses services et des modifications apportées par…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "94478ef73798",
+          "title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
+          "category": "ia",
+          "published_at": "2026-12-04T12:30:30+00:00",
+          "summary": "L’annonce était attendue depuis… le mois d’avril, après l’annonce de Sébastien Lecornu d’un plan pour renforcer la cybersécurité de l’État et essayer de stopper l’hémorragie des «&#160;fuites » de données. Face à l’urgence, le détail devait arriver dans la semaine… mais ce n’est…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1521546ae838",
+          "title": "2026 AI Song Contest showcases creativity of human musicians",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+          "category": "musique",
+          "published_at": "2026-12-04T12:30:00+00:00",
+          "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fd8224eaa4c9",
+          "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+          "category": "ia",
+          "published_at": "2026-12-04T12:00:00+00:00",
+          "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5186ebe3c104",
+          "title": "Warner : jeux vidéo, cinéma, l’entreprise pourrait licencier 50% de son effectif",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2392175-warner-jeux-video-cinema-lentreprise-pourrait-licencier-50-de-son-effectif.html",
+          "category": "ia",
+          "published_at": "2026-12-04T12:00:00+00:00",
+          "summary": "Deux mois seulement après le rachat pharaonique de Warner Bros. Discovery par Paramount Skydance pour 111 milliards de dollars (environ 99 milliards d'euros), Hollywood découvre l'ampleur des suppressions d'emplois qui se préparent. Selon le Los Angeles Times, ça risque de faire…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0626e46818bb",
+          "title": "Avengers Endgame : on sait enfin qui a harcelé « Fat Thor » dans Fortnite",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2392125-avengers-endgame-on-sait-enfin-qui-a-harcele-fat-thor-dans-fortnite.html",
+          "category": "ia",
+          "published_at": "2026-12-04T11:45:00+00:00",
+          "summary": "L'un des plus gros mystères du film Avengers: Endgame a enfin été résolu. Noobmaster69, le joueur de Fortnite qui insultait Korg et s'attirait les menaces de Thor, est en réalité… Shang-Chi ! Ou plutôt Simu Liu, son interprète.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a90cf884a452",
+          "title": "Six languages feature in YouTube’s top ten songs of 2026 in India",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/six-languages-feature-in-youtubes-top-ten-songs-of-2026-in-india/",
+          "category": "musique",
+          "published_at": "2026-12-04T10:41:02+00:00",
+          "summary": "How do you prevent catalogue tracks from clogging up your year-end chart? You only include “songs that debuted in 2026 or saw significant year-over-year growth”. That’s what YouTube has done, [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4704dabf4dfd",
+          "title": "Pop tops Spotify’s 2026 year-end India chart (but Bollywood remains biggest genre)",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/pop-tops-spotifys-2026-year-end-india-chart-but-bollywood-remains-biggest-genre/",
+          "category": "musique",
+          "published_at": "2026-12-04T10:40:13+00:00",
+          "summary": "Seven out of Spotify’s top ten songs of 2026 for India are pop hits, up from five in 2025. That’s the strongest showing yet for the genre, which has steadily [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6f88413b4518",
+          "title": "Elon Musk promet un « hybride Airbnb-Uber » avec le Cybercab, mais son propre contrat dit le contraire",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2391833-elon-musk-promet-un-hybride-airbnb-uber-avec-le-cybercab-mais-son-propre-contrat-dit-le-contraire.html",
+          "category": "ia",
+          "published_at": "2026-12-04T10:31:33+00:00",
+          "summary": "Elon Musk a confirmé que Tesla vendra ses premiers Cybercab à des particuliers d'ici à la fin du mois de décembre 2026, à 29 990 dollars (environ 27 600 euros hors taxes) plus un abonnement obligatoire. En revanche, il n'a donné aucune date pour qu'ils puissent les louer comme…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f18e4de56f79",
+          "title": "Amazon fait perdre plus de 300 € au grand téléviseur Samsung Mini LED de 75 pouces sorti cette année",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2391975-amazon-fait-perdre-plus-de-300-e-au-grand-televiseur-samsung-mini-led-de-75-pouces-sorti-cette-annee.html",
+          "category": "ia",
+          "published_at": "2026-12-04T10:23:23+00:00",
+          "summary": "[Deal du jour] À trois semaines de Noël, Amazon baisse le prix d'un des téléviseurs Mini LED de la gamme 2026 de Samsung. Le M70H en 75 pouces passe à 679,98 € au lieu de 999 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e8c1397c0fbf",
+          "title": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
+          "source": "Next INpact",
+          "url": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
+          "category": "ia",
+          "published_at": "2026-12-04T10:01:54+00:00",
+          "summary": "Après avoir inauguré sa nouvelle famille Qwen4 avec un énorme modèle Max mi-novembre, Alibaba vient de mettre à disposition un LLM beaucoup plus réduit, Qwen4-35B-A3B, avec ses poids. Il repose sur une architecture hybride, comme un nombre croissant d’autres modèles. Le 4…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "69644ce5c02b",
+          "title": "How Tiffany Day is building her UK fanbase with a smart live strategy",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/how-tiffany-day-is-building-her-uk-fanbase-with-a-smart-live-strategy/",
+          "category": "musique",
+          "published_at": "2026-12-04T10:00:00+00:00",
+          "summary": "Tiffany Day started 2026 with around 390,000 monthly listeners on Spotify. According to Chartmetric, she's now at 1.68m, more than four times as many. Her Instagram following has gone from 190k to 472k in the same period, and TikTok from 94k to 210k.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1769cafc2248",
+          "title": "Britney Spears marks 45th birthday with unseen photos in free WeTransfer zine",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/britney-spears-marks-45th-birthday-with-unseen-photos-in-free-wetransfer-zine/",
+          "category": "musique",
+          "published_at": "2026-12-04T10:00:00+00:00",
+          "summary": "While Britney Spears has said she is effectively retired from the music business, this year has already brought five previously unreleased Britney songs as part of the 25th anniversary reissue of her third album, Britney. Now fans are getting more new content.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2e1239948923",
+          "title": "TikTok views down 48% in 2026, but hashtags still help",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/04/tiktok-views-down-48-in-2026-but-hashtags-still-help/",
+          "category": "ia",
+          "published_at": "2026-12-04T10:00:00+00:00",
+          "summary": "Social media management company Metricool has published its annual State of Social Media report, based on more than 317m posts from 2.2m accounts.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ad53bd8a7567",
+          "title": "Bruxelles reproche à Meta de laisser passer trop de pubs frauduleuses",
+          "source": "Next INpact",
+          "url": "https://next.ink/272134/bruxelles-reproche-a-meta-de-laisser-passer-trop-de-pubs-frauduleuses/",
+          "category": "ia",
+          "published_at": "2026-12-04T07:45:02+00:00",
+          "summary": "Des millions de publicités frauduleuses ont cumulé des milliards d’affichages sur Facebook et Instagram dans l’Union européenne. Dans ses conclusions préliminaires, la Commission estime que Meta a mal évalué les risques pour ses utilisateurs et n’en a pas fait assez pour les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6942ed812d0f",
+          "title": "NVIDIA : jeu de massacre au Sénat pour Jensen Huang",
+          "source": "Next INpact",
+          "url": "https://next.ink/272131/nvidia-jeu-de-massacre-au-senat-pour-jensen-huang/",
+          "category": "ia",
+          "published_at": "2026-12-04T06:08:00+00:00",
+          "summary": "Rude semaine pour Jensen Huang. Le patron de NVIDIA a été auditionné par deux fois à Washington, d&#8217;abord mardi 1er décembre à huis clos par la commission des affaires étrangères et la commission de la Chine de la Chambre des représentants. Puis ce jeudi 3 décembre, cette…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "articles": [
+        {
+          "id": "2a94dbb59129",
+          "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/too-lost-acquires-catalog-of-dubai-based-electronic-label-goodbrother/",
+          "category": "musique",
+          "published_at": "2026-12-03T20:21:01+00:00",
+          "summary": "The deal also starts a long-term strategic partnership, and the label behind more than 50 artist brands will continue to operate independently.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a46a2d4f7094",
+          "title": "Roblox partners with Epidemic Sound to bring royalty-free music to games and on-platform creator content",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/roblox-partners-with-epidemic-sound-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/",
+          "category": "musique",
+          "published_at": "2026-12-03T20:19:56+00:00",
+          "summary": "Game creators will be able to use Epidemic Sound's tracks via Roblox's Creator Store.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "142fd85de9a4",
+          "title": "‘Dhurandhar’ hits capture four spots on JioSaavn’s 2026 top ten",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/03/dhurandhar-hits-capture-four-spots-on-jiosaavns-2026-top-ten/",
+          "category": "musique",
+          "published_at": "2026-12-03T18:00:40+00:00",
+          "summary": "Given that it spent 29 weeks at the top of its weekly chart, it’s no surprise that ‘Gehra Hua’, from the soundtrack of Dhurandhar, was announced as the most-streamed song [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cc1c65816b6d",
+          "title": "2026 Spotify Wrapped for Artists",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/03/2026-spotify-wrapped-for-artists/",
+          "category": "musique",
+          "published_at": "2026-12-03T16:39:38+00:00",
+          "summary": "It’s Spotify Wrapped week and for 2026, Spotify’s annual Wrapped for Artists experience is shifting focus beyond headline vanity metrics to give artists and their teams deeper insights into \"the real people behind the numbers\". In a preview briefing earlier this week we asked…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "dffdde1cf96a",
+          "title": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
+          "source": "Next INpact",
+          "url": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
+          "category": "ia",
+          "published_at": "2026-12-03T16:29:00+00:00",
+          "summary": "Au-delà des réseaux sociaux, l&#8217;ingérence russe peut passer par d&#8217;autres outils numériques. En Moldavie, les chercheurs Kevin Limonier et Maxime Audinet ont pu constater l&#8217;utilisation de boîtiers&#160;IPTV pour contourner le blocage de la TV russe et aussi la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e44ba468cd74",
+          "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+          "category": "musique",
+          "published_at": "2026-12-03T16:23:29+00:00",
+          "summary": "Influur raised a $10 million Series A in November 2024, led by Point72 Ventures and HTwenty Capital.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6e222fbdb775",
+          "title": "KIDS Act : le Sénat veut durcir les règles pour toutes les plateformes",
+          "source": "Next INpact",
+          "url": "https://next.ink/272098/kids-act-le-senat-veut-durcir-les-regles-pour-toutes-les-plateformes/",
+          "category": "ia",
+          "published_at": "2026-12-03T16:01:24+00:00",
+          "summary": "La commission des affaires européennes du Sénat met son grain de sel dans le KIDS Act européen. Elle approuve les restrictions graduées selon l’âge et propose notamment un contrôle parental commun à plusieurs services et des règles de sécurité pour les plateformes de jeux vidéo.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e4b8c8152ef2",
+          "title": "Tunji Balogun to join Warner Records as President, Urban Music",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/tunji-balogun-to-join-warner-records-as-president-urban-music/",
+          "category": "musique",
+          "published_at": "2026-12-03T14:55:08+00:00",
+          "summary": "Keep Cool, the label Balogun co-founded, will join Warner Records\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "86664ace3b5c",
+          "title": "Federica Tremolada named President of Sony Music Italy, as Andrea Rosi retires after 16 years",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/federica-tremolada-named-president-of-sony-music-italy-as-andrea-rosi-retires-after-16-years/",
+          "category": "musique",
+          "published_at": "2026-12-03T14:45:16+00:00",
+          "summary": "Tremolada was YouTube's first employee in Italy. She starts at Sony Music on January 1, 2027.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fa66c54a9585",
+          "title": "Agents personnels : OpenAI fait débouler ses dots sur l’Europe",
+          "source": "Next INpact",
+          "url": "https://next.ink/272003/agents-personnels-openai-fait-debouler-ses-dots-sur-leurope/",
+          "category": "ia",
+          "published_at": "2026-12-03T14:34:21+00:00",
+          "summary": "OpenAI vient de lancer ses dots à l’assaut de l’Europe, y compris en France. Réservé aux clients disposant au minimum d&#8217;un abonnement ChatGPT Plus, le service permet de se créer un assistant personnel pour lui confier de multiples tâches. La question de la vie privée se…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ccfb2639d71c",
+          "title": "CD Baby relaunches distribution platform under Virgin Music Group – with ‘renewed focus on human artistry’",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/virgin-music-groups-cd-baby-relaunches-distribution-platform-with-renewed-focus-on-human-artistry/",
+          "category": "musique",
+          "published_at": "2026-12-03T14:30:50+00:00",
+          "summary": "CD Baby says its distribution, trends, and analytics are now supported by FUGA\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5649d7048ac9",
+          "title": "Forte de 167 milliards de dollars, la fondation OpenAI devient la plus riche des États-Unis",
+          "source": "Next INpact",
+          "url": "https://next.ink/271894/forte-de-167-milliards-de-dollars-la-fondation-openai-devient-la-plus-riche-des-etats-unis/",
+          "category": "ia",
+          "published_at": "2026-12-03T13:39:00+00:00",
+          "summary": "En octobre, la fondation OpenAI annonçait vouloir créer un fonds philanthropique de 25 milliards de dollars. Sa déclaration fiscale révèle que, fin 2025, elle détenait 26,8 milliards de dollars d&#8217;actions OpenAI, plus environ 140,2 milliards de capitaux propres. En 2025,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3ce528e41b50",
+          "title": "‘Future of Jobs’ report predicts which roles will be most impacted by AI",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/03/future-of-jobs-report-predicts-which-roles-will-be-most-impacted-by-ai/",
+          "category": "musique",
+          "published_at": "2026-12-03T13:30:00+00:00",
+          "summary": "We write a lot about the issues around AI music, but how AI is going to affect jobs within the music industry is just as important. A new report from the World Economic Forum may spark some more debate around that.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ea9e12830251",
+          "title": "Twitch CEO to step down (but he’ll still be streaming on it)",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/03/twitch-ceo-to-step-down-but-hell-still-be-streaming-on-it/",
+          "category": "musique",
+          "published_at": "2026-12-03T13:30:00+00:00",
+          "summary": "Twitch CEO Dan Clancy has announced that he is stepping down after seven years at Amazon’s livestreaming platform, including four years in the top job.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "262b2bbafea0",
+          "title": "PRS for Music joins Koda’s copyright lawsuit against Suno in Denmark, citing songs by a-ha, Coldplay, Oasis and Wham!",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/",
+          "category": "musique",
+          "published_at": "2026-12-03T12:33:20+00:00",
+          "summary": "Suno's legal fight in Denmark widens as the UK's PRS joins Koda's lawsuit\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "49306a236a4e",
+          "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+          "category": "institutionnel",
+          "published_at": "2026-12-03T12:00:00+00:00",
+          "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ab7ea32aa304",
+          "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/air2026",
+          "category": "ia",
+          "published_at": "2026-12-03T12:00:00+00:00",
+          "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16&amp;nbsp;novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "07a73b20a9db",
+          "title": "Les États-Unis sonnent l’alerte générale sur le chiffrement… sans dire pourquoi",
+          "source": "Next INpact",
+          "url": "https://next.ink/271829/les-etats-unis-sonnent-lalerte-generale-sur-le-chiffrement-sans-dire-pourquoi/",
+          "category": "ia",
+          "published_at": "2026-12-03T10:52:54+00:00",
+          "summary": "Entreprises privées et institutions publiques des États-Unis s’unissent pour mettre en garde contre les avancées de l’IA sur la cybersécurité et… « That&#8217;s all folks » ? D’une certaine manière oui, mais en creusant il y a davantage. Dans un communiqué commun, l’Office of…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "c285d63f9ff9",
           "title": "L’Europe vote le 15 décembre sur le FSD de Tesla, mais une ONG demande aux États de dire non",
