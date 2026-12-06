@@ -1,9 +1,234 @@
 {
-  "generated_at": "2026-12-05T17:13:33.988736+00:00",
+  "generated_at": "2026-12-06T17:08:50.746848+00:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "articles": [
+        {
+          "id": "7198c207ccc1",
+          "title": "Des cryptographes devinent ce que l’IA aurait cassé, Google Chrome va lâcher une partie des certificats HTTPS et une faille prend le contrôle de Linux sans un clic : on vous raconte la semaine Cyberguerre",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html",
+          "category": "ia",
+          "published_at": "2026-12-06T16:30:00+00:00",
+          "summary": "Trois actualités à retenir cette semaine dans le cyberespace, des cryptographes qui déduisent des consignes de la NSA quels algorithmes l'IA aurait fragilisés, Google qui annonce que Chrome cessera de faire confiance à une partie des certificats HTTPS dans la foulée, et une…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1228a8e6a5d0",
+          "title": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/",
+          "category": "ia",
+          "published_at": "2026-12-06T16:28:32+00:00",
+          "summary": "The U.S. star is No. 1 on the Official Singles Chart after dethroning Jamie Miller's \"Babydoll\" after six weeks.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9fe935ea497c",
+          "title": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/cliff-richard-number-one-uk-album-chart-1236396328/",
+          "category": "musique",
+          "published_at": "2026-12-06T16:24:07+00:00",
+          "summary": "The 86-year-old has earned his eighth U.K. No. 1 album in total.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "23d3cc4e3dd1",
+          "title": "Disney+ : les meilleurs films de Noël sur la plateforme avec des classiques, mais pas que",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2391343-disney-les-meilleurs-film-de-noel-sur-la-plateforme-avec-des-classiques-mais-pas-que.html",
+          "category": "ia",
+          "published_at": "2026-12-06T14:30:00+00:00",
+          "summary": "Entre les grands classiques qu’on revoit tous les ans sans jamais s’en lasser et des films qui donnent le sourire sous le plaid, le catalogue de Disney+ a largement de quoi sauver vos soirées de décembre. Voici notre sélection des dix meilleurs films à lancer pour plonger dans…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d926d95886b",
+          "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+          "category": "ia",
+          "published_at": "2026-12-06T13:01:00+00:00",
+          "summary": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e907831be8c0",
+          "title": "Cet animal minuscule au look de crêpe marine se déplace sans neurones ni muscles",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html",
+          "category": "ia",
+          "published_at": "2026-12-06T11:31:00+00:00",
+          "summary": "Certains animaux ne possèdent pas de systèmes nerveux. Trichoplax adhaerens, un petit animal marin est capable d’interagir finement avec son environnement sans avoir besoin de neurones. Mieux connaître Trichoplax pourrait nous permettre de comprendre les stratégies que les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2d45147d888e",
+          "title": "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2392475-une-fusee-europeenne-2-fois-plus-puissante-quariane-6-1-000-satellites-starlink-sacrifies-bug-de-bepicolombo-le-recap-sciences-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-06T09:15:00+00:00",
+          "summary": "Le lanceur Spectrum Super Heavy, dévoilé par Isar Aerospace, est 2 fois plus puissant qu'Ariane 6. SpaceX désorbite environ 1 000 satellites Starlink, soit un peu plus de 9 % de sa constellation. Un bug a coupé les moteurs de la sonde BepiColombo en plein freinage. C'est le…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "214170e46e01",
+          "title": "On dirait une lampe à lave des années 70, mais ce petit radiateur réchauffe une pièce en quelques minutes",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html",
+          "category": "ia",
+          "published_at": "2026-12-06T08:25:00+00:00",
+          "summary": "Il a la taille d'une lampe de chevet, il en a presque l'allure, et pourtant ce n'est pas sa fonction. Avec son chapeau qui se soulève, le Dreo 720S permet de chauffer à 360° et peut sauver les pièces oubliées par le chauffage central. Je l'ai testé pendant deux semaines, voici…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ad692047eadb",
+          "title": "L’explosion des ventes de voitures électriques a une conséquence inattendue",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2392717-lexplosion-des-ventes-de-voitures-electriques-a-une-consequence-inattendue.html",
+          "category": "ia",
+          "published_at": "2026-12-06T07:38:00+00:00",
+          "summary": "On a longtemps reproché à la voiture électrique de ne pas décoller assez vite. Maintenant qu’elle prend son envol, l’industrie automobile est prise de court.&nbsp;Cette histoire de tempo était au cœur de l'édito de la newsletter Watt Else du 3 décembre 2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9091588e79b5",
+          "title": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
+          "category": "musique",
+          "published_at": "2026-12-06T07:05:54+00:00",
+          "summary": "The Houston star hit Studio 8H one day after releasing his sixth album.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a7a35d9d1aad",
+          "title": "Pourquoi vous devez jouer à la trilogie Xenoblade Chronicles sur Nintendo Switch 2",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2388239-pourquoi-vous-devez-jouer-a-la-trilogie-xenoblade-chronicles-sur-nintendo-switch-2.html",
+          "category": "ia",
+          "published_at": "2026-12-06T06:51:58+00:00",
+          "summary": "Alors que le monde entier a toujours les yeux rivés sur GTA 6, Nintendo achève de préparer ses joueurs à l'arrivée d'un certain Xenoblade Genesis en 2027. Au cours des derniers mois, la Switch 2 a en effet accueilli des versions améliorées de la trilogie Xenoblade Chronicles…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e46c87e85b57",
+          "title": "Amanda Seyfried & Don Toliver on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-amanda-seyfried-don-toliver-live-online-free-1236394251/",
+          "category": "musique",
+          "published_at": "2026-12-06T01:00:00+00:00",
+          "summary": "Livestream the actress hosting and rapper/singer performing on Dec. 5 — watch live online for free.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "articles": [
+        {
+          "id": "5e94dc00be31",
+          "title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
+          "category": "musique",
+          "published_at": "2026-12-05T23:08:51+00:00",
+          "summary": "Pope Leo XIV said he was happy to welcome a fellow Chicagoan to the Vatican.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "927fa42eaf82",
+          "title": "Comment précommander la peluche du louveteau d’Intermarché : prix, conditions et date de livraison",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html",
+          "category": "ia",
+          "published_at": "2026-12-05T21:50:09+00:00",
+          "summary": "Intermarché a ouvert ce samedi 5 décembre 2026 les précommandes de la peluche du louveteau, le nouveau personnage de sa publicité de Noël Le Mal-Aimé 2, à 19,90 €. Pour la peluche du grand loup, par contre, on ne peut que se préinscrire pour l'acheter.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fdb411934528",
+          "title": "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+          "category": "musique",
+          "published_at": "2026-12-05T21:34:00+00:00",
+          "summary": "The rap superstar brought “God’s Plan,” “Hotline Bling” and other hits to the game’s Chapter 7 finale.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "37106a2c0f36",
+          "title": "Loup mal-aimé d’Intermarché : comment s’inscrire pour acheter la peluche officielle ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-comment-sinscrire-pour-acheter-la-peluche-officielle.html",
+          "category": "ia",
+          "published_at": "2026-12-05T21:20:12+00:00",
+          "summary": "Intermarché a enfin officialisé le retour de son loup « mal-aimé ». Une nouvelle publicité a été dévoilée ce samedi 5 décembre 2026. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce défectueuse, la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b071d18ebb23",
+          "title": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/",
+          "category": "ia",
+          "published_at": "2026-12-05T19:58:42+00:00",
+          "summary": "The pop superstar discussed how she chooses collaborators in an interview with Julia Roberts for THR.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8228ab78800f",
+          "title": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+          "category": "ia",
+          "published_at": "2026-12-05T19:48:49+00:00",
+          "summary": "The pop superstar earns her 12th No. 1 at the format.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "24790356977b",
+          "title": "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
+          "category": "musique",
+          "published_at": "2026-12-05T19:25:34+00:00",
+          "summary": "Intermarché a dévoilé ce samedi 5 décembre 2026 la suite de sa publicité de Noël avec le loup « mal-aimé ». Cette fois, c'est la chanson Toi et moi contre le monde entier de Claude François qui accompagne le court-métrage animé. Vous pouvez l'écouter sur les différentes…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0ad87dd9b3bf",
+          "title": "Vous avez raté la publicité Intermarché du loup pour Noël 2026 ? Voici comment et où la revoir",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/politique/2392993-vous-avez-rate-la-publicite-intermarche-du-loup-pour-noel-2026-voici-comment-et-ou-la-revoir.html",
+          "category": "ia",
+          "published_at": "2026-12-05T19:00:24+00:00",
+          "summary": "Intermarché a finalement dévoilé la suite de sa publicité de Noël avec le loup « mal-aimé », ce samedi 5 décembre 2026. Vous avez loupé la diffusion du spot publicitaire en exclusivité sur France 2 à 19h50 ? Vous pouvez encore la voir, voici où et quand.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0350d7e99986",
+          "title": "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-05T18:30:00+00:00",
+          "summary": "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de&#160;GTA 6, l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseigne française relance les précommandes officielles de sa mascotte dès ce 5 décembre, sans livraison garantie avant…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "42565aaafe83",
+          "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+          "category": "ia",
+          "published_at": "2026-12-05T17:58:49+00:00",
+          "summary": "The ruling allows President Trump to shutter the arts institution, but blocks its immediate demolition.",
+          "summary_type": "extrait source"
+        },
         {
           "id": "7fc85b1758d5",
           "title": "10 mangas à offrir pour Noël à quelqu’un qui n’en a jamais lu",
