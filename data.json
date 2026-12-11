@@ -1,6 +1,586 @@
 {
-  "generated_at": "2026-12-09T23:27:08.413886+00:00",
+  "generated_at": "2026-12-11T01:33:06.124548+00:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "articles": [
+        {
+          "id": "15f504e4bd61",
+          "title": "Slayyyter & Robert De Niro Gang Up on Ashley Padilla in New ‘SNL’ Promos: ‘Girl, Stop Glazing’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/tv-film/slayyyter-robert-de-niro-snl-promos-ashley-padilla-1236402510/",
+          "category": "musique",
+          "published_at": "2026-12-11T01:27:40+00:00",
+          "summary": "De Niro is hosting for a fourth time &#38; Slayyyter is making her debut as a musical guest.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3b3670d41d88",
+          "title": "Justin Timberlake Discusses Janet Jackson, Britney Spears & DWI in New Docuseries: Here’s Where to Watch Free Online",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-justin-timberlake-2026-docuseries-free-online-1236402207/",
+          "category": "ia",
+          "published_at": "2026-12-11T01:00:00+00:00",
+          "summary": "The first two episodes of the four-part docuseries premiere Friday, Dec. 11, with the remaining installments arriving over the following two weeks.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e58713e6b846",
+          "title": "Coachella owner AEG explores IPO at potential $20 billion valuation (report)",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/coachella-owner-aeg-explores-ipo-at-potential-20-billion-valuation-report/",
+          "category": "ia",
+          "published_at": "2026-12-11T00:26:02+00:00",
+          "summary": "Some of those people said AEG could seek a valuation of around $20 billion, according to the report.\nSource",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "articles": [
+        {
+          "id": "2bc2ca37647d",
+          "title": "Don McLean’s Girlfriend Paris Dylan Mourns Musician’s Death: ‘My Rock, My Safe Space, My Best Friend’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/don-mclean-girlfriend-paris-dylan-death-reaction-1236402484/",
+          "category": "musique",
+          "published_at": "2026-12-10T23:31:41+00:00",
+          "summary": "She ended her remembrance with McLean's own lyrics, quoting his 1971 song \"Till Tomorrow\" alongside a broken-heart emoji.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "bb48a0d06c1b",
+          "title": "Fuerza Regida Can’t Yet Declare Victory in Record Deal Lawsuit, Rancho Humilde Argues",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/fuerza-regida-lawsuit-rancho-humilde-deal-feud-isnt-over/",
+          "category": "musique",
+          "published_at": "2026-12-10T23:13:42+00:00",
+          "summary": "The label's attorneys are still fighting to extend Fuerza's contract. In the meantime, they say all existing music must be distributed by Rancho.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0619ead33384",
+          "title": "U.S. Copyright Office to Review Music Modernization Act",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/u-s-copyright-office-review-music-modernization-act/",
+          "category": "musique",
+          "published_at": "2026-12-10T22:17:25+00:00",
+          "summary": "The review will scrutinize the Mechanical Licensing Collective operation, likely including its black box royalty distributions.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4e891cd310ac",
+          "title": "Cardi B Brings Boisterous ‘Live From NPR’s Tiny Desk’ Concert to Streaming Services: ‘Surprise Surprise’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-npr-tiny-desk-concert-streaming-1236402040/",
+          "category": "musique",
+          "published_at": "2026-12-10T21:39:42+00:00",
+          "summary": "The Bardi Gang asked and Cardi made it happen.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "261c271d0d7d",
+          "title": "Here’s How to Watch NBA Cup Finals 2026 Live Online Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/nba-cup-2026-basketball-tournament-live-online-free-1236399027/",
+          "category": "musique",
+          "published_at": "2026-12-10T21:30:35+00:00",
+          "summary": "The in-season tournament comes down to the last two teams — watch the finals on Friday, Dec. 11.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b17f59e5610b",
+          "title": "The Benefit Concert for Tibet House’s 40th Anniversary Will Be Its Last",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/tibet-house-40th-anniversary-concert-1236402317/",
+          "category": "musique",
+          "published_at": "2026-12-10T21:27:48+00:00",
+          "summary": "Philip Glass &#38; Friends returns to Carnegie Hall in March.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9e162f56f889",
+          "title": "María José Celebrates 35 Years in Pop Music, Overcoming Industry Changes: ‘There’s a New Wave of Super Talented Artists’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/maria-jose-35-years-pop-music-interview-1236402307/",
+          "category": "musique",
+          "published_at": "2026-12-10T21:25:17+00:00",
+          "summary": "The Mexican singer reflects on her career and reveals details about her upcoming album in an interview with Billboard Español.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "948b18894799",
+          "title": "MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/",
+          "category": "musique",
+          "published_at": "2026-12-10T20:18:38+00:00",
+          "summary": "Artists backing the initiative include Bruno Mars, Dave Matthews Band, Demi Lovato, Karol G, LCD Soundsystem, Leon Bridges, Matchbox Twenty, Nikki Glaser, Reba McEntire, Red Hot Chili Peppers, Rita Wilson, Taylor Hanson, and Tool, with more to be announced.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5ea54f38f1ad",
+          "title": "Warner’s ADA promotes Catherine Nicholls to GM of ANZ, hires ex-Believe exec Mashannoad Rinthamat to lead Southeast Asia",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/warners-ada-promotes-catherine-nicholls-to-gm-of-anz-hires-ex-believe-exec-mashannoad-rinthamat-to-lead-southeast-asia/",
+          "category": "ia",
+          "published_at": "2026-12-10T20:17:33+00:00",
+          "summary": "Nicholls, a 13-year ADA veteran, will be based in Melbourne, while Rinthamat will run the Southeast Asia business from Bangkok.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "60351df25816",
+          "title": "Live Nation and C3 Presents to build 6,000-capacity Longhorn Live arena next to Austin’s Moody Center",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/live-nation-and-c3-presents-to-build-6000-capacity-longhorn-live-arena-next-to-austins-moody-center/",
+          "category": "musique",
+          "published_at": "2026-12-10T20:17:13+00:00",
+          "summary": "The UT Austin venue is due to open in 2029 and will host around 95 promoted shows a year, as well as becoming the new home of Texas Volleyball\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3502efa2a2ca",
+          "title": "Bill Withers’ publisher reaches agreement in principle to settle copyright suit over Olivia Dean’s ‘I’ve Seen It’",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/bill-withers-publisher-reaches-agreement-in-principle-to-settle-copyright-suit-over-olivia-deans-ive-seen-it/",
+          "category": "ia",
+          "published_at": "2026-12-10T20:16:41+00:00",
+          "summary": "The terms have not been disclosed, and the deal would end the case without a ruling on whether Dean's song copies Just the Two of Us.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1ef6b2b9a482",
+          "title": "Ellie Goulding drops lawsuit against former managers Ben Mawson and Ed Millett",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/ellie-goulding-drops-lawsuit-against-former-managers-ben-mawson-and-ed-millett/",
+          "category": "ia",
+          "published_at": "2026-12-10T20:13:06+00:00",
+          "summary": "Lawyers for Mawson and Millett had said that their clients denied the allegations, and were defending Goulding's claim\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "07602e6905db",
+          "title": "Des satellites prêts, trop peu de lanceurs : Amazon s’en remet à la fusée Terran R qui n’a pas encore volé",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2398159-des-satellites-prets-trop-peu-de-lanceurs-amazon-sen-remet-a-la-fusee-terran-r-qui-na-pas-encore-vole.html",
+          "category": "ia",
+          "published_at": "2026-12-10T18:31:00+00:00",
+          "summary": "Amazon a réservé ce jeudi 10 décembre 2026 au moins 28 lancements de la fusée Terran R de Relativity Space pour ses satellites Leo, avec une option sur plus de 70 vols. Cette fusée n'a encore jamais décollé.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "169f2adf6739",
+          "title": "Elderbrook kicks of TikTok’s new ‘For You Sessions’ series",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/elderbrook-kicks-of-tiktoks-new-for-you-sessions-series/",
+          "category": "musique",
+          "published_at": "2026-12-10T17:51:48+00:00",
+          "summary": "TikTok has a new LIVE format for independent artists, and British artist Elderbrook is the first to take part. Each ‘For You Session’ mixes exclusive performances with a Q&amp;A and live chat with viewers. The first broadcast goes out tonight at 11.30pm GMT on @TikTokLIVE_US.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8eef755499c5",
+          "title": "« Mode Dieu à la frontière » : parti d’une simple recherche Bing, il pirate les systèmes qui délivrent les visas et passeports de plusieurs États",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html",
+          "category": "ia",
+          "published_at": "2026-12-10T17:47:55+00:00",
+          "summary": "Un chercheur indépendant a découvert de graves failles dans les systèmes de visas et de passeports de six pays, dont le Nigeria et l'Éthiopie. Présentées ce 10 décembre à Black Hat Europe, elles lui auraient donné accès à des millions de dossiers, et même le pouvoir de décider…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "248133965315",
+          "title": "Design italien, techno Huawei : l’étrange plan de Stellantis pour sauver Maserati",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2398029-design-italien-techno-huawei-letrange-plan-de-stellantis-pour-sauver-maserati.html",
+          "category": "ia",
+          "published_at": "2026-12-10T17:15:00+00:00",
+          "summary": "Stellantis vient d'officialiser l'alliance de Maserati avec le constructeur chinois JAC et deux structures liées à Huawei, pour électrifier un nouveau Levante attendu en 2028.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "26aba6798e8b",
+          "title": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+          "source": "Next INpact",
+          "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+          "category": "ia",
+          "published_at": "2026-12-10T17:09:20+00:00",
+          "summary": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d&#8217;eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l&#8217;eau associée à la production d’électricité (aux USA). Les chiffres sont des estimations d’estimations sur des données…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fe17067443ee",
+          "title": "Marvel dévoile la bande-originale d’Avengers Doomsday et spoile l’intégralité du scénario",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2397973-marvel-devoile-la-bande-originale-davengers-doomsday-et-spoile-lintegralite-du-scenario.html",
+          "category": "ia",
+          "published_at": "2026-12-10T16:52:00+00:00",
+          "summary": "Les frères Russo avaient pourtant supplié les fans de ne rien révéler sur Internet après les avant-premières… mais le pire ennemi d’Avengers: Doomsday reste finalement le service marketing de Marvel lui-même.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9ef6cd313663",
+          "title": "Le réalisateur d’Amélie Poulain, Jean-Pierre Jeunet, défend l’IA au cinéma",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html",
+          "category": "ia",
+          "published_at": "2026-12-10T16:47:21+00:00",
+          "summary": "Alors que son nouveau long-métrage Changer l’eau des fleurs vient de sortir au cinéma ce mercredi 9 décembre, Jean-Pierre Jeunet était l’invité de l’émission Clique sur Canal+. Interrogé sur la révolution de l’intelligence artificielle dans l’industrie du film, le réalisateur du…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "30cfdcb843a4",
+          "title": "TF1 veut racheter M6 pour 1,9 milliard d’euros : qu’arrivera-t-il aux chaînes et au streaming ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2397761-tf1-veut-racheter-m6-pour-19-milliard-deuros-quarrivera-t-il-aux-chaines-et-au-streaming.html",
+          "category": "ia",
+          "published_at": "2026-12-10T16:18:40+00:00",
+          "summary": "4 ans après l'échec de leur fusion, TF1 repart à l'assaut de M6. Le groupe Bouygues est entré le 9 décembre 2026 en négociations exclusives pour racheter son concurrent, valorisé 1,9 milliard d'euros. Le processus sera long : aucun rachat effectif ne pourra avoir lieu avant, au…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "31eae7c0994c",
+          "title": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+          "category": "ia",
+          "published_at": "2026-12-10T15:48:00+00:00",
+          "summary": "Personne ne devrait être viré par une IA. C&#8217;est du moins une des propositions du règlement sur les emplois de qualité (Quality Jobs Act), actuellement élaboré au sein de la Commission européenne. Une communication devrait avoir lieu le 15 décembre ; en cas…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3a2c18a08e6e",
+          "title": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
+          "source": "Next INpact",
+          "url": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
+          "category": "ia",
+          "published_at": "2026-12-10T15:30:48+00:00",
+          "summary": "Cloudflare cessera de proposer aux internautes belges son résolveur DNS public (1.1.1.1) à compter du 2 janvier 2027. L&#8217;entreprise dit n&#8217;avoir pas d&#8217;autre choix que d&#8217;interrompre le service en Belgique, en raison d&#8217;une ordonnance judiciaire qui…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d7f4a33cc21e",
+          "title": "Apache corrige une nouvelle faille critique dans son module HTTP/2",
+          "source": "Next INpact",
+          "url": "https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/",
+          "category": "ia",
+          "published_at": "2026-12-10T15:13:29+00:00",
+          "summary": "La fondation Apache a publié le 9 décembre 2026 la version 2.4.72 de son serveur HTTP. Elle corrige quatorze vulnérabilités, dont une critique et quatre importantes. La plus grave se trouve dans mod_http2 et peut mener à une exécution de code à distance sans authentification si…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fc4af89e02ad",
+          "title": "Un avion de 1990 pour préparer la guerre de 2040 : l’IA militaire française décolle à Mont-de-Marsan",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
+          "category": "ia",
+          "published_at": "2026-12-10T15:12:25+00:00",
+          "summary": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai en vol du programme HypAIRion, qui doit préparer les avions de chasse français…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "80c157271bdb",
+          "title": "L’hémorragie continue : la faille NemesIIS de Microsoft a déjà touché plus de 2 000 serveurs, et l’ombre des agents IA plane",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html",
+          "category": "ia",
+          "published_at": "2026-12-10T15:05:00+00:00",
+          "summary": "Une faille critique corrigée le 8 décembre 2026 par Microsoft dans son serveur web IIS est massivement exploitée depuis plus de 24 heures. Plus de 2 000 serveurs ont déjà été touchés, selon l'entreprise de cybersécurité Huntress.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "da71056abae0",
+          "title": "Un Samsung Galaxy S26 et une enceinte JBL Flip 7 pour 370 € de moins : Boulanger propose un pack qui vaut vraiment le détour",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2397885-un-samsung-galaxy-s26-et-une-enceinte-jbl-flip-7-pour-370-e-de-moins-boulanger-propose-un-pack-qui-vaut-vraiment-le-detour.html",
+          "category": "ia",
+          "published_at": "2026-12-10T14:52:02+00:00",
+          "summary": "[Deal du jour] Quoi de mieux qu'un cadeau sous le sapin ? Deux cadeaux sous le sapin. Avec ce pack, Samsung propose son smartphone Galaxy S26 ainsi qu'une enceinte JBL pour moins de 800 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e64694334359",
+          "title": "Après OpenDNS et Quad9 en France, Cloudflare quitte la Belgique : l’exode des DNS se poursuit",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html",
+          "category": "justice",
+          "published_at": "2026-12-10T14:51:50+00:00",
+          "summary": "Cloudflare coupera son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier 2027, pour échapper à une astreinte de 100&nbsp;000 euros par jour. Quad9 a pris la même décision en France, avec un départ effectif le 24 novembre.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "82d9eda22541",
+          "title": "Cinq ans de plus à Radio France pour Luc Julia, le cofondateur de Siri qui n’a pas cofondé Siri",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2397823-cinq-ans-de-plus-a-radio-france-pour-luc-julia-le-cofondateur-de-siri-qui-na-pas-cofonde-siri.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-10T14:43:36+00:00",
+          "summary": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sérieusement abîmé le CV du « pape de l'IA ».",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ab25c8c784e5",
+          "title": "Cultura brade les écouteurs Nothing Ear (a) sous les 40 €, juste à temps pour Noël",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2148615-cultura-brade-les-ecouteurs-nothing-ear-a-sous-les-40-e-juste-a-temps-pour-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-10T14:41:34+00:00",
+          "summary": "[Deal du jour] Cultura fait passer les Nothing Ear (a) sous les 40 €, soit moitié moins que leur prix de lancement. À ce tarif, vous aurez du mal à trouver des écouteurs à réduction de bruit aussi soignés, surtout avec un look aussi singulier.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8b325e5b8a11",
+          "title": "[Édito] Quand la NSA aboie, Anthropic muselle la cryptographie",
+          "source": "Next INpact",
+          "url": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/",
+          "category": "ia",
+          "published_at": "2026-12-10T14:39:28+00:00",
+          "summary": "La NSA alerte, Anthropic met à jour sa politique d’utilisation. Les attaques contre la cryptographie et les problèmes mathématiques sous-jacents à l’aide de ses IA sont interdites. Qu’importent ou presque les dommages collatéraux, Anthropic n’y va pas avec le dos de la cuillère…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "344b9179e879",
+          "title": "These Indian acts were among Spotify’s most-streamed Radar and Equal artists of 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/these-indian-acts-were-among-spotifys-most-streamed-radar-and-equal-artists-of-2026/",
+          "category": "musique",
+          "published_at": "2026-12-10T14:00:14+00:00",
+          "summary": "As part of its rollout of year-end data, Spotify has shared the list of the most-streamed acts featured on its Radar and Equal suites of playlists, which put the spotlight [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5d917c77c891",
+          "title": "Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/",
+          "category": "musique",
+          "published_at": "2026-12-10T14:00:04+00:00",
+          "summary": "The company has also named Jordi Capdevila Espitia as its Global Head of Marketing.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a5e2d7a984c7",
+          "title": "Réseaux sociaux interdits aux ados : après 6 mois, la loi australienne peu efficace",
+          "source": "Next INpact",
+          "url": "https://next.ink/273361/reseaux-sociaux-interdits-aux-ados-apres-6-mois-la-loi-australienne-peu-efficace/",
+          "category": "ia",
+          "published_at": "2026-12-10T13:58:41+00:00",
+          "summary": "Six mois après sa mise en œuvre, le régulateur australien constate que la loi qui interdit les réseaux sociaux aux moins de 16 ans reste peu efficace, selon un sondage mené auprès des enfants et de leurs parents. Les conséquences à court terme de la loi australienne sur…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cd176ef3662d",
+          "title": "TikTok fined in Australia amid latest social-media ban update",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/tiktok-fined-in-australia-amid-latest-social-media-ban-update/",
+          "category": "institutionnel",
+          "published_at": "2026-12-10T13:30:00+00:00",
+          "summary": "TikTok has picked up another regulatory fine over the use of its platform by children – although at least the AU$364k wrist-slap from Australia’s eSafety commissioner won’t be spanked on a vanity ballroom. At least, we'd hope not.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ebc137c725fa",
+          "title": "Bad Bunny tops Google’s 2026 search rankings for music artists",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/bad-bunny-tops-googles-2026-search-rankings-for-music-artists/",
+          "category": "musique",
+          "published_at": "2026-12-10T13:30:00+00:00",
+          "summary": "Yesterday was quite the day for Bad Bunny. The Puerto Rican star was named as Time magazine’s ‘2026 Icon of the Year’, with its profile hailing his status as the first Latin artist to surpass $1bn in lifetime tour revenue.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d67cd34a06e4",
+          "title": "Twitch is opening up its paid-sponsorships program to music DJs",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/twitch-is-opening-up-its-paid-sponsorships-program-to-music-djs/",
+          "category": "musique",
+          "published_at": "2026-12-10T13:30:00+00:00",
+          "summary": "Livestreaming platform Twitch has its own dashboard presenting opportunities for brand sponsorships and other campaigns to its certified creators. Now that’s been opened up to a group that was previously excluded: music DJs.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "10068ec658cc",
+          "title": "AI Roundup: Neutune deals, IFPI Sweden survey, US attitudes",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/ai-roundup-neutune-deals-ifpi-sweden-survey-us-attitudes/",
+          "category": "musique",
+          "published_at": "2026-12-10T13:30:00+00:00",
+          "summary": "Our AI music-focused wrap today begins with South Korean startup Neutune, which has announced some new deals and pilot projects for its MixAudio and musicDNA platforms.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4c5b8250e436",
+          "title": "☕️ Sony précise le calendrier de la fin des disques PlayStation",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/sony-precise-le-calendrier-de-la-fin-des-disques-playstation/",
+          "category": "justice",
+          "published_at": "2026-12-10T12:35:22+00:00",
+          "summary": "Les joueurs toujours en colère contre la décision de Sony d&#8217;arrêter les supports physiques pour les jeux PlayStation vont vraiment devoir se faire à l&#8217;idée. Le constructeur a informé les éditeurs qu&#8217;ils avaient jusqu&#8217;au 1er décembre 2027 pour passer…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e87ac7c898f1",
+          "title": "2026: a year of music-industry growth – but regular layoffs",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/2026-a-year-of-music-industry-growth-but-regular-layoffs/",
+          "category": "musique",
+          "published_at": "2026-12-10T12:30:00+00:00",
+          "summary": "By now, you’ll likely have heard about Spotify’s pre-Christmas not-so-treat for 400 employees who are being laid off – around 5% of its workforce – with up to 250 more roles potentially also affected in 2027 pending local consultation processes.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "62d783655991",
+          "title": "Keep a stake in your music. Gain one in all of ours.",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/keep-a-stake-in-your-music-gain-one-in-all-of-ours/",
+          "category": "musique",
+          "published_at": "2026-12-10T12:11:25+00:00",
+          "summary": "Indie Music Rights (IMR) is a community of independent catalogue owners, and an alternative to traditional buyers of music rights. IMR’s model is different: when new catalogues are on-boarded, those [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5ae8aedfbf7c",
+          "title": "LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/",
+          "category": "ia",
+          "published_at": "2026-12-10T12:02:57+00:00",
+          "summary": "Restrictions lifted for artists utilizing AI licensing program \nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "23e84a87dcb0",
+          "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+          "category": "institutionnel",
+          "published_at": "2026-12-10T12:00:00+00:00",
+          "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a9960f130dc0",
+          "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+          "category": "ia",
+          "published_at": "2026-12-10T12:00:00+00:00",
+          "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "537e236476dc",
+          "title": "PANAME : l’outil pour évaluer la mémorisation des données personnelles dans les modèles",
+          "source": "Next INpact",
+          "url": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles/",
+          "category": "ia",
+          "published_at": "2026-12-10T11:41:49+00:00",
+          "summary": "Fruit d&#8217;une collaboration entre des chercheurs de l&#8217;ANSSI, de l&#8217;Inria, de la CNIL et de PEReN, PANAME est une bibliothèque qui veut standardiser les audits de risques de mémorisation de données personnelles dans les modèles d&#8217;IA. Elle s&#8217;adresse aux…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e11f18371be8",
+          "title": "How are distributors tackling AI music? We asked three to find out",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/how-are-distributors-tackling-ai-music-we-asked-three-to-find-out/",
+          "category": "musique",
+          "published_at": "2026-12-10T10:20:35+00:00",
+          "summary": "A mountain of AI-generated music is hitting streaming services: around 90,000 tracks a day according to Deezer.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8c0cc636467b",
+          "title": "Vol de données : la CNIL met en demeure la DGFIP pour ses « nombreux manquements »",
+          "source": "Next INpact",
+          "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/",
+          "category": "cnil",
+          "published_at": "2026-12-10T10:08:41+00:00",
+          "summary": "La Direction générale des finances publiques fait l’objet d’une mise en demeure publique de la CNIL. Elle a six mois pour corriger le tir, sous peine de sanction. La Commission justifie la publicité de la procédure par l’ampleur des manquements observés. Le 10 décembre 2026, la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "94975e7024ee",
+          "title": "La France veut partager ses moyens de faire face aux risques d’« IApocalypse »",
+          "source": "Next INpact",
+          "url": "https://next.ink/273100/la-france-veut-partager-ses-moyens-de-faire-face-aux-risques-d-iapocalypse/",
+          "category": "ia",
+          "published_at": "2026-12-10T09:49:29+00:00",
+          "summary": "L’Institut national pour l’évaluation et la sécurité de l’intelligence artificielle vient de rendre publics ses efforts de mutualisation en matière d&#8217;analyse des risques posés par les progrès (devenus fulgurants) des IA. Objectifs : mutualiser, acculturer et vulgariser,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8665cfcdb7ad",
+          "title": "Plus de 2 300 failles colmatées dans le noyau Linux, dont plusieurs importantes ou critiques",
+          "source": "Next INpact",
+          "url": "https://next.ink/273331/plus-de-2-300-failles-colmatees-dans-le-noyau-linux-dont-plusieurs-importantes-ou-critiques/",
+          "category": "ia",
+          "published_at": "2026-12-10T09:01:00+00:00",
+          "summary": "Un important lâcher de correctifs est arrivé pour les différents noyaux Linux en cours de support. Parmi les failles, on en trouve notamment une âgée de neuf ans qui permet la prise de contrôle d&#8217;un port TCP. Entre le 24 novembre et le 7 décembre 2026, la liste publique…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "023dc761fde1",
+          "title": "Wave of new pop stars makes a splash in Spotify Pakistan’s Top Songs of 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/wave-of-new-pop-stars-makes-a-splash-in-spotify-pakistans-top-songs-of-2026/",
+          "category": "musique",
+          "published_at": "2026-12-10T09:00:41+00:00",
+          "summary": "Rising singer-songwriter Murtaza Qizilbash’s ‘Hum’ is the No.1 track on Spotify’s 2026 charts for Pakistan, which — as in previous years — showcase the top domestic acts and releases of [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8c8c9ae67536",
+          "title": "Indian labels association IMI discontinues International Singles Chart",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/indian-labels-association-imi-discontinues-international-singles-chart/",
+          "category": "musique",
+          "published_at": "2026-12-10T08:55:47+00:00",
+          "summary": "Indian recorded music companies association the IMI, which represents more than 150 labels, is no longer publishing its weekly International Singles chart. The 20-position list, launched in June 2021, was [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "68a334c8c52c",
+          "title": "TF1 relance les grandes manœuvres pour racheter M6",
+          "source": "Next INpact",
+          "url": "https://next.ink/273311/tf1-relance-les-grandes-manoeuvres-pour-racheter-m6/",
+          "category": "ia",
+          "published_at": "2026-12-10T08:30:00+00:00",
+          "summary": "Quatre ans après l&#8217;échec de leur première tentative, TF1 et Bouygues relancent leur projet de rachat de M6, avec l&#8217;ambition affichée de donner naissance à un groupe audiovisuel capable de rivaliser avec les géants du numérique. Cette fois, il n&#8217;est toutefois…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "52a9d9189cfb",
+          "title": "Les « intérêts légitimes » de Meta ne justifient pas le pistage publicitaire",
+          "source": "Next INpact",
+          "url": "https://next.ink/273294/les-interets-legitimes-de-meta-ne-justifient-pas-le-pistage-publicitaire/",
+          "category": "justice",
+          "published_at": "2026-12-10T08:07:00+00:00",
+          "summary": "Meta ne peut toujours pas se prévaloir de ses intérêts légitimes ou du contrat conclu avec l&#8217;utilisateur pour traiter les données des utilisateurs de Facebook et Instagram afin d&#8217;afficher de la publicité ciblée. Le Tribunal de l&#8217;UE a rejeté le recours déposé…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "36c7059928ca",
+          "title": "Meta veut chasser l’assistant français Twin de WhatsApp",
+          "source": "Next INpact",
+          "url": "https://next.ink/273303/meta-veut-chasser-lassistant-francais-twin-de-whatsapp/",
+          "category": "ia",
+          "published_at": "2026-12-10T07:26:48+00:00",
+          "summary": "Meta donne jusqu’au 4 janvier à l’assistant IA français Twin pour cesser de répondre à ses utilisateurs sur WhatsApp dans la majeure partie du monde. Il restera disponible au Brésil, en Turquie et dans l’Espace économique européen, où Bruxelles impose à Meta d&#8217;ouvrir sa…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e897bc4ec63b",
+          "title": "Ubisoft compte à nouveau sur Tencent pour refinancer sa dette",
+          "source": "Next INpact",
+          "url": "https://next.ink/273306/ubisoft-compte-a-nouveau-sur-tencent-pour-refinancer-sa-dette/",
+          "category": "ia",
+          "published_at": "2026-12-10T06:40:13+00:00",
+          "summary": "Ubisoft a besoin d&#8217;argent frais pour faire face au remboursement d&#8217;un emprunt obligataire de 675 millions d&#8217;euros prévu pour novembre 2027. Une échéance qui arrive après un autre remboursement de 453 millions d&#8217;euros réglé le mois dernier, puisé à même la…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "articles": [
