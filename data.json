@@ -1,9 +1,464 @@
 {
-  "generated_at": "2026-12-11T01:33:06.124548+00:00",
+  "generated_at": "2026-12-12T01:30:37.472094+00:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "articles": [
+        {
+          "id": "af306e31f4d7",
+          "title": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/",
+          "category": "musique",
+          "published_at": "2026-12-12T00:18:11+00:00",
+          "summary": "The Eternal Sunshine Tour film and an accompanying live album are set to arrive on Dec. 12.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "articles": [
+        {
+          "id": "964773f3c77f",
+          "title": "UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/universal-music-buy-chinese-catalogs-temasek-jv/",
+          "category": "musique",
+          "published_at": "2026-12-11T22:05:30+00:00",
+          "summary": "The venture is pending approvals, but it underscores UMG's confidence in the world's fourth-largest music market.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d9367a3190f",
+          "title": "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/what-is-no-1-song-on-the-billboard-hot-100-year-end-chart/",
+          "category": "musique",
+          "published_at": "2026-12-11T22:04:47+00:00",
+          "summary": "This is partner content.&#160; Who scored the No. 1 song on the 2026 Billboard Hot 100 Year-End Chart? We count down the year’s top five and fans and artists share what makes these songs stand out. Tetris Kelly: Can you guess the top song of 2026? This is the Billboard Hot 100…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7fa2cfb57437",
+          "title": "15 Billboard-Charting Artists Who Got Their Starts as Social Media Stars: Justin Bieber, Cardi B, Alex Warren & More",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/social-media-stars-turned-musicians-justin-bieber-cardi-b/",
+          "category": "musique",
+          "published_at": "2026-12-11T22:02:18+00:00",
+          "summary": "From hashtags and the Hype House to the Hot 100.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d2898d9fc26",
+          "title": "Jastin Martin on Leaving Def Jam, Embracing Independence and Finding Her Voice on ‘7 Months Later…’: ‘It’s Okay to Really Love and Love Hard’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/jastin-martin-new-album-7-months-later-leaving-def-jam-1236404005/",
+          "category": "musique",
+          "published_at": "2026-12-11T21:35:47+00:00",
+          "summary": "The R&#38;B singer-songwriter talks to Billboard about going her own way with her new album.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "65c00a3c7136",
+          "title": "From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/",
+          "category": "musique",
+          "published_at": "2026-12-11T19:28:54+00:00",
+          "summary": "The biggest headlines from the past few days...\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5548f73736e8",
+          "title": "« J’ai cru à une attaque » : un développeur déniche par hasard des consignes cachées que GitLab adressait aux agents IA du monde entier",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
+          "category": "ia",
+          "published_at": "2026-12-11T17:35:00+00:00",
+          "summary": "Depuis juillet 2026, chaque page de ticket GitLab contient un texte invisible destiné aux agents d'intelligence artificielle. Un développeur l'a découvert par hasard, et l'éditeur a commencé à revoir sa copie.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c55ec786d8a3",
+          "title": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
+          "source": "Next INpact",
+          "url": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
+          "category": "ia",
+          "published_at": "2026-12-11T17:19:43+00:00",
+          "summary": "Les Game Awards, la grande cérémonie annuelle de l&#8217;industrie du jeu vidéo, a pris un tour politique au moment de récompenser le jeu Big Walk. Le cofondateur du studio House House a appelé à boycotter les jeux Xbox et à résilier son abonnement au Game Pass en raison des…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c186f12058ee",
+          "title": "À 26 milliards de km, la Nasa sauve Voyager 1 en ressortant de vieilles archives de 1981",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
+          "category": "ia",
+          "published_at": "2026-12-11T17:15:00+00:00",
+          "summary": "La sonde Voyager 1 renvoie de nouveau des données vers la Terre après 24 jours d'interruption, a annoncé la Nasa. Pour la dépanner, les ingénieurs se sont servis d'archives datant de 1981.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2dec40e7a5e4",
+          "title": "Précommande The Duskbloods : le nouveau FromSoftware et sa Switch 2 édition limitée peuvent déjà être réservés",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399559-precommande-the-duskbloods-le-nouveau-fromsoftware-et-sa-switch-2-edition-limitee-peuvent-deja-etre-reserves.html",
+          "category": "ia",
+          "published_at": "2026-12-11T16:57:36+00:00",
+          "summary": "FromSoftware a enfin daté The Duskbloods au 18 mars 2027, et les précommandes sont ouvertes. On peut déjà réserver le jeu, mais aussi la Switch 2 en édition limitée qui sort le même jour.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "eee280ba31f0",
+          "title": "L’enceinte-réveil connectée Amazon Echo Spot est à 44,99 €, son prix le plus bas sur Amazon",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2399155-lenceinte-reveil-connectee-amazon-echo-spot-est-a-4499-e-son-prix-le-plus-bas-sur-amazon.html",
+          "category": "ia",
+          "published_at": "2026-12-11T16:45:00+00:00",
+          "summary": "[Deal du jour] L’Echo Spot d’Amazon est une enceinte Bluetooth, mais aussi un assistant du quotidien avec Alexa. Le dernier modèle en date est actuellement à son prix le plus bas sur Amazon.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "76c25b7dd339",
+          "title": "Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/",
+          "category": "musique",
+          "published_at": "2026-12-11T16:22:46+00:00",
+          "summary": "Strait Music is the latest rights-buying JV between a major and a financial investor, following Sony's venture with GIC and Warner's with Bain Capital.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "18ce86e01321",
+          "title": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
+          "source": "Next INpact",
+          "url": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
+          "category": "ia",
+          "published_at": "2026-12-11T16:16:00+00:00",
+          "summary": "L&#8217;OCDE, en partenariat avec Google et Ipsos, a mené une vaste étude mondiale qui montre que, malgré son usage grand public massif, l&#8217;IA générative n&#8217;est pas si utilisée que ça dans les tâches quotidiennes au travail. La plupart des personnes actives…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "285d4a2b8f6d",
+          "title": "Euro numérique : 5 questions pour comprendre le projet de monnaie électronique européenne",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/662779-euro-numerique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html",
+          "category": "ia",
+          "published_at": "2026-12-11T16:06:04+00:00",
+          "summary": "Dans la nuit du 9 au 10 décembre 2026, le Parlement européen et les États membres se sont entendus sur le cadre légal de l'euro numérique, un projet que la BCE étudie depuis 2020. Les premiers paiements ne sont pas attendus avant 2029, et la BCE ne s'engage plus sur une date.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a83be4c6fe02",
+          "title": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
+          "source": "Next INpact",
+          "url": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
+          "category": "ia",
+          "published_at": "2026-12-11T15:51:07+00:00",
+          "summary": "Même si ChatGPT y est toujours indisponible, OpenAI a ouvert une première filiale en Chine. Installée à Shanghai, elle aidera l&#8217;entreprise à organiser l&#8217;approvisionnement pour ses futurs appareils IA. OpenAI continue d&#8217;assembler les pièces du puzzle qui…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "443d7b0d8d15",
+          "title": "The Witcher 4 : 15 ans plus tard, l’elfe Iorveth est de retour après avoir été absent dans le 3",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399417-the-witcher-4-15-ans-plus-tard-lelfe-iorveth-est-de-retour-apres-avoir-ete-absent-dans-le-3.html",
+          "category": "ia",
+          "published_at": "2026-12-11T15:06:07+00:00",
+          "summary": "Grande surprise du nouveau trailer de The Witcher 4 dévoilé aux Game Awards : Iorveth est de retour. Un personnage culte pour les fans de The Witcher 2, mais totalement inconnu de celles et ceux qui ont découvert la saga avec The Witcher 3 ou la série Netflix. On fait les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "627cade3c1d1",
+          "title": "Game Awards 2026 : quels sont les grands absents de la cérémonie ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399221-game-awards-2026-quels-sont-les-grands-absents-de-la-ceremonie.html",
+          "category": "ia",
+          "published_at": "2026-12-11T15:05:00+00:00",
+          "summary": "La cérémonie des Game Awards s'est tenue dans la nuit du jeudi 10 au vendredi 11 décembre 2026 chez nous, et a été riche en annonces et en récompenses. Mais, à côté de tous les jeux présentés, certains se sont fait remarquer par leur absence. Petit tour d'horizon des jeux que…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d9e5a3ebb30d",
+          "title": "☕️ Apple lance un programme de crédit pour l’iPhone : un impayé peut bloquer des apps",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/apple-lance-un-programme-de-credit-pour-liphone-un-impaye-peut-bloquer-des-apps/",
+          "category": "ia",
+          "published_at": "2026-12-11T15:00:00+00:00",
+          "summary": "L&#8217;iPhone est trop cher ? Apple propose plusieurs solutions pour étaler le paiement d&#8217;un smartphone, ce qui fait (en apparence) moins mal au portefeuille. Mais gare : les mauvais payeurs risquent de se retrouver avec des iPhone réduits au service minimum. En Afrique…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0e24550b700f",
+          "title": "God of War Laufey : voilà où précommander la prochaine grosse exclusivité PS5 au meilleur prix",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2342729-god-of-war-laufey-voila-ou-precommander-la-prochaine-grosse-exclusivite-ps5-au-meilleur-prix.html",
+          "category": "ia",
+          "published_at": "2026-12-11T14:50:01+00:00",
+          "summary": "[Précommande] God of War Laufey arrive le 20 mai 2027 sur PS5 et les précommandes sont maintenant ouvertes chez la plupart des e-commerçants. Prix, éditions, bonus de précommande, gameplay, histoire et graphismes : voici tout ce qu’il faut savoir avant de réserver la nouvelle…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ec6d3e25d891",
+          "title": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
+          "source": "Next INpact",
+          "url": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
+          "category": "ia",
+          "published_at": "2026-12-11T14:39:00+00:00",
+          "summary": "Deux réseaux du Cyber Command des États-Unis ont été piratés récemment par « un adversaire étranger », sans qu&#8217;on sache les conséquences réelles. Dans la nouvelle ère cyber instaurée par l&#8217;arrivée des outils d&#8217;IA générative, même le Cyber Command des États-Unis…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8619ef5c3e59",
+          "title": "Voyager dos à la route pour gagner en autonomie : l’étrange prototype de Prism",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2399103-voyager-dos-a-la-route-pour-gagner-en-autonomie-letrange-prototype-de-prism.html",
+          "category": "ia",
+          "published_at": "2026-12-11T14:31:00+00:00",
+          "summary": "La société britannique Prism dit avoir conçu une citadine électrique avec la batterie au milieu de l'habitacle et les passagers arrière assis dos à la route. Son prototype aurait parcouru plus de 640 km sur une charge, en usage mixte et même en hiver.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e4bd6ccdf95c",
+          "title": "Un Velo de Ville tout-suspendu à 2 149 € au lieu de 5 755 € : les 5 vélos électriques reconditionnés à saisir aujourd'hui",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2399385-un-velo-de-ville-tout-suspendu-a-2-149-e-au-lieu-de-5-755-e-les-5-velos-electriques-reconditionnes-a-saisir-aujourdhui.html",
+          "category": "ia",
+          "published_at": "2026-12-11T14:22:35+00:00",
+          "summary": "[Les vélos du jour] Upway et Rebike ont mis en ligne de nouveaux vélos électriques haut de gamme. Notre sélection du jour réunit 5 modèles 2025 et 2026 à moteur Bosch Performance Line CX, entre 2 139 et 2 499 €, dont trois vélos à courroie et un Velo de Ville tout-suspendu qui…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "98379cbcbac6",
+          "title": "C’est quoi ce laser vert tiré entre Meudon et Paris qui va traverser le ciel ce dimanche ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2396295-cest-quoi-ce-laser-vert-tire-entre-meudon-et-paris-qui-va-traverser-le-ciel-ce-dimanche.html",
+          "category": "ia",
+          "published_at": "2026-12-11T14:00:53+00:00",
+          "summary": "Un faisceau laser vert reliera le campus de Meudon à l'Observatoire de Paris ce dimanche 13 décembre 2026, entre 18h et 19h. L'expérience a déjà eu lieu une première fois, le 9 octobre.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6ed027fd3637",
+          "title": "Coup de tonnerre à Hollywood : James Cameron tourne la page Avatar et signe un deal historique avec Skydance",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399171-coup-de-tonnerre-a-hollywood-james-cameron-tourne-la-page-avatar-et-signe-un-deal-historique-avec-skydance.html",
+          "category": "ia",
+          "published_at": "2026-12-11T13:55:00+00:00",
+          "summary": "À 72 ans, le réalisateur d’Avatar, plus gros succès de l’histoire du box-office, change de studio pour ses prochains films. Après des années consacrées presque exclusivement à la planète Pandora chez Disney, James Cameron a signé ce jeudi 10 décembre 2026 un partenariat exclusif…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "729cbb1ef68d",
+          "title": "TikTok trends for 2027: lore, appointment drops and anti-slop AI",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/tiktok-trends-for-2027-lore-appointment-drops-and-anti-slop-ai/",
+          "category": "ia",
+          "published_at": "2026-12-11T13:30:00+00:00",
+          "summary": "TikTok has published its 'Next 2027' trend report, which is mainly about persuading brands and agencies to spend even more moolah on ads on the platform next year. But there are some predictions relevant for artists and their teams we think.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6862569a877b",
+          "title": "Roblox game Music Festival Tycoon gets a sequel – JYT included",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/roblox-game-music-festival-tycoon-gets-a-sequel-jyt-included/",
+          "category": "musique",
+          "published_at": "2026-12-11T13:30:00+00:00",
+          "summary": "Remember Music Festival Tycoon? It was the Roblox game launched this July by Live Nation and games firm Livewire that got players to build their own festival site and book blocky, virtual artists.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "62e61e4dfe64",
+          "title": "Landr opens up ‘Fair Trade AI’ to artists on other distributors",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/",
+          "category": "musique",
+          "published_at": "2026-12-11T13:30:00+00:00",
+          "summary": "Landr launched its 'Fair Trade AI' program in July 2024 as a way for artists using its distribution service to opt in to have their music used to train AI tools – sharing in any future revenues from those tools.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e16dcfe9c5fe",
+          "title": "The Azoff Company’s Music Rights Network targets ‘second-sale’ catalogues",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/the-azoff-companys-music-rights-network-targets-second-sale-catalogues/",
+          "category": "ia",
+          "published_at": "2026-12-11T13:30:00+00:00",
+          "summary": "One of the music-industry trends to watch in 2027 is the prospect of music catalogues that were bought during the pandemic (so 2020-22) coming onto the market again. 5-7 years is a common exit window for financial investors, and that holds for music rights.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2c32a8c43a2e",
+          "title": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
+          "category": "ia",
+          "published_at": "2026-12-11T13:24:54+00:00",
+          "summary": "En septembre, le groupe de pirates ShinyHunters avait revendiqué le vol de données de plusieurs milliers d’employés du FBI qu&#8217;il n&#8217;avait finalement pas publiées après pourtant avoir posé un ultimatum. Selon les informations transmises par le FBI au Congrès américain,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "61d9060ffdeb",
+          "title": "Un projet nucléaire de retour en France : qu’est-ce que le réacteur à neutrons rapides ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2399071-un-projet-de-retour-en-france-quest-ce-que-le-reacteur-a-neutrons-rapides.html",
+          "category": "ia",
+          "published_at": "2026-12-11T13:01:00+00:00",
+          "summary": "Emmanuel Macron a annoncé qu'un réacteur nucléaire dit « à neutrons rapides » allait voir le jour sur le site de Marcoule, dans le Gard. Une technologie censée économiser l'uranium pour produire de l'électricité, mais dont la France n'a jamais réussi à faire une filière…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "efb66b3887e8",
+          "title": "What does the Getty Images / Stability AI ruling mean for music?",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+          "category": "musique",
+          "published_at": "2026-12-11T13:00:00+00:00",
+          "summary": "There has been a ruling in one of the prominent copyright battles between rightsholders and AI companies – Getty Images and Stability AI. The ruling, in the UK Court of Appeal, went in favour of the latter – as did a previous High Court ruling on the case in November 2025.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e5a666ac537d",
+          "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+          "category": "ia",
+          "published_at": "2026-12-11T12:00:00+00:00",
+          "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous aide à déterminer si…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fec14e1a5ff7",
+          "title": "Artist development with Venture Music",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/artist-development-with-venture-music/",
+          "category": "musique",
+          "published_at": "2026-12-11T11:33:38+00:00",
+          "summary": "At Music Ally Marketing Week 2026 Venture Music founder and president Chris Nardone shared a message that is core to the company’s work with artists: \"Stop chasing growth and start building gravity.\" Rather than optimising vanity metrics like streams, followers, and viral…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "05f197e64794",
+          "title": "What Pinterest predicts 2027 means for music marketers",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/what-pinterest-predicts-2027-means-for-music-marketers/",
+          "category": "musique",
+          "published_at": "2026-12-11T11:30:46+00:00",
+          "summary": "Pinterest Predicts 2027 is out, and as ever it's a useful read for music marketers. Based on more than 80 billion searches a month (with Pinterest claiming 90% accuracy over the past seven years), this year's forecast has one big message: people are tired of letting algorithms…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "76e9b06dd0af",
+          "title": "Google plans to turn search into AI agent",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/google-plans-to-turn-search-into-ai-agent/",
+          "category": "ia",
+          "published_at": "2026-12-11T11:27:15+00:00",
+          "summary": "For more than 25 years, Google Search has been the number one companion to users on the internet. AI chatbots have been chipping away at that, and Google's answer is to change Search as we know it.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "14d24b8c8e88",
+          "title": "☕️ Cybersécurité : le projet de loi Résilience passe l’étape de la commission mixte paritaire",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+          "category": "loi",
+          "published_at": "2026-12-11T11:21:00+00:00",
+          "summary": "Après son passage à l’Assemblée en novembre et la suppression du fameux article 16bis, le projet de loi Résilience – qui transpose les directives européennes NIS2, DORA et REC liées à la cybersécurité – devait encore passer devant la commission mixte paritaire (CMP) pour que les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9156c97c4f73",
+          "title": "☕️ Une bibliothèque Python vulnérable pousse Home Assistant à publier un correctif urgent",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/",
+          "category": "institutionnel",
+          "published_at": "2026-12-11T10:59:58+00:00",
+          "summary": "L&#8217;alerte n&#8217;est pas fréquente : les utilisateurs de Home Assistant ont reçu cette nuit une notification invitant à l&#8217;installation urgente d&#8217;une mise à jour (2026.12.2), en raison de failles de sécurité détectées au niveau de l&#8217;un des composants du…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1645940237df",
+          "title": "Microsoft corrige en urgence une nouvelle faille critique dans IIS déjà exploitée",
+          "source": "Next INpact",
+          "url": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/",
+          "category": "ia",
+          "published_at": "2026-12-11T09:52:00+00:00",
+          "summary": "Le dernier Patch Tuesday n’aura pas suffi : le 10 décembre, Microsoft a publié un correctif en urgence pour colmater une nouvelle faille critique dans IIS, alors que les mises à jour du 8 décembre en ont corrigé déjà deux. La nouvelle vulnérabilité est déjà exploitée et il est…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "24fde3b1af10",
+          "title": "Mattel : il n’y aura pas de Barbie IA sous le sapin",
+          "source": "Next INpact",
+          "url": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
+          "category": "ia",
+          "published_at": "2026-12-11T09:26:32+00:00",
+          "summary": "Il n&#8217;y aura aucun jouet Mattel propulsé à l&#8217;IA sous les sapins à Noël. Le géant du secteur a indiqué qu&#8217;aucun produit de ce type n&#8217;était en développement, malgré un accord avec OpenAI il y a 18 mois pour concevoir ce genre de jouets. Les controverses…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5fad565bb5d4",
+          "title": "On a démonté le thermostat connecté Ikea Liljebagge… et les choses ont dérapé",
+          "source": "Next INpact",
+          "url": "https://next.ink/273650/on-a-demonte-le-thermostat-connecte-ikea-liljebagge-et-les-choses-ont-derape/",
+          "category": "ia",
+          "published_at": "2026-12-11T08:54:00+00:00",
+          "summary": "Tout part d’un simple commentaire sur un « hack » pour passer les ampoules connectées Ikea de Thread à Zigbee. Forcément, on a testé sur le thermostat. Comme il résistait, nous l’avons démonté (avec des photos) et nous avons essayé d’écouter ce qui passait sur les bus. À peine…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cd764f618193",
+          "title": "Feu vert politique à l’euro numérique",
+          "source": "Next INpact",
+          "url": "https://next.ink/273643/feu-vert-politique-a-leuro-numerique/",
+          "category": "ia",
+          "published_at": "2026-12-11T08:26:00+00:00",
+          "summary": "L&#8217;euro numérique a franchi un obstacle majeur : le Conseil de l&#8217;UE et le Parlement européen sont parvenus à un accord politique sur la création de la devise. En revanche, son lancement à proprement parler pourrait ne pas avoir lieu en 2029 comme la Banque centrale…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6cfa2b25ba46",
+          "title": "☕️ La distribution Linux spécialisée dans les jeux vidéo, GLF OS, déploie sa version Rising",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/la-distribution-linux-specialisee-dans-les-jeux-video-glf-os-deploie-sa-version-rising/",
+          "category": "ia",
+          "published_at": "2026-12-11T08:02:00+00:00",
+          "summary": "GLF OS est une distribution Linux française qui a fait du jeu vidéo sa spécialité, à la manière d’autres systèmes comme Bazzite et CachyOS. Elle est basée sur NixOS et veut simplifier autant que possible l’installation et l’accès aux jeux en incluant notamment le pilote NVIDIA…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7c4cb6f1b0fd",
+          "title": "Six pays ont exposé les données de millions de passeports et visas",
+          "source": "Next INpact",
+          "url": "https://next.ink/273532/six-pays-ont-expose-les-donnees-de-millions-de-passeports-et-visa/",
+          "category": "ia",
+          "published_at": "2026-12-11T07:42:00+00:00",
+          "summary": "Selon le chercheur indépendant Eaton Zveare, les systèmes de gestion des passeports, visas ou d&#8217;immigration de six pays présentaient jusqu&#8217;à récemment des failles laissant accès aux données sensibles de millions de personnes, dont des personnalités comme Sam Altman,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d84324b372e8",
+          "title": "NVIDIA reconnaît des failles dans ses contrôles et ramène le salaire de Jensen Huang à 1 $",
+          "source": "Next INpact",
+          "url": "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/",
+          "category": "ia",
+          "published_at": "2026-12-11T07:18:20+00:00",
+          "summary": "Après deux premières auditions catastrophiques la semaine dernière, Jensen Huang était de retour à Washington pour un nouveau témoignage à huis clos. Le patron de NVIDIA reconnaît avoir manqué de prudence dans la protection de ses appareils. Le groupe, lui, a révélé dans son…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b4bedae6da12",
+          "title": "Shazam, Google year-end lists reveal the songs and gigs Indians searched for in 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/11/shazam-google-year-end-lists-reveal-the-songs-and-gigs-indians-searched-for-in-2026/",
+          "category": "ia",
+          "published_at": "2026-12-11T06:01:00+00:00",
+          "summary": "Three Pakistani songs, ‘Majboor’, ‘Safar’ and ‘Alfaaz’, were among the most Shazamed tracks in India during 2026, a list that also includes a controversial AI remake of a 2013 hit [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
         {
           "id": "15f504e4bd61",
           "title": "Slayyyter & Robert De Niro Gang Up on Ashley Padilla in New ‘SNL’ Promos: ‘Girl, Stop Glazing’",
@@ -180,6 +635,16 @@
           "summary_type": "extrait source"
         },
         {
+          "id": "4c4edcc589a6",
+          "title": "Elderbrook kicks off TikTok’s new ‘For You Sessions’ series",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/10/elderbrook-kicks-of-tiktoks-new-for-you-sessions-series/",
+          "category": "musique",
+          "published_at": "2026-12-10T17:51:48+00:00",
+          "summary": "TikTok has a new LIVE format for independent artists, and British artist Elderbrook is the first to take part. Each ‘For You Session’ mixes exclusive performances with a Q&amp;A and live chat with viewers. The first broadcast goes out tonight at 11.30pm GMT on @TikTokLIVE_US.",
+          "summary_type": "extrait source"
+        },
+        {
           "id": "8eef755499c5",
           "title": "« Mode Dieu à la frontière » : parti d’une simple recherche Bing, il pirate les systèmes qui délivrent les visas et passeports de plusieurs États",
           "source": "Numerama",
@@ -317,6 +782,16 @@
           "category": "institutionnel",
           "published_at": "2026-12-10T14:43:36+00:00",
           "summary": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sérieusement abîmé le CV du « pape de l'IA ».",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b7b0bf720b98",
+          "title": "[Édito] La NSA et Anthropic passent en mode Judge Dredd sur la cryptographie",
+          "source": "Next INpact",
+          "url": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/",
+          "category": "ia",
+          "published_at": "2026-12-10T14:42:00+00:00",
+          "summary": "La NSA alerte, Anthropic met à jour sa politique d’utilisation. Les attaques contre la cryptographie et les problèmes mathématiques sous-jacents à l’aide de ses IA sont interdites. Qu’importent ou presque les dommages collatéraux, Anthropic n’y va pas avec le dos de la cuillère…",
           "summary_type": "extrait source"
         },
         {
