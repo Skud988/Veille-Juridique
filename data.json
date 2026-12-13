@@ -1,12 +1,256 @@
 {
-  "generated_at": "2026-12-12T01:30:37.472094+00:00",
+  "generated_at": "2026-12-13T00:07:46.206142+00:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "articles": []
+    },
     {
       "date": "2026-12-12",
       "articles": [
         {
+          "id": "b3097c684bd1",
+          "title": "The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/",
+          "category": "musique",
+          "published_at": "2026-12-12T21:13:45+00:00",
+          "summary": "At least two intruders broke into the musician’s Brentwood home.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d5c7a89dae12",
+          "title": "Here’s How to Watch UFC 335: Oliveira vs. Lopes Live Online for Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/ufc-335-oliveira-vs-lopes-dec-2026-watch-live-online-free-1236402090/",
+          "category": "musique",
+          "published_at": "2026-12-12T19:00:00+00:00",
+          "summary": "Live from Las Vegas on Dec. 12, you can watch the entire MMA event online for free.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4fb774473d4b",
+          "title": "Et si GTA 6 était finalement un excellent jeu d’horreur ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399545-et-si-gta-6-etait-finalement-un-excellent-jeu-dhorreur.html",
+          "category": "ia",
+          "published_at": "2026-12-12T18:11:00+00:00",
+          "summary": "Avec ses mystères paranormaux, ses disparitions inquiétantes, ses messages cryptiques et ses phénomènes inexpliqués, GTA 6 semble avoir bien plus à offrir que des courses-poursuites et des braquages. Rockstar Games pourrait même avoir conçu l'un des terrains de jeu les plus…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6aa013c5112b",
+          "title": "Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/",
+          "category": "musique",
+          "published_at": "2026-12-12T18:07:33+00:00",
+          "summary": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers wrote.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2b97c1b690aa",
+          "title": "☕️ Cyberattaque à la direction générale du Trésor",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+          "category": "ia",
+          "published_at": "2026-12-12T18:04:59+00:00",
+          "summary": "La direction générale du Trésor est victime d&#8217;une cyberattaque. Un acteur malveillant a exploité une faille critique dans la nuit du 9 au 10 décembre&#160;; cette vulnérabilité, liée à un logiciel Microsoft servant à accéder au système d&#8217;information de la direction,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "20139380567f",
+          "title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
+          "category": "ia",
+          "published_at": "2026-12-12T16:38:34+00:00",
+          "summary": "Plus, Jombriel sends 10 tons of aid to flood victims in Ecuador and Mariangela honors the Virgin of Guadalupe with a heartfelt ranchera.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b381b752afe3",
+          "title": "Test de Warhammer 40,000 Dawn of War IV : l’Empereur protège, mais c’est quand même à vous de faire la micro-gestion",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2396025-test-de-dawn-of-war-iv-lempereur-protege-linterface-un-peu-moins.html",
+          "category": "ia",
+          "published_at": "2026-12-12T16:02:00+00:00",
+          "summary": "Presque dix ans après le troisième épisode, Dawn of War IV sort sur PC, confié cette fois au studio allemand King Art Games. Les combats sont superbes et le système d'équipement est malin. L'interface, elle, demande de la patience, et la réalisation manque un peu d'éclat. Notre…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e40d55e516cf",
+          "title": "Spyro: A Realm Beyond : où précommander le retour du dragon le plus mignon du jeu vidéo ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399625-spyro-a-realm-beyond-ou-precommander-le-retour-du-dragon-le-plus-mignon-du-jeu-video.html",
+          "category": "ia",
+          "published_at": "2026-12-12T15:45:00+00:00",
+          "summary": "[Précommande] Le célèbre dragon violet s'apprête à faire son grand retour. Après plusieurs années d'attente, Spyro revient avec une toute nouvelle aventure baptisée Spyro: A Realm Beyond. Attendu le 2 avril 2027 sur PS5, Xbox Series X|S, PC et Nintendo Switch 2, le jeu de Toys…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1fb26eed7c29",
+          "title": "Game Awards 2026, Avengers : Endgame Extended gratuit, le recap Pop Culture de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399683-game-awards-2026-avengers-endgame-extended-gratuit-le-recap-pop-culture-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-12T15:30:00+00:00",
+          "summary": "Cette semaine, la planète pop culture a tourné à plein régime entre les Game Awards 2026, un duel de légendes sur Metacritic et la fièvre Marvel qui monte à quelques jours d’Avengers : Doomsday. De la razzia de&#160;GTA 6&#160;aux annonces de&#160;The Witcher…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "95b27accbf6e",
+          "title": "Recharge en 36 secondes, l’ex-patron de VW dézingue les électriques chinoises et Ferrari admet s’être trompé sur la Luce : le récap Vroom de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2399695-recharge-en-36-secondes-lex-patron-de-vw-dezingue-les-electriques-chinoises-et-ferrari-admet-setre-trompe-sur-la-luce-le-recap-vroom-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-12T15:00:00+00:00",
+          "summary": "À la une sur Vroom cette semaine : un fabricant chinois annonce une batterie qui pourrait se recharger en seulement 36 secondes, l'ancien patron de Volkswagen estime que les voitures électriques chinoises vaudront quasiment rien dans quelques années et Ferrari dit avoir commis…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6cd188f41b24",
+          "title": "Pourquoi une main robotique est si difficile à faire : les 3 verrous qui bloquent encore",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2398001-pourquoi-une-main-robotique-est-si-difficile-a-faire-les-3-verrous-qui-bloquent-encore.html",
+          "category": "ia",
+          "published_at": "2026-12-12T14:31:00+00:00",
+          "summary": "Les robots humanoïdes exhibent des compétences sportives incroyables et très visuelles, mais pourtant ils ne sont pas encore capables de faire la vaisselle. Pour leur permettre de manipuler des objets de façon fine, il faudrait les doter de nombreux muscles et articulations,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "dac2518257a7",
+          "title": "Matchas glacés et drones autonomes : comment ces jeunes geeks de la DefTech bousculent l’armée française",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2390299-we-suivant-ces-geeks-qui-incarnent-le-virage-tech-de-lindustrie-de-defense.html",
+          "category": "ia",
+          "published_at": "2026-12-12T13:01:00+00:00",
+          "summary": "À la tête de start-up spécialisées dans la défense, des geeks dépoussièrent un secteur jusqu'ici dominé par une poignée de grandes entreprises.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3e9f0946add7",
+          "title": "Flock : en attendant l’iapocalypse",
+          "source": "Next INpact",
+          "url": "https://next.ink/273832/flock-en-attendant-liapocalypse/",
+          "category": "ia",
+          "published_at": "2026-12-12T12:37:00+00:00",
+          "summary": "Ah on l’attend avec fébrilité de partout cette iapocalypse, depuis le temps qu’on en parle, même James Cameron commence à trépigner de la patte. En tout cas, on s’y prépare, un peu comme les fêtes de Noël. La France est prête à partager son expertise, les managers aussi, même…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1b14ebcedaf8",
+          "title": "Disney+ va diffuser un documentaire sur le back-to-back du PSG : voici la date de sortie",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399917-disney-va-diffuser-un-documentaire-sur-le-back-to-back-du-psg-voici-la-date-de-sortie.html",
+          "category": "ia",
+          "published_at": "2026-12-12T11:55:00+00:00",
+          "summary": "« PSG : Changing the Game », la série documentaire sur les deux Ligues des champions consécutives du Paris Saint-Germain, sortira le 29 janvier 2027 sur Disney+. Le projet, longtemps promis à Netflix, avait fini par être abandonné par la plateforme.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "50a46664b1cb",
+          "title": "Un projet abandonné, puis une classe dans trois jeux : la drôle de trajectoire de Welsh & Shedar, la nouvelle série d’Ankama",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399481-un-projet-abandonne-puis-une-classe-dans-trois-jeux-la-drole-de-trajectoire-de-welsh-shedar-la-nouvelle-serie-dankama.html",
+          "category": "ia",
+          "published_at": "2026-12-12T11:45:00+00:00",
+          "summary": "Imaginée il y a près de quinze ans par ToT, cofondateur d'Ankama, la série Welsh &amp; Shedar est enfin diffusée. Elle a déjà nourri l'arrivée des Bellaphones dans DOFUS, DOFUS Touch et Wakfu. Pauline Plaisant, directrice de la stratégie du studio, nous a expliqué comment Ankama…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d563e957e548",
+          "title": "Mosimann a composé un morceau pour le patron d’Apple (et c’est très cool)",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2399905-mosimann-a-compose-un-morceau-pour-le-patron-dapple-et-cest-tres-cool.html",
+          "category": "ia",
+          "published_at": "2026-12-12T11:02:00+00:00",
+          "summary": "Lors de son passage éclair à Paris le 9 décembre, John Ternus s'est prêté au jeu des Dream Tracks de Mosimann. Le DJ a publié samedi le morceau composé sur mesure pour le patron d'Apple avec les sons de démarrage du Mac, de la corbeille et de AirDrop.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8f044c2d46e5",
+          "title": "IMAX, Dolby Cinema, Infinity Vision : quelle est la meilleure technologie pour Avengers Doomsday et Dune 3 ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/1205756-imax-dolby-cinema-infinity-vision-quelle-est-la-meilleure-technologie-pour-avengers-doomsday-et-dune-3.html",
+          "category": "ia",
+          "published_at": "2026-12-12T10:27:26+00:00",
+          "summary": "IMAX, Dolby Cinema, Infinity Vision, 4DX, ScreenX, 70 mm : pour Dune 3 et Avengers: Doomsday, qui sortent le même jour le 16 décembre, réserver une séance n'a jamais été aussi compliqué. Certaines de ces appellations transforment un film, d'autres se contentent de gonfler le…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5fee45f20d51",
+          "title": "Fusion nucléaire : le soleil artificiel français pulvérise son propre record",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html",
+          "category": "ia",
+          "published_at": "2026-12-12T10:02:00+00:00",
+          "summary": "Le tokamak WEST du CEA, à Cadarache, a maintenu un plasma de fusion pendant près de 39 minutes, avec un record mondial de 4,6 gigajoules d'énergie injectée. Il efface son propre record de février 2025 (22 minutes).",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0024bf3ebdc2",
+          "title": "C’est historique : Netflix est sur le point de diffuser la Coupe du monde de football pour 3,8 milliards de dollars",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399867-cest-historique-netflix-est-sur-le-point-de-diffuser-la-coupe-du-monde-de-football-pour-38-milliards-de-dollars.html",
+          "category": "ia",
+          "published_at": "2026-12-12T09:25:00+00:00",
+          "summary": "Selon Bloomberg, Netflix a remporté les droits de diffusion américains des Coupes du monde masculines 2030 et 2034 pour un montant compris entre 3,5 et 4 milliards de dollars. Le monde du streaming continue de grignoter sur le territoire de la télévision.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a70fc2f3d266",
+          "title": "Here’s Where to Watch WWE Wrestlepalooza 2026 Live Online Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/wwe-wrestlepalooza-2026-watch-livestream-online-free-1236403826/",
+          "category": "musique",
+          "published_at": "2026-12-12T09:00:00+00:00",
+          "summary": "Don't miss Sami Zayn vs. Kevin Owens with the Undisputed WWE Championship on the line live from Australia — Livestream for free on Saturday, Dec. 12.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ef04dc0766b5",
+          "title": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+          "category": "ia",
+          "published_at": "2026-12-12T08:49:05+00:00",
+          "summary": "Avec GPT-6.3 Astra, OpenAI revendique de nouveau le meilleur modèle du marché. La plupart des démonstrations montrent un modèle capable de générer des vidéos avec des logiciels d'animation dans une qualité inédite. Jusqu'ici, les modèles d'OpenAI regardaient une vidéo comme une…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b198fee0cf9a",
+          "title": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/",
+          "category": "musique",
+          "published_at": "2026-12-12T05:58:20+00:00",
+          "summary": "It took three attempts at \"Welcome to the Jungle\" before the band's Marvel Stadium concert got going.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b8e23b52f8d2",
+          "title": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/",
+          "category": "musique",
+          "published_at": "2026-12-12T02:29:45+00:00",
+          "summary": "After releasing two albums in '26, it's a well-deserved pivot for the pop star.",
+          "summary_type": "extrait source"
+        },
+        {
           "id": "af306e31f4d7",
           "title": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/",
+          "category": "musique",
+          "published_at": "2026-12-12T00:18:11+00:00",
+          "summary": "The Eternal Sunshine Tour film and an accompanying live album are set to arrive on Dec. 12.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9fd98d774172",
+          "title": "8 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
           "source": "Billboard",
           "url": "https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/",
           "category": "musique",
