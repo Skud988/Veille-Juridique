@@ -1,9 +1,170 @@
 {
-  "generated_at": "2026-12-13T00:07:46.206142+00:00",
+  "generated_at": "2026-12-13T23:47:20.116961+00:00",
   "days": [
     {
       "date": "2026-12-13",
-      "articles": []
+      "articles": [
+        {
+          "id": "9c381cf78ded",
+          "title": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
+          "category": "musique",
+          "published_at": "2026-12-13T20:00:23+00:00",
+          "summary": "The set follows his first leader, OCTANE, in February.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5db793d9e813",
+          "title": "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/",
+          "category": "ia",
+          "published_at": "2026-12-13T18:57:44+00:00",
+          "summary": "The incident occurred at Dave Keuning's L.A. home on Dec. 11.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6a07829cd4b7",
+          "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/",
+          "category": "ia",
+          "published_at": "2026-12-13T17:42:27+00:00",
+          "summary": "He joined Journey in 1998, taking over for Steve Smith, and remained the band’s drummer for nearly 20 years.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "bd0d48e28252",
+          "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
+          "category": "ia",
+          "published_at": "2026-12-13T17:42:00+00:00",
+          "summary": "Trois actualités à retenir cette semaine dans le cyberespace, un drone intercepteur guidé par l'IA qui aurait détruit un drone russe à réaction que les opérateurs humains ne peuvent presque plus suivre, le président de Microsoft qui s'inquiète d'un langage numérique que les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "bfd84feec092",
+          "title": "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399343-en-attendant-avengers-doomsday-on-vous-resume-captain-america-brave-new-world.html",
+          "category": "ia",
+          "published_at": "2026-12-13T17:00:00+00:00",
+          "summary": "À l’occasion de la sortie en salle, le 16 décembre 2026, d’Avengers: Doomsday, on vous résume les films et séries à voir absolument pour se préparer, dans notre calendrier de l’Avent dédié. Jour 13, on se retrouve avec Captain America: Brave New World.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "14ecd3c4491e",
+          "title": "Il y a 20 ans, Nintendo surprenait l’industrie du jeu vidéo avec la Wii",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html",
+          "category": "ia",
+          "published_at": "2026-12-13T15:25:00+00:00",
+          "summary": "Dans la longue histoire du jeu vidéo, peu de tours de force ont été opérés avec autant de maestria que l'arrivée de la Wii au sein de sa propre époque. Lancée le 8 décembre 2006 en Europe, un an après la Xbox 360 et quelques mois avant une PlayStation 3 dont elle côtoya la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d1a84476fc2",
+          "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+          "category": "ia",
+          "published_at": "2026-12-13T14:31:00+00:00",
+          "summary": "Plus de 800 faux dépôts GitHub se font passer pour des outils d'agents IA, pour que ces assistants, qui cherchent à la place des développeurs, leur recommandent eux-mêmes un logiciel malveillant. Une technique baptisée l'AgentBaiting.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c6c28e337b35",
+          "title": "Le jour où des employés de la Nasa ont dérobé pour 21 millions de dollars de roches lunaires",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2397841-le-jour-ou-des-employes-de-la-nasa-ont-derobe-pour-21-millions-de-dollars-de-roches-lunaires.html",
+          "category": "ia",
+          "published_at": "2026-12-13T13:01:00+00:00",
+          "summary": "Il y a plus de 20 ans, la Nasa a connu son vol le plus spectaculaire. Celui de près de 8 kilos d’échantillons lunaires et d’un fragment de météorite martienne, estimés à 21 millions de dollars (environ 19 millions d’euros). Une affaire traumatisante pour l’agence spatiale, qui a…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "38a55e88a0c3",
+          "title": "Pour la sortie de Dune, Lego lance un nouveau set impressionnant avec le ver des sables d’Arrakis, en précommande",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2392659-pour-la-sortie-de-dune-lego-lance-un-nouveau-set-impressionnant-avec-le-ver-des-sables-darrakis-en-precommande.html",
+          "category": "ia",
+          "published_at": "2026-12-13T12:15:00+00:00",
+          "summary": "[Précommande] Le désert d’Arrakis s’invite chez Lego avec un imposant set du Shai-Hulud, le légendaire ver des sables de Dune. Accompagné d’une figurine de Paul Atréides et de plusieurs éléments miniatures, ce set de 1 837 pièces est une pièce de collection destinée aux fans de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "adda1af85b3f",
+          "title": "Guerre froide chez DC : James Gunn voulait absorber le Batman de Robert Pattinson, Matt Reeves a vu rouge",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399561-guerre-froide-chez-dc-james-gunn-voulait-absorber-le-batman-de-robert-pattinson-matt-reeves-a-vu-rouge.html",
+          "category": "ia",
+          "published_at": "2026-12-13T11:31:00+00:00",
+          "summary": "Les coulisses de DC Studios n’ont décidément rien à envier à un thriller politique de Gotham. L'ex-tandem à la tête du studio, James Gunn et Peter Safran, est entré en conflit avec Matt Reeves en envisageant de faire jouer son Batman, Robert Pattinson, dans certains projets…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b4ea65d43302",
+          "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
+          "category": "musique",
+          "published_at": "2026-12-13T10:05:00+00:00",
+          "summary": "The 2026 breakout star and best new artist Grammy nominee made her first appearance as a musical guest on Saturday night (Dec. 12).",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a315456172a7",
+          "title": "Muse en France, Kit 5G pour Freebox et Mozart des maths – le récap tech de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2399639-muse-en-france-kit-5g-pour-freebox-et-mozart-des-maths-le-recap-tech-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-13T10:03:00+00:00",
+          "summary": "Cette semaine, les agents IA ont pris toute la place. Meta a lancé Muse en France, OpenAI a donné une adresse e-mail à ses dots avec Dotmail, Google a dégainé ses « minis » pour les entreprises et Anthropic a ouvert Claude Duet dans plus de 150 pays… sauf en Europe. En…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f33830b8573b",
+          "title": "Pourquoi je vais recommencer GTA 6 depuis le début",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2399283-pourquoi-je-vais-recommencer-gta-6-depuis-le-debut.html",
+          "category": "ia",
+          "published_at": "2026-12-13T08:58:00+00:00",
+          "summary": "Oui, j'ai déjà passé plus de 70h à arpenter Leonida en compagnie de Lucia et Jason jusqu'au dénouement de leur folle histoire. Mais depuis que le générique de fin a fini de défiler sur ma télévision, une frustration grandit en moi au point que désormais je n'ai plus qu'une hâte…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3e5c7bd4ac1b",
+          "title": "La meilleure voiture électrique n’est pas toujours la dernière sortie",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2398253-la-meilleure-voiture-electrique-nest-pas-toujours-la-derniere-sortie.html",
+          "category": "ia",
+          "published_at": "2026-12-13T07:38:00+00:00",
+          "summary": "Pourquoi essuyer les plâtres avec la dernière nouveauté à la mode quand certains modèles ont déjà eu le temps de se bonifier ? C'est la question qui a animé l'édito de la newsletter Watt else du 10 décembre 2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "034888cc334b",
+          "title": "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/",
+          "category": "ia",
+          "published_at": "2026-12-13T07:16:50+00:00",
+          "summary": "Cherry Bar will become the first Australian home of Motörhead’s Lemmy Forever memorial program, with a ceremony set for Jan. 9.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b5bfce5e3d68",
+          "title": "Robert De Niro & Slayyyter on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-robert-de-niro-slayyyter-live-online-free-1236402200/",
+          "category": "musique",
+          "published_at": "2026-12-13T02:30:00+00:00",
+          "summary": "Livestream the legendary actor host &#38; pop star perform on Dec. 12 — watch live online for free.",
+          "summary_type": "extrait source"
+        }
+      ]
     },
     {
       "date": "2026-12-12",
