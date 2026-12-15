@@ -1,6 +1,485 @@
 {
-  "generated_at": "2026-12-13T23:47:20.116961+00:00",
+  "generated_at": "2026-12-15T05:06:37.906274+00:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "articles": []
+    },
+    {
+      "date": "2026-12-14",
+      "articles": [
+        {
+          "id": "b4da2e1f1a73",
+          "title": "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/trump-power-name-top-copyright-official-funding-bill/",
+          "category": "ia",
+          "published_at": "2026-12-14T23:27:01+00:00",
+          "summary": "The president has been trying to fire Register of Copyrights Shira Perlmutter ever since she released a report that supported licensing works for AI training.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1b02e94238cd",
+          "title": "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/dance-festival-breakaway-piper-heitzler-chief-revenue/",
+          "category": "ia",
+          "published_at": "2026-12-14T22:09:52+00:00",
+          "summary": "Heitzler's appointment follows Breakaway’s $30 million Series B funding round raised in March.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4e7748e38085",
+          "title": "‘WWE Raw’ (2027): Here’s How to Shop Affordable Tour Tickets Online",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/wwe-raw-2027-tour-shop-buy-tickets-online-1236404129/",
+          "category": "musique",
+          "published_at": "2026-12-14T22:00:23+00:00",
+          "summary": "World Wrestling Entertainment travels across North America for live broadcasts of WWE Monday Night Raw — shop WWE tickets here.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8ba9c4cc67b4",
+          "title": "The Best K-Pop Holiday Gifts, According to a Fan Who’s Attended More Than 100 Concerts Over the Years",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/best-k-pop-gifts-official-fan-merch-collabs-buy-online-2026-1236406427/",
+          "category": "musique",
+          "published_at": "2026-12-14T21:52:09+00:00",
+          "summary": "Whether you're shopping for a friend, a sibling or treating yourself, these K-pop-themed gift ideas are sure to hit all the right notes",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "98b20d438fc5",
+          "title": "iOS 27.3 est disponible : quelles sont les nouveautés sur iPhone ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2401449-ios-27-3-est-disponible-quelles-sont-les-nouveautes-sur-iphone.html",
+          "category": "ia",
+          "published_at": "2026-12-14T18:19:16+00:00",
+          "summary": "Sept semaines après iOS 27.2, Apple publie sa dernière grosse mise à jour de 2026 pour les iPhone. iOS 27.3 est particulièrement généreuse en nouveautés : nouvelle app Santé, reconnaissance faciale sur iPhone Duo, mode sombre adaptatif dans Safari… On vous liste tout ce qui…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "350bffb74461",
+          "title": "Martin-pêcheur, cigogne blanche… Découvrez les oiseaux qui orneront les prochains billets en euros",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/politique/2401607-martin-pecheur-cigogne-blanche-decouvrez-les-oiseaux-qui-orneront-les-prochains-billets-en-euros.html",
+          "category": "ia",
+          "published_at": "2026-12-14T17:50:00+00:00",
+          "summary": "La Banque centrale européenne a annoncé ce lundi 14 décembre 2026 le choix du thème «&nbsp;Fleuves et oiseaux&nbsp;» pour les futurs billets en euros, attendus au début des années 2030.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b589b89f17bb",
+          "title": "Voici le tout premier teaser de The Lord of the Rings: The Hunt for Gollum",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2401591-voici-le-tout-premier-teaser-de-the-lord-of-the-rings-the-hunt-for-gollum.html",
+          "category": "ia",
+          "published_at": "2026-12-14T17:24:26+00:00",
+          "summary": "Warner Bros. a diffusé le premier vrai teaser de The Lord of the Rings: The Hunt for Gollum, qui enchaîne les plans rapides. Les principaux membres du casting sont là.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c3df29689ab2",
+          "title": "Dario Amodei veut ralentir l’IA avant qu’elle ne nous échappe",
+          "source": "Next INpact",
+          "url": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/",
+          "category": "ia",
+          "published_at": "2026-12-14T17:03:18+00:00",
+          "summary": "« Personnalité de l&#8217;année » pour le Time, « Empereur de l&#8217;IA » pour 60 Minutes, introduction en Bourse réussie : Dario Amodei, cofondateur et directeur général d&#8217;Anthropic, accumule les hochets en cette fin d&#8217;année propice aux bilans. Devant les caméras…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "875964c434e6",
+          "title": "En attendant Avengers: Doomsday, on vous résume Thunderbolts*",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2401233-en-attendant-avengers-doomsday-on-vous-resume-thunderbolts.html",
+          "category": "ia",
+          "published_at": "2026-12-14T17:00:00+00:00",
+          "summary": "À l’occasion de la sortie en salle, ce mercredi 16 décembre, d’Avengers: Doomsday, on vous résume les films et séries à voir absolument pour se préparer, dans notre calendrier de l’Avent dédié. Jour 14, place à Thunderbolts*, l’équipe de bras cassés du MCU qui cache en réalité…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9e4f8ce29181",
+          "title": "« Jusqu’où le Kremlin est prêt à aller » : qui sont les hackers du « 16e centre », cette branche du FSB que Londres accuse d’avoir attaqué son secteur énergétique ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2401289-jusquou-le-kremlin-est-pret-a-aller-qui-sont-les-hackers-du-16e-centre-cette-branche-du-fsb-que-londres-accuse-davoir-attaque-son-secteur-energetique.html",
+          "category": "ia",
+          "published_at": "2026-12-14T16:51:28+00:00",
+          "summary": "Le Royaume-Uni a imputé au 16e centre du FSB une cyberattaque contre son secteur énergétique menée en juin 2026. Ce service de renseignement russe avait déjà fait l'objet d'accusations de la part de Paris et de Bruxelles cet été.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "94a62963cc89",
+          "title": "☕️ Microsoft 365 : un « problème réseau » entraîne des difficultés d’accès à Teams ou Sharepoint",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/",
+          "category": "ia",
+          "published_at": "2026-12-14T16:40:05+00:00",
+          "summary": "Sale journée pour Microsoft. À peine remis d&#8217;un incident survenu au niveau de la couche de stockage qui sous-tend les services cloud Azure, l&#8217;éditeur alerte lundi après-midi sur un «&#160;problème réseau&#160;» qui dégrade l&#8217;accès d&#8217;un certain nombre des…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "263fcddf1762",
+          "title": "La faille NemesIIS dans IIS est largement exploitée",
+          "source": "Next INpact",
+          "url": "https://next.ink/273973/la-faille-nemesiis-dans-iis-est-largement-exploitee/",
+          "category": "ia",
+          "published_at": "2026-12-14T16:37:00+00:00",
+          "summary": "Microsoft a publié des détails sur l’exploitation de deux failles dans son IIS, dont la fameuse NemesIIS. Non seulement les serveurs concernés doivent appliquer les deux mises à jour publiées, mais il faut en plus considérer tout serveur exposé et non corrigé avant le 9 décembre…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0d3a63e14f24",
+          "title": "Dragon Ball Super : le nouvel épisode fait déjà rêver les fans d’un remake de DBZ",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2401427-dragon-ball-super-le-nouvel-episode-fait-deja-rever-les-fans-dun-remake-de-dbz.html",
+          "category": "ia",
+          "published_at": "2026-12-14T16:30:00+00:00",
+          "summary": "Le dernier épisode de Dragon Ball Super: Beerus a réservé une belle surprise aux nostalgiques de Dragon Ball Z. Avec un flashback spectaculaire consacré au combat entre Goku et Freezer sur Namek, le nouvel anime donne en effet un avant-goût de ce que pourrait être un remake de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b81a65dc611d",
+          "title": "☕️ Meta accusée d’avoir scanné de nombreux livres pour entrainer ses IA",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/",
+          "category": "ia",
+          "published_at": "2026-12-14T16:18:49+00:00",
+          "summary": "Cet été, les librairies de seconde main avaient remarqué des séries d&#8217;achats « bizarres ». Elles relevaient des achats sans logique pour le marché du livre d’occasion. On avait appris qu&#8217;Amazon mais aussi Anthropic avaient lancé des opérations de récupération de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0deded946656",
+          "title": "James Bond : Denis Villeneuve s’enflamme pour Robert Pattinson et promet un 007 « libéré de toute pression »",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2401447-james-bond-denis-villeneuve-senflamme-pour-robert-pattinson-et-promet-un-007-libere-de-toute-pression.html",
+          "category": "ia",
+          "published_at": "2026-12-14T16:12:17+00:00",
+          "summary": "Alors que Dune 3 sort ce mercredi 16 décembre en France, Denis Villeneuve s’attaque déjà à un autre monument de la pop culture : 007. Dans une interview publiée le dimanche 13 décembre par le journal britannique The Sunday Times, le cinéaste canadien raconte comment il aborde…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ffffac24eb24",
+          "title": "Journée mouvementée chez Microsoft : l’entreprise reconnaît un problème réseau sur Microsoft 365 après une journée de signalements",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html",
+          "category": "ia",
+          "published_at": "2026-12-14T15:22:41+00:00",
+          "summary": "Depuis ce lundi 14 décembre, Microsoft affiche une dégradation de Microsoft 365 sur sa page d'état officielle. L'entreprise évoque un problème réseau qui empêche certains utilisateurs d'accéder à plusieurs services, alors que les signalements s'accumulaient depuis le matin.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "54f381d02302",
+          "title": "iLovePDF victime d’un piratage : voici les données concernées et ce qu’il faut surveiller",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html",
+          "category": "ia",
+          "published_at": "2026-12-14T15:22:19+00:00",
+          "summary": "Un mail attribué à iLovePDF indique qu'un tiers aurait accédé à une partie des systèmes du service de conversion de PDF le 3 décembre 2026, et que les noms et adresses e-mail des utilisateurs ont pu être copiés.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "98e68f0f8310",
+          "title": "Poutine propose aux USA d’installer des data centers dans des mines de charbon en Sibérie",
+          "source": "Next INpact",
+          "url": "https://next.ink/273905/poutine-propose-aux-usa-dinstaller-des-data-centers-dans-des-mines-de-charbon-en-siberie/",
+          "category": "ia",
+          "published_at": "2026-12-14T15:18:56+00:00",
+          "summary": "Rebondissant sur les bonnes relations qu&#8217;il entretient avec Donald Trump, Vladimir Poutine propose de profiter du froid polaire arctique et du fait qu&#8217;on y trouve tout à la fois du gaz et du charbon pour y installer des data centers américains. Si la proposition…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4263f6debda0",
+          "title": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Yann LeCun pour l’avenir de l’IA",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html",
+          "category": "ia",
+          "published_at": "2026-12-14T15:17:27+00:00",
+          "summary": "Un doctorant affirme avoir « entièrement résolu » JEPA, l’architecture sur laquelle mise Yann LeCun pour dépasser les limites des LLM, l'architecture derrière les outils comme ChatGPT ou Claude. L’annonce a même attiré l’attention du chercheur français. Mais que reste-t-il…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1c147b89b345",
+          "title": "Test de Professeur Layton et le Nouveau Monde à Vapeur : c’est un miracle, il est bien !",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2401079-test-de-professeur-layton-et-le-nouveau-monde-a-vapeur-cest-un-miracle-il-est-bien.html",
+          "category": "ia",
+          "published_at": "2026-12-14T14:22:54+00:00",
+          "summary": "Malgré un début très poussif avec des erreurs de traduction, Professeur Layton et le Nouveau Monde à Vapeur relance avec brio une saga que l’on pensait destinée à ne rester qu’un beau et apaisant souvenir. 13 ans après leur dernière aventure, le Professeur Layton et Luke…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a7d5fed3b64e",
+          "title": "Tesla annonce le FSD en Amérique du Sud, mais la réglementation n’est pas encore prête",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2401071-tesla-annonce-le-fsd-en-amerique-du-sud-mais-la-reglementation-nest-pas-encore-prete.html",
+          "category": "ia",
+          "published_at": "2026-12-14T14:15:37+00:00",
+          "summary": "Tesla a annoncé dans la nuit du 11 au 12 décembre le lancement «&nbsp;prochain&nbsp;» de son FSD supervisé au Chili, en Colombie, en Uruguay et en Argentine. Les tarifs de l'abonnement sont déjà en ligne : entre 100 et 120 euros par mois environ.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1c66d5c4eb8d",
+          "title": "Meilleur casque à réduction de bruit : lequel choisir en 2026 ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/315645-bose-qc-35-bw-px-les-meilleurs-casques-a-reduction-de-bruit-active.html",
+          "category": "musique",
+          "published_at": "2026-12-14T14:00:58+00:00",
+          "summary": "Le métro bondé, l'open space bruyant, le voisin de siège qui ronfle dans l'avion… Un bon casque à réduction de bruit fait disparaître tout cela sans rien sacrifier de votre musique. Sony, Bose, Apple, Sonos ou Nothing, voici les modèles qui méritent vraiment leur prix en 2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9b79e53d0359",
+          "title": "Behind The Campaign: Wade Forster",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/behind-the-campaign-wade-forster/",
+          "category": "musique",
+          "published_at": "2026-12-14T13:54:13+00:00",
+          "summary": "Australian country music artist Wade Forster started releasing tracks himself in 2021, soon finding fans in Texas and later securing management. In quick succession, he released his second album (Gooseneck Party in November 2015) and third album (The Aftermath in August 2026).…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ca304bb9705f",
+          "title": "EVE Online : une fuite de données pourrait démasquer les espions du jeu",
+          "source": "Next INpact",
+          "url": "https://next.ink/273977/eve-online-une-fuite-de-donnees-pourrait-demasquer-les-espions-du-jeu/",
+          "category": "ia",
+          "published_at": "2026-12-14T13:52:57+00:00",
+          "summary": "Une fuite de données a exposé les adresses e-mail et les noms des personnages de la plupart des comptes d’EVE Online. De quoi alimenter des tentatives de hameçonnage, ce qui est déjà embêtant… mais aussi démasquer les joueurs qui se servent de leurs alias pour espionner des…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f00652660c2c",
+          "title": "Study suggests Americans regret social media more than music",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/study-suggests-americans-regret-social-media-more-than-music/",
+          "category": "musique",
+          "published_at": "2026-12-14T13:30:00+00:00",
+          "summary": "In a recent Sandbox report we explored why the TV industry is talking less about the attention economy, and more about ‘the meaning economy’ – where pure eyeballs are less important than emotion, identification and participation.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "43a1ad2cad95",
+          "title": "Traxure alerts artists when releases go missing from streaming",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/traxure-alerts-artists-when-releases-go-missing-from-streaming/",
+          "category": "justice",
+          "published_at": "2026-12-14T13:30:00+00:00",
+          "summary": "Artists and their teams often only find out that something’s gone wrong with their streaming catalogue when fans tell them: for example when a song has vanished or turned up on someone else’s profile. Startup Traxure wants to help them spot those problems earlier.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8979b625ce0e",
+          "title": "Shazam ‘Popular Segments’ shows when fans reach for the app",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/shazam-popular-segments-shows-when-fans-reach-for-the-app/",
+          "category": "ia",
+          "published_at": "2026-12-14T13:30:00+00:00",
+          "summary": "Shazam has launched a new feature called ‘Popular Segments’ which shows the 10-15 seconds of tracks that generated the most Shazam activity over the last week. It’s available for ‘top tracks’ in Shazam’s charts, with graphs showing how tagging activity rises and falls across…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "18211de6fe7e",
+          "title": "BBC’s chart show won’t play AI protest song ‘Touched by the BBC’",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
+          "category": "ia",
+          "published_at": "2026-12-14T13:30:00+00:00",
+          "summary": "British broadcaster the BBC is fending off criticism of its decision not to play a satirical, AI-generated song attacking potential proposals to extend its licensing fee to cover video-streaming services on its weekly chart show.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c2026b8dfcf2",
+          "title": "PNK Audio is building virtual AI versions of Korean instruments",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
+          "category": "ia",
+          "published_at": "2026-12-14T13:30:00+00:00",
+          "summary": "South Korean startup PNK Audio is putting AI to an interesting use: creating virtual versions of traditional Korean instruments that can be used by producers around the world.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0b9ad2275b59",
+          "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+          "category": "musique",
+          "published_at": "2026-12-14T13:30:00+00:00",
+          "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3cd672fcaf1c",
+          "title": "OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
+          "source": "Next INpact",
+          "url": "https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/",
+          "category": "institutionnel",
+          "published_at": "2026-12-14T13:12:14+00:00",
+          "summary": "OpenAI a publié vendredi GPT-6.3 Astra, dernière mouture de son modèle haut de gamme, avec des capacités multimodales considérablement améliorées et une tarification inchangée par rapport à la version précédente. L&#8217;entreprise promet ainsi une réduction significative du…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5de09f7a1fc0",
+          "title": "☕️ La fondation Wikimedia explique avoir triplé sa facture hardware",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware/",
+          "category": "ia",
+          "published_at": "2026-12-14T12:37:00+00:00",
+          "summary": "Après les difficultés d&#8217;achats de matériel chez les universitaires, le budget de la fondation Wikimedia est un nouveau témoignage du surcoût que fait subir l&#8217;IA à d&#8217;autres domaines. Ainsi, en ce mois de décembre, la fondation Wikimedia explique qu&#8217;au…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "848e0267ce9c",
+          "title": "Yourope and FEAT publish guide to help promoters fight ticket touts",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/yourope-and-feat-publish-guide-to-help-promoters-fight-ticket-touts/",
+          "category": "musique",
+          "published_at": "2026-12-14T12:27:00+00:00",
+          "summary": "European festivals and concert promoters have a new handbook to help them to tackle ticket touts, courtesy of Yourope and FEAT.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "bcd74a8bc5a9",
+          "title": "Gotye sues Doechii, UMG, and Top Dawg for at least $10 million over ‘Anxiety’ sample, claiming he has ‘not received a single dollar’",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/gotye-sues-doechii-umg-and-top-dawg-for-at-least-10-million-over-anxiety-sample-claiming-he-has-not-received-a-single-dollar/",
+          "category": "justice",
+          "published_at": "2026-12-14T12:22:34+00:00",
+          "summary": "Capitol's clearance agency first contacted Gotye's label two days before \"Anxiety\" was released, according to the complaint, and no license was ever finalized.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7412dfaad69e",
+          "title": "Rancho Humilde asks judge to reverse Fuerza Regida’s ‘seven-year rule’ win, or let it appeal immediately",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/rancho-humilde-asks-judge-to-reverse-fuerza-regidas-seven-year-rule-win-or-let-it-appeal-immediately/",
+          "category": "musique",
+          "published_at": "2026-12-14T12:22:16+00:00",
+          "summary": "Rancho also wants a court order stopping the band from taking music it has already recorded to another distributor while the case continues.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9e284d277a61",
+          "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
+          "category": "musique",
+          "published_at": "2026-12-14T12:21:51+00:00",
+          "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b13f9e3c7d62",
+          "title": "UMG’s hospitality arm to unveil UMusic Hotel Tulum and ODEA beach club on December 15",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/umgs-hospitality-arm-to-unveil-umusic-hotel-tulum-and-odea-beach-club-on-december-15/",
+          "category": "musique",
+          "published_at": "2026-12-14T12:21:14+00:00",
+          "summary": "The 52-room hotel and 800-capacity beach club will open to the public in late December. They were originally due in the first week of the month.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f2b18fbef0c5",
+          "title": "Warner Music hires Universal Music Greater China COO Vivian Xu to lead Warner Music China",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/warner-music-hires-universal-music-greater-china-coo-vivian-xu-to-lead-warner-music-china/",
+          "category": "musique",
+          "published_at": "2026-12-14T12:20:31+00:00",
+          "summary": "Beijing-based Xu previously ran Sony's Columbia China label and will report to APAC President Lo Ting-Fai.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e4679f478648",
+          "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+          "category": "ia",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour faire face à cet enjeu de société.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "46843e1cbd00",
+          "title": "☕️ Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/discord-phoenix-la-version-native-en-rust-est-en-test-chez-les-abonnes-nitro/",
+          "category": "ia",
+          "published_at": "2026-12-14T11:08:06+00:00",
+          "summary": "Discord déploie depuis quelques jours une toute nouvelle version de son application pour Windows, macOS, Linux, Android et iOS. La nouveauté principale ? Elle est native. Malheureusement, elle n’est pour l’instant réservée qu’aux abonnés Nitro. On le sait depuis un moment déjà,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d019f04520e",
+          "title": "Sept mois après l’incident, GitHub confirme que des données clients ont été exfiltrées",
+          "source": "Next INpact",
+          "url": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/",
+          "category": "ia",
+          "published_at": "2026-12-14T10:05:00+00:00",
+          "summary": "Il aura fallu du temps, mais GitHub a finalement publié le post-mortem de l’incident de mai. L’entreprise confirme que des données clients ont bien été exfiltrées et explique ce temps d’attente par l’ampleur de l’enquête. En mai 2026, GitHub annonçait avoir été piratée. La…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "50103759f933",
+          "title": "Le Royaume-Uni accuse la Russie d’avoir cyberattaqué son secteur énergétique",
+          "source": "Next INpact",
+          "url": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/",
+          "category": "ia",
+          "published_at": "2026-12-14T09:32:47+00:00",
+          "summary": "Alors que le G20 va réunir les dirigeants de ses membres à Miami, le Premier ministre britannique, Andy Burnham, a révélé que son pays avait été victime d&#8217;une cyberattaque russe contre son secteur énergétique. En route pour le G20 qui va se dérouler à Miami, le Premier…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "424c765a6586",
+          "title": "UMG bets $800m on China’s pop heritage with Strait Music JV",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/14/umg-bets-800m-on-chinas-pop-heritage-with-strait-music-jv/",
+          "category": "musique",
+          "published_at": "2026-12-14T09:15:00+00:00",
+          "summary": "Universal Music Group has found a new partner for its catalogue-buying ambitions – in an interesting hunting ground.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3c8e56f031a8",
+          "title": "INESIA : des agents IA permettent des attaques pour des prix modiques",
+          "source": "Next INpact",
+          "url": "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/",
+          "category": "ia",
+          "published_at": "2026-12-14T08:11:00+00:00",
+          "summary": "Le nouvel Institut national pour l&#8217;évaluation et la sécurité de l&#8217;intelligence artificielle (INESIA) a publié pour la première fois des rapports sur ses recherches. Ils mettent en avant les capacités offensives des agents, mais également leur manque de fiabilité.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2f851ccbd10d",
+          "title": "Les SSD vont-ils enfin coûter moins cher ?",
+          "source": "Next INpact",
+          "url": "https://next.ink/273840/les-ssd-vont-ils-enfin-couter-moins-cher/",
+          "category": "ia",
+          "published_at": "2026-12-14T07:41:00+00:00",
+          "summary": "En plissant les yeux et avec un peu d&#8217;imagination, on pourrait presque voir un rayon de soleil percer dans la purée de pois du marché de la mémoire. Du côté de la RAM, l&#8217;éclaircie n&#8217;est pas pour tout de suite, mais on peut nourrir un tout petit espoir sur le…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "91d6f86b7153",
+          "title": "☕️ Une panne de la couche de stockage Azure a entraîné celle de nombreux services",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/",
+          "category": "ia",
+          "published_at": "2026-12-14T07:18:22+00:00",
+          "summary": "De nombreux services liés à l&#8217;infrastructure Microsoft Azure ont connu des dysfonctionnements dimanche 13 décembre dans la soirée, avec pour certains des répercussions sensibles jusqu&#8217;à tard dans la nuit de dimanche à lundi. L&#8217;incident, dûment référencé sur…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d47fee1f0e68",
+          "title": "☕️ Le Brésil taxe les géants du numérique",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/le-bresil-taxe-les-geants-du-numerique/",
+          "category": "ia",
+          "published_at": "2026-12-14T07:03:59+00:00",
+          "summary": "Au tour du Brésil d&#8217;instaurer une taxe sur le numérique. Le Congrès du pays a voté en faveur d&#8217;une nouvelle taxation des géants de la tech. Elle prélèvera 5 % des recettes réalisées au Brésil par les entreprises dont le chiffre d&#8217;affaire brut mondial atteint au…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "articles": [
