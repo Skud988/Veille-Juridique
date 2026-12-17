@@ -1,9 +1,494 @@
 {
-  "generated_at": "2026-12-16T18:57:21.039875+00:00",
+  "generated_at": "2026-12-17T15:04:36.595722+00:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "articles": [
+        {
+          "id": "e3282704c90d",
+          "title": "Conquête de la fusion nucléaire : deux tokamaks, deux records du monde, zéro électricité",
+          "source": "Next INpact",
+          "url": "https://next.ink/274433/conquete-de-la-fusion-nucleaire-deux-tokamaks-deux-records-du-monde-zero-electricite/",
+          "category": "ia",
+          "published_at": "2026-12-17T15:00:50+00:00",
+          "summary": "La recherche sur la fusion nucléaire avance, doucement, mais surement ? C’est en tout cas ce que laissent supposer deux records du monde tombés coup sur coup la semaine dernière. Next décortique les annonces française et chinoise, ainsi que leur portée. Deux records du monde en…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fc656479052e",
+          "title": "International Dance Music Awards Announce New Categories, Advisory Board & Nomination Process",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/awards/international-dance-music-awards-2027-new-categories-board-1236408696/",
+          "category": "institutionnel",
+          "published_at": "2026-12-17T15:00:00+00:00",
+          "summary": "IDMA winners will be announced during Winter Music Conference this March in Miami.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8f877239ee59",
+          "title": "26 Best Latin Albums of 2026: Staff Picks",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/best-latin-albums-2026/",
+          "category": "musique",
+          "published_at": "2026-12-17T15:00:00+00:00",
+          "summary": "From ambitious conceptual projects to inspired collaborative efforts, these are the LPs that kept Billboard Latin &#38; Billboard Español editors coming back for more.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "37351883c7b5",
+          "title": "Arrêtez tout : Squadron 42, le mode solo de Star Citizen, tient enfin sa date de sortie 14 ans après son annonce",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2403583-arretez-tout-squadron-42-le-mode-solo-de-star-citizen-tient-enfin-sa-date-de-sortie-14-ans-apres-son-annonce.html",
+          "category": "justice",
+          "published_at": "2026-12-17T14:48:52+00:00",
+          "summary": "Annoncé en 2012 en même temps que Star Citizen, Squadron 42 vient enfin de franchir une étape importante de son développement. Cloud Imperium Games a dévoilé une date de sortie précise pour sa campagne solo : le jeu arrivera le 30 juin 2027 sur PC. Une information accompagnée…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3cac681084aa",
+          "title": "☕️ Nouveaux correctifs critiques pour PHP, des versions 8.2 à 8.6",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/",
+          "category": "ia",
+          "published_at": "2026-12-17T14:39:37+00:00",
+          "summary": "L&#8217;équipe PHP avait prévenu qu&#8217;elle publierait jeudi 17 décembre une nouvelle salve de mises à jour visant à corriger des vulnérabilités critiques. C&#8217;est désormais chose faite, avec la mise en ligne, peu avant 15h30, des versions 8.2.37, 8.3.38, 8.4.29, 8.5.14,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "207ad240a82a",
+          "title": "Calendrier serré pour le projet de loi sur l’interdiction des réseaux sociaux aux mineurs",
+          "source": "Next INpact",
+          "url": "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs/",
+          "category": "loi",
+          "published_at": "2026-12-17T14:33:50+00:00",
+          "summary": "« On ne lâche rien » : Emmanuel Macron tient mordicus à son projet d&#8217;interdiction des réseaux sociaux aux mineurs, présenté ce jeudi 17 décembre en conseil des ministres. Il s&#8217;agit d&#8217;un texte revu en profondeur suite à la censure du Conseil constitutionnel.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f5ef8ec8ae02",
+          "title": "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/harvey-goldsmith-obituary-live-aid/",
+          "category": "musique",
+          "published_at": "2026-12-17T14:30:32+00:00",
+          "summary": "Goldsmith promoted a number of benefit concerts over the years including Live Aid in 1985.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "481a32803194",
+          "title": "En Charente, ces ossements suggèrent que les Néandertaliens n’étaient pas forcément cannibales",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2403451-en-charente-ces-ossements-suggerent-que-les-neandertaliens-netaient-pas-forcement-cannibales.html",
+          "category": "ia",
+          "published_at": "2026-12-17T14:00:35+00:00",
+          "summary": "Longtemps suspectés d’être cannibales, les Néandertaliens ont bien laissé des traces sur des os humains, laissant penser qu’ils avaient été dévorés. Mais selon de nouveaux travaux, il pourrait en réalité s’agir de marques liées à des pratiques rituelles.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d384edf51215",
+          "title": "Jimmy Jam & Terry Lewis to Be Honored by Recording Academy Producers & Engineers Wing",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/jimmy-jam-terry-lewis-honored-recording-academy-pe-wing/",
+          "category": "institutionnel",
+          "published_at": "2026-12-17T14:00:00+00:00",
+          "summary": "The pair has received 11 Grammy nominations for producer of the year, non-classical — more than anyone else in the history of the category.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "511b7ac6d3f3",
+          "title": "L’IA générative utilisée dans une majorité de thèses québécoises change le vocabulaire",
+          "source": "Next INpact",
+          "url": "https://next.ink/274344/lia-generative-utilisee-dans-une-majorite-de-theses-quebecoises-change-le-vocabulaire/",
+          "category": "ia",
+          "published_at": "2026-12-17T13:53:04+00:00",
+          "summary": "Trois chercheurs québécois ont constaté un « changement rapide et étendu » du vocabulaire utilisé dans les thèses et mémoires de maitrise de six universités canadiennes depuis 2023. Ils font le lien avec la généralisation, cette année-là, de l&#8217;utilisation de l&#8217;IA…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6668c33bb78e",
+          "title": "L’enceinte CMF Speaker S au design improbable passe sous les 50 € sur Amazon",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2403439-lenceinte-cmf-speaker-s-au-design-improbable-passe-sous-les-50-e-sur-amazon.html",
+          "category": "ia",
+          "published_at": "2026-12-17T13:46:11+00:00",
+          "summary": "[Deal du jour] À une semaine de Noël, Amazon fait baisser le prix de la CMF Speaker S, la plus petite enceinte de la marque abordable de Nothing. Elle passe à 49 € au lieu de 59,95 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1062debb5afd",
+          "title": "Justin Trudeau Describes How He and Katy Perry ‘Just Sort of Clicked’ When They First Met, Says Their Relationship Is ‘Fabulous’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/justin-trudeau-katy-perry-just-clicked-relationship-fabulous-1236408993/",
+          "category": "ia",
+          "published_at": "2026-12-17T13:42:33+00:00",
+          "summary": "The former Canadian Prime Minister also said that meeting later in life was perfect for both of them because \"you know exactly who you are.\"",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "16dbed766258",
+          "title": "Superfans app OpenWav to close as startup pivots to AI agents",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/superfans-app-openwav-to-close-as-startup-pivots-to-ai-agents/",
+          "category": "musique",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "summary": "Remember OpenWav? It’s the startup that appointed Wyclef Jean as its ‘chief music officer’ in June 2025, as it launched its superfan-engagement platform.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "94c148fbc75b",
+          "title": "Aiode and Delphos open up their AI-music tech to more creators",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/aiode-and-delphos-open-up-their-ai-music-tech-to-more-creators/",
+          "category": "ia",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "summary": "Two AI-music startups that have built their pitch on working with musicians rather than replacing them have both made big moves this week, by opening their technology up to a much wider group of creators.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cb77d25c7d62",
+          "title": "UK government promises ‘more live music coverage’ from the BBC",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/uk-government-promises-more-live-music-coverage-from-the-bbc/",
+          "category": "musique",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "summary": "The UK’s government has announced its much-anticipated plan to shake up the licensing fee that funds public broadcaster the BBC.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5910accb838f",
+          "title": "1,487 songs (and counting) have more than 1bn Spotify streams",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/1487-songs-and-counting-have-more-than-1bn-spotify-streams/",
+          "category": "musique",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "summary": "It’s 10 years this week since Drake, Wizkid and Kyla’s ‘One Dance’ became the first song to pass 1bn streams on Spotify. The streaming service is now celebrating the anniversary with a barrage of stats.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2c6b8867edc1",
+          "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
+          "category": "musique",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "summary": "Spotify’s upcoming AI tool for fan-made remixes and covers will  pay musicians (via their rightsholders) in three ways, according to a report by Billboard, the details of which have been confirmed by the streaming service.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ae9b7faecf16",
+          "title": "Bouilloire, ampoule ou mur lumineux : une seule clé ouvrait 37 millions d’objets Govee",
+          "source": "Next INpact",
+          "url": "https://next.ink/274287/bouilloire-ampoule-ou-mur-lumineux-une-seule-cle-ouvrait-37-millions-dobjets-govee/",
+          "category": "ia",
+          "published_at": "2026-12-17T13:20:40+00:00",
+          "summary": "37 millions d&#8217;ampoules, murs lumineux et autres appareils connectés de la marque Govee étaient virtuellement exposés sur Internet, en raison d&#8217;une faille de sécurité critique dans l&#8217;application Govee Home, dédiée à leur contrôle. En cause : une clé de sécurité…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0b0e29105ff3",
+          "title": "Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité",
+          "source": "Next INpact",
+          "url": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/",
+          "category": "ia",
+          "published_at": "2026-12-17T12:47:00+00:00",
+          "summary": "Google vient de lancer plusieurs nouveaux modèles, tous spécialisés. L’annonce principale est Titanium, qui permet à l’entreprise de venir jouer sur le terrain des LLM spécialisés dans la cybersécurité, à la manière de Fable/Mythos chez Anthropic et GPT-6 Cyber chez OpenAI. Les…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "46fd72d933d1",
+          "title": "Devenir « root en moins d’une seconde » : un chercheur déniche Dirty Wrap, une faille tapie dans Linux depuis 2018",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html",
+          "category": "ia",
+          "published_at": "2026-12-17T12:40:00+00:00",
+          "summary": "Une faille du noyau Linux donne les pleins pouvoirs à un simple compte utilisateur. Le code pour l'exploiter est déjà en ligne, alors que toutes les distributions n'ont pas encore livré leur correctif.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4c39132c2455",
+          "title": "Reservoir Media to be taken private in $1.2bn acquisition deal",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/reservoir-media-to-be-taken-private-in-1-2bn-acquisition-deal/",
+          "category": "ia",
+          "published_at": "2026-12-17T12:30:00+00:00",
+          "summary": "Reservoir Media’s time as a publicly-listed company is drawing to a close. The company has agreed to be taken private by two off its biggest shareholders, Wesbild and Richmond Hill, in a deal valuing it at $1.2bn including debt.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0d2714863557",
+          "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
+          "category": "musique",
+          "published_at": "2026-12-17T12:16:46+00:00",
+          "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6d03aed43a7c",
+          "title": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
+          "source": "Next INpact",
+          "url": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
+          "category": "ia",
+          "published_at": "2026-12-17T12:16:16+00:00",
+          "summary": "La Commission européenne a annoncé jeudi avoir infligé une amende de 1,91 milliard d&#8217;euros pour infraction au règlement sur les services numériques (DSA). Bruxelles invoque la conception addictive du réseau social, jugée néfaste pour les mineurs et les publics vulnérables.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "67599b85bb11",
+          "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+          "category": "institutionnel",
+          "published_at": "2026-12-17T12:00:00+00:00",
+          "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "783c57e8d8df",
+          "title": "Harry Potter : « La série a surpassé le film », les premières critiques sont excellentes",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2403469-harry-potter-la-serie-a-surpasse-le-film-les-premieres-critiques-sont-excellentes.html",
+          "category": "ia",
+          "published_at": "2026-12-17T12:00:00+00:00",
+          "summary": "À quelques jours de son arrivée le 25 décembre sur HBO Max, la très attendue série Harry Potter a projeté ses deux premiers épisodes lors de son avant-première mondiale à Londres, ce mercredi 16 décembre. Si la méfiance régnait encore chez une partie des fans, les tout premiers…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4acf6c3f68f2",
+          "title": "26 stats that explain the Indian music industry in 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/26-stats-that-explain-the-indian-music-industry-in-2026/",
+          "category": "ia",
+          "published_at": "2026-12-17T11:55:28+00:00",
+          "summary": "How was 2026 for India’s music industry? The answer might vary, depending on who you ask. It was a good year for pop and catalogue Bollywood music, a bad run [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "339bfdcbd9aa",
+          "title": "Meta déploie Muse sur ses lunettes connectées… mais la France est étrangement bloquée",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2403453-meta-deploie-muse-sur-ses-lunettes-connectees-mais-la-france-est-etrangement-bloquee.html",
+          "category": "ia",
+          "published_at": "2026-12-17T11:19:04+00:00",
+          "summary": "10 jours après avoir lancé Muse en Europe, Meta ajoute enfin son agent IA à ses lunettes connectées. Mais l'entreprise fait un choix curieux : seuls les États-Unis y ont droit.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e1026ac7eae7",
+          "title": "Warner Music India has signed Haryanvi hip-hop star Dhanda Nyoliwala",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/warner-music-india-has-signed-haryanvi-hip-hop-star-dhanda-nyoliwala/",
+          "category": "musique",
+          "published_at": "2026-12-17T11:00:22+00:00",
+          "summary": "Rapper Dhanda Nyoliwala is one of the breakout stars of India’s Haryanvi music scene. Since 2024, he’s scored over a dozen hits on Spotify’s Top Songs chart for the country. [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "71d83456dd51",
+          "title": "Si vous cherchez un PC portable pour le télétravail, le Galaxy Book 4 Edge est à moins de 600 € à la Fnac",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2403361-si-vous-cherchez-un-pc-portable-pour-le-teletravail-le-galaxy-book-4-edge-est-a-moins-de-600-e-a-la-fnac.html",
+          "category": "ia",
+          "published_at": "2026-12-17T10:55:47+00:00",
+          "summary": "[Deal du jour] La Fnac affiche le Samsung Galaxy Book4 Edge à 599,99 €. Ce PC portable de 15,6 pouces tourne sur une puce Qualcomm Snapdragon X et possède les qualités d'un laptop pour travailler.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2775f7f528d2",
+          "title": "Indian acts Gini, King and Ranj x Clifr join Hybe’s superfan platform Weverse",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/indian-acts-gini-king-and-ranj-x-clifr-join-hybes-superfan-platform-weverse/",
+          "category": "musique",
+          "published_at": "2026-12-17T10:48:30+00:00",
+          "summary": "Three of the domestic acts performing at the inaugural edition of Hybe’s Weverse Con Festival India — which is scheduled to take place in New Delhi in March 2027 — [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ed24d10de6c6",
+          "title": "Larissa Lambert Lands Global Publishing Deal With BMG",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/",
+          "category": "musique",
+          "published_at": "2026-12-17T10:40:20+00:00",
+          "summary": "The Billboard R&#38;B Rookie of the Month honoree caught the attention of SZA, Justin Bieber and many others.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "decf3de91eef",
+          "title": "These were the most exported Indian songs on Spotify during 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/these-were-the-most-exported-indian-songs-on-spotify-during-2026/",
+          "category": "musique",
+          "published_at": "2026-12-17T10:35:25+00:00",
+          "summary": "There’s good news and not-so-good news in Spotify’s reveal of the Indian songs that generated the most streams outside of the country in 2026. The good news is that plays [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "bb5ccee0a2bf",
+          "title": "macOS 27.3 : comment masquer l’indicateur qui reste affiché en permanence sur votre Mac.",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2403339-macos-27-3-comment-masquer-lindicateur-qui-reste-affiche-en-permanence-sur-votre-mac.html",
+          "category": "ia",
+          "published_at": "2026-12-17T10:35:08+00:00",
+          "summary": "Depuis macOS 27.3, une icône s'affiche en permanence dans la barre des menus ou dans la Dynamic Island dès qu'une app peut contrôler votre Mac. Pensé pour surveiller les agents IA, cet indicateur s'allume aussi pour un simple utilitaire de souris ou d'écran. Apple ne permet pas…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0996ebf461bc",
+          "title": "Zee acquires majority stake in events company White Fox",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/zee-acquires-majority-stake-in-events-company-white-fox/",
+          "category": "musique",
+          "published_at": "2026-12-17T10:30:11+00:00",
+          "summary": "Indian media conglomerate Zee Entertainment Enterprises has acquired a majority stake of 51% in concert promoter White Fox for Rs27 crore (approx. $2.9m). Under the terms of the “strategic investment”, [&#8230;]\nThe post is from Music Ally.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d56a228abf0b",
+          "title": "Avengers Doomsday prouve à quel point Avengers Endgame Extended ne sert à rien",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2403213-avengers-doomsday-prouve-a-quel-point-avengers-endgame-extended-ne-sert-a-rien.html",
+          "category": "ia",
+          "published_at": "2026-12-17T10:28:28+00:00",
+          "summary": "Disney et Marvel Studios avaient ressorti une nouvelle version d'Avengers: Endgame au mois de septembre, avec quelques scènes supplémentaires pour préparer Avengers: Doomsday. À l'arrivée, c'était totalement inutile.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e911deefa1db",
+          "title": "STMicroelectronics veut devenir le maitre de la lumière dans les datacenters IA",
+          "source": "Next INpact",
+          "url": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia/",
+          "category": "ia",
+          "published_at": "2026-12-17T10:27:05+00:00",
+          "summary": "STMicroelectronics vient de procéder à plusieurs annonces, dont l’obtention d’une licence spécifique pour des lasers auprès d’Almae et un nouvel accord avec AWS pour fournir des équipements laser. La société franco-italienne lance également sa nouvelle plateforme optique,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3e3b882102cb",
+          "title": "Joybuy brade la nouvelle Switch 2 à batterie remplaçable et ajoute une caméra HORI, à une semaine de Noël",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2351269-joybuy-brade-la-nouvelle-switch-2-a-batterie-remplacable-et-ajoute-une-camera-hori-a-une-semaine-de-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-17T10:16:18+00:00",
+          "summary": "[Deal du jour] À une semaine de Noël, Joybuy vend la nouvelle Switch 2 à batterie remplaçable avec une caméra USB HORI pour 429,99 €. C'est 70 € de moins que le prix officiel de la console seule, à condition de commander assez tôt pour la voir arriver avant le 24 décembre.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0dd6189c5cfb",
+          "title": "Pourquoi la Renault Twingo électrique n’a obtenu que 2 étoiles au nouveau crash test Euro NCAP ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2403183-pourquoi-la-renault-twingo-electrique-na-obtenu-que-2-etoiles-au-nouveau-crash-test-euro-ncap.html",
+          "category": "ia",
+          "published_at": "2026-12-17T10:05:00+00:00",
+          "summary": "Dans ses derniers crash-tests, Euro NCAP a attribué seulement 2 étoiles sur 5 à la nouvelle Renault Twingo électrique. Les 6 autres voitures testées dans la même série obtiennent toutes 5 étoiles, parfois grâce à un pack optionnel. Pourquoi une telle note pour la citadine…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "914b57853660",
+          "title": "Découvrez en exclusivité 2 cartes Pokémon de la prochaine extension Méga-Évolution Poings Fluides (ME07)",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2402669-decouvrez-en-exclusivite-2-cartes-pokemon-de-la-prochaine-extension-poings-fluides-me07.html",
+          "category": "ia",
+          "published_at": "2026-12-17T10:00:00+00:00",
+          "summary": "La prochaine extension de cartes Pokémon Méga-Évolution – Poings Fluides (ME07) arrive le 6 février 2027. Numerama vous en dévoile 2 cartes en exclusivité.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5353f5aebfa6",
+          "title": "Vol d’IBAN en France : 400 000 personnes « potentiellement concernées » par le piratage de Linxo, une application du Crédit Agricole",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2403243-vol-diban-en-france-400-000-personnes-potentiellement-concernees-par-le-piratage-de-linxo-une-application-du-credit-agricole.html",
+          "category": "ia",
+          "published_at": "2026-12-17T09:47:15+00:00",
+          "summary": "Linxo, l'application de gestion de budget du Crédit Agricole, s'est fait dérober des IBAN, des soldes et des historiques de transactions d'utilisateurs. La banque a déposé plainte, mais ne dit pas comment les données ont été volées.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f936ceb8bb56",
+          "title": "WoW Forever : face aux critiques, Blizzard réduit la difficulté des raids",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2403181-wow-forever-face-aux-critiques-blizzard-reduit-la-difficulte-des-raids.html",
+          "category": "ia",
+          "published_at": "2026-12-17T09:35:00+00:00",
+          "summary": "Les premiers raids de WoW Forever donnent du fil à retordre aux joueuses et aux joueurs. Entre des boss particulièrement coriaces et des consommables qui coûtent une petite fortune, la communauté commence à perdre patience. Blizzard reconnaît avoir raté son équilibrage et…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "218fa70b5c67",
+          "title": "La 2G est éteinte, pas les problèmes",
+          "source": "Next INpact",
+          "url": "https://next.ink/274313/la-2g-est-eteinte-pas-les-problemes/",
+          "category": "ia",
+          "published_at": "2026-12-17T09:17:29+00:00",
+          "summary": "2026 était l’année de l’extinction de la 2G en France. Lancée dans les années 90, cette technologie est restée en place pendant plus de 30 ans. Elle était donc aux premières loges de certains changements technologiques avec des produits de plus en plus « connectés » :…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1e130bc1d164",
+          "title": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
+          "source": "Next INpact",
+          "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
+          "category": "ia",
+          "published_at": "2026-12-17T07:57:00+00:00",
+          "summary": "Les géants de l’IA passent leur temps à alerter sur les dangers de leurs technologies. Quatre États américains ont décidé de les prendre au mot en demandant à la justice de suspendre le développement des modèles à haut risque, le temps d’imposer des garde-fous contraignants.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6f89bc5b12c4",
+          "title": "☕️ Anna’s Archive annonce sa fermeture",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/",
+          "category": "ia",
+          "published_at": "2026-12-17T07:38:43+00:00",
+          "summary": "La librairie clandestine Anna&#8217;s Archive annonce, sur son domaine en .gl, être dans l&#8217;incapacité de continuer le projet. «&#160;En raison de ce qui semble être une mesure coercitive, nous n&#8217;avons plus accès à nos serveurs », explique l&#8217;équipe de bénévoles…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "525cae79754a",
+          "title": "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/",
+          "category": "musique",
+          "published_at": "2026-12-17T07:35:54+00:00",
+          "summary": "Samuel Bayer directed the bloody music video, which was inspired by \"American Psycho.\"",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c10ce54566a1",
+          "title": "La recherche sans IA pour les élèves, c’est finalement possible chez Google",
+          "source": "Next INpact",
+          "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
+          "category": "ia",
+          "published_at": "2026-12-17T06:34:32+00:00",
+          "summary": "Chez Google, la recherche et l&#8217;IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en acceptant de laisser les écoles américaines utiliser son moteur de recherche sans IA générative. Une volte-face qui…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "articles": [
+        {
+          "id": "a91745d5e78f",
+          "title": "☕️ Linxo et Floa victimes de deux fuites de données aux origines bien différentes",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/",
+          "category": "ia",
+          "published_at": "2026-12-16T20:52:53+00:00",
+          "summary": "Les fuites de données du jour touchent des banques, à commencer par Linxo, filiale du Crédit agricole spécialisée dans les services de paiement et l&#8217;agrégation de comptes bancaires. L&#8217;entreprise a alerté ses clients, dont plusieurs lecteurs qui nous ont prévenu…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fa44feef244d",
+          "title": "Superfans, Spotify, and Sabrina Carpenter: 7 things I learned from Sir Lucian Grainge.",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/7-things-i-learned-from-sir-lucian-grainge/",
+          "category": "musique",
+          "published_at": "2026-12-16T20:51:13+00:00",
+          "summary": "Tim's Take: A recap of MBW's exclusive public interview with the Chairman and CEO of Universal Music Group\nSource",
+          "summary_type": "extrait source"
+        },
         {
           "id": "e28545697516",
           "title": "Joan Baez Sympathizes With Musicians Afraid to Protest Under Trump ‘Dictatorship’: ‘It’s a Way Higher Risk Now’",
