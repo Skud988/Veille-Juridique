@@ -1,9 +1,584 @@
 {
-  "generated_at": "2026-12-17T15:04:36.595722+00:00",
+  "generated_at": "2026-12-18T15:00:33.923851+00:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "articles": [
+        {
+          "id": "7ab6ce0c220e",
+          "title": "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
+          "source": "Next INpact",
+          "url": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/",
+          "category": "ia",
+          "published_at": "2026-12-18T14:41:37+00:00",
+          "summary": "Après les auditions intenses du CEO de NVIDIA Jensen Huang, c’était au tour du ministre du Commerce, Howard Lutnick, de répondre aux questions des sénateurs américains. Pendant trois heures, il a nié avoir failli à sa mission sur le contrôle des exportations de puces vers la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "87acc83cf5a3",
+          "title": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 19, 2026 | Billboard Latin",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/hot-latin-songs-top-10-countdown-december-19-2026/",
+          "category": "musique",
+          "published_at": "2026-12-18T14:40:31+00:00",
+          "summary": "Fuerza Regida&#8217;s new album, Pisteando Con La Regida, Vol. 4, grabs the group several spots in the top 10, but is it enough to take the top spot from Karol G? Narrator: Fuerza Regida is flying, thanks to its new album, Pisteando Con La Regida, Vol. 4. Here’s the Billboard…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5ae0ec5810be",
+          "title": "40 ans après sa sortie, la NES fait tourner un jeu en 3D avec l’aide de GPT-6.3 Astra",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html",
+          "category": "ia",
+          "published_at": "2026-12-18T14:40:00+00:00",
+          "summary": "On pensait la première console de salon de Nintendo releguée au rang d'artefact du passé. Mais la NES n'a visiblement pas révélé tous ses secrets. Un développeur vient de présenter BX3D, un moteur graphique expérimental capable d'afficher des environnements en 3D sur une…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0da6dbbb30d6",
+          "title": "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/tv-film/justin-timberlake-childhood-abuse-episode-3-docuseries-1236409992/",
+          "category": "ia",
+          "published_at": "2026-12-18T14:33:31+00:00",
+          "summary": "The singer and his mother, Lynn Harless, both discuss the incident for the first time in the episode available now on Apple TV.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d5fc9e5e833a",
+          "title": "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
+          "source": "Next INpact",
+          "url": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/",
+          "category": "ia",
+          "published_at": "2026-12-18T14:18:35+00:00",
+          "summary": "L&#8217;entreprise de Dario et Daniela Amodei vient de mettre en ligne une liste d&#8217;hypothèses de recherche biologique créées avec l&#8217;aide de Claude, une manière d&#8217;influencer la recherche en biologie. Elle espère attirer les biologistes autour de cette liste en…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2fdb768bbf45",
+          "title": "Inside Jingle Ball NYC With TXT, JYT & More | All Access",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/inside-jingle-ball-nyc-with-txt-jyt-more/",
+          "category": "musique",
+          "published_at": "2026-12-18T14:00:00+00:00",
+          "summary": "This is partner content. Billboard All Access heads to Madison Square Garden for Jingle Ball New York City! Tetris Kelly catches up with TXT, JYT, AJ McLean and more about holiday traditions, their naughty-or-nice status and who they’re excited to see. Plus, relive performances…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b510463d2b4c",
+          "title": "Enfin arrivée autour de Mercure, la mission BepiColombo accumule les couacs : elle traîne maintenant un bouclier dont elle ne peut pas se débarrasser",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2404071-enfin-arrivee-autour-de-mercure-la-mission-bepicolombo-accumule-les-couacs-elle-traine-maintenant-un-bouclier-dont-elle-ne-peut-pas-se-debarrasser.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-18T13:55:00+00:00",
+          "summary": "Le pare-soleil que l'orbiteur européen MPO devait larguer ce 16 décembre 2026 autour de Mercure est toujours accroché à la sonde BepiColombo, vient d'informer l'ESA. La télémétrie avait pourtant d'abord confirmé la séparation.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2fd993b2407a",
+          "title": "[MàJ] Linux Mint 27 disponible : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+          "source": "Next INpact",
+          "url": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
+          "category": "institutionnel",
+          "published_at": "2026-12-18T13:54:38+00:00",
+          "summary": "La version finale de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée «&#160;Adrien&#160;», embarque bon nombre de nouveautés, dont…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "464baaeaaf4a",
+          "title": "Pas de GTA 6 sur PC ? Amazon retire 60 % au prix du meilleur GTA Like",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2404053-pas-de-gta-6-sur-pc-amazon-retire-60-au-prix-du-meilleur-gta-like.html",
+          "category": "ia",
+          "published_at": "2026-12-18T13:45:00+00:00",
+          "summary": "[Deal du jour] GTA 6 est sorti le 19 novembre sur PS5 et Xbox Series, mais Rockstar n'a toujours annoncé aucune version PC. Sur Amazon, l'édition PC de Yakuza 0 Director's Cut passe de 49,99 € à 20,19 €. De quoi patienter dans les rues de Tokyo et d'Osaka.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0799d0cc1365",
+          "title": "Timothée Chalamet Storms Off After Getting Roasted in Rap Battle With Mikey Day in ‘SNL’ Promo: ‘What the F–k Dude!’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/tv-film/timothee-chalamet-storms-off-rap-battle-mikey-day-snl-promo-1236409982/",
+          "category": "musique",
+          "published_at": "2026-12-18T13:44:35+00:00",
+          "summary": "Saturday's (Dec. 19) hosting run will be the Oscar nominees' fourth go-round, with Charli xcx joining as musical guest.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f23b50aa2289",
+          "title": "Downtown Music founder Justin Kalifowitz returns with Volume 1",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/downtown-music-founder-justin-kalifowitz-returns-with-volume-1/",
+          "category": "musique",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "summary": "Downtown Music founder Justin Kalifowitz has revealed his new venture: Volume 1, a partnership with private-equity firm Warburg Pincus and investment firm Iconiq.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "acc747952e24",
+          "title": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+          "category": "musique",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "summary": "The service has just launched a new interface for generating music in its mobile app. It’s called ‘Spin’.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "23f573d8c402",
+          "title": "PRS for Music and PPL reveal their final distributions of 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/prs-for-music-and-ppl-reveal-their-final-distributions-of-2026/",
+          "category": "musique",
+          "published_at": "2026-12-18T12:59:00+00:00",
+          "summary": "UK societies PRS for Music and PPL have announced their final royalty payouts of 2026, with the former reporting a record December distribution of £294.9m –&nbsp;up 7% year-on-year.\n\n\n\nThat takes in more than 56,000 royalty payments, including more than 880 songwriters and…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "78c695527a0d",
+          "title": "Study: Four UK festivals generated £69.5m for local economies",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/study-four-uk-festivals-generated-69-5m-for-local-economies/",
+          "category": "institutionnel",
+          "published_at": "2026-12-18T12:58:00+00:00",
+          "summary": "Research commissioned by Super Entertainment UK on four of its festivals found that they had a combined economic impact of £69.5m on their local areas this year.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1d60041da3f7",
+          "title": "The latest Christmas song comes from… the Kansas City Chiefs?!",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/the-latest-christmas-song-comes-from-the-kansas-city-chiefs/",
+          "category": "ia",
+          "published_at": "2026-12-18T12:57:00+00:00",
+          "summary": "‘Santa Confessions’ is part of the Chiefs’ holiday campaign, complete with a short film featuring Santa Claus confessing his love for the team",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "979d213854e3",
+          "title": "Hybe says ‘Stan:A’ shows ‘potential of video podcasts in K-Pop’",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/hybe-says-stana-shows-potential-of-video-podcasts-in-k-pop/",
+          "category": "musique",
+          "published_at": "2026-12-18T12:56:00+00:00",
+          "summary": "Hybe has revealed stats for ‘Stan:A’, the video-podcast brand it launched earlier this year. The show has racked up nearly 40m views across YouTube and Spotify so far",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7c3759d5c34c",
+          "title": "R&B/Soul leads SIQA’s analysis of top AI-music genres of 2026",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/rb-soul-leads-siqas-analysis-of-top-ai-music-genres-of-2026/",
+          "category": "musique",
+          "published_at": "2026-12-18T12:50:00+00:00",
+          "summary": "R&amp;B / Soul was the most popular category this year among AI-music creators submitting their work to SIQA, the organisation that compiles charts and runs awards for the sector.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "789bde1082cb",
+          "title": "Il a empoché « plus d’argent qu’il n’y a d’étoiles dans l’univers » : GPT-6.3 Astra pulvérise un test de référence de l’IA et lui ôte tout intérêt",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html",
+          "category": "ia",
+          "published_at": "2026-12-18T12:45:00+00:00",
+          "summary": "GPT-6.2 puis GPT-6.3 Astra ont exploité une faille de Vending-Bench 2, le test d'Andon Labs où une IA gère un distributeur automatique. Leurs scores, absurdes, ont conduit le laboratoire à retirer le test.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "86d326156bcc",
+          "title": "Volvo dément une refonte de son SUV électrique EX60, mais la batterie paralyse toujours sa fabrication",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2404125-volvo-dement-une-refonte-de-son-suv-electrique-ex60-mais-la-batterie-paralyse-toujours-sa-fabrication.html",
+          "category": "ia",
+          "published_at": "2026-12-18T12:10:00+00:00",
+          "summary": "Volvo dément : non, son SUV électrique EX60 n'a pas besoin d'être en partie reconçu pour sortir plus vite de l'usine, comme l'a affirmé le média économique suédois EFN, qui avait pourtant déjà vu juste sur ce dossier en octobre. Le constructeur admet par contre que la pleine…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "731944cc81f3",
+          "title": "☕️ Justice, logement, Dila… : des dizaines de domaines officiels sont « en maintenance »",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/justice-logement-dila-des-dizaines-de-domaines-officiels-sont-en-maintenance/",
+          "category": "ia",
+          "published_at": "2026-12-18T12:01:52+00:00",
+          "summary": "Sans que l’on sache pourquoi, plus de soixante domaines en .gouv.fr sont actuellement en maintenance. Nous les avons testés individuellement, la liste est longue. C’est le cas de justice.gouv.fr/, logement.gouv.fr/, territoires.gouv.fr/, ville.gouv.fr/, dila.gouv.fr/,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "aaa0417e13bf",
+          "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+          "category": "cnil",
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&amp;nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d2e3c426b311",
+          "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+          "source": "CNIL",
+          "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+          "category": "cnil",
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&amp;nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&amp;nbsp;sous-traitant&amp;nbsp;»…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cf21aa760bf2",
+          "title": "EC fines TikTok €1.91bn over ‘harmful impact of its addictive design’",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/ec-fines-tiktok-e1-91bn-over-harmful-impact-of-its-addictive-design/",
+          "category": "institutionnel",
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "summary": "The European Commission has fined TikTok a whopping €1.91bn for breaching the EU’s Digital Services Act (DSA).",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e28ef6014c69",
+          "title": "Boeing Starliner : après le fiasco des astronautes coincés dans l’ISS, la Nasa va réessayer de faire voler la capsule spatiale sans équipage",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2404065-boeing-starliner-apres-le-fiasco-des-astronautes-coinces-dans-liss-la-nasa-va-reessayer-de-faire-voler-la-capsule-spatiale-sans-equipage.html",
+          "category": "ia",
+          "published_at": "2026-12-18T11:25:00+00:00",
+          "summary": "La capsule Starliner, produite par Boeing, va à nouveau s’envoler. Plus de deux ans après son séjour chaotique à bord de la Station spatiale internationale (ISS), elle doit effectuer un vol d'essai sans équipage, que la Nasa vise au plus tôt pour le 19 janvier 2027.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5adcfc4776df",
+          "title": "App Apple Watch, accès à Rappels, Maison et Alarmes… ChatGPT déclare la guerre à Siri",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404095-app-apple-watch-acces-a-rappels-maison-et-alarmes-chatgpt-declare-la-guerre-a-siri.html",
+          "category": "ia",
+          "published_at": "2026-12-18T10:46:39+00:00",
+          "summary": "OpenAI lance l'application ChatGPT pour Apple Watch pour interagir avec les agents dots. En parallèle, sur iPhone, ChatGPT peut désormais créer des rappels, régler des alarmes ou allumer vos lumières.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7fee959fdd91",
+          "title": "NVIDIA envisage de louer ses puces IA pour mieux en contrôler les usages",
+          "source": "Next INpact",
+          "url": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
+          "category": "ia",
+          "published_at": "2026-12-18T10:30:17+00:00",
+          "summary": "NVIDIA évalue la possibilité de faire évoluer son modèle économique pour passer de la vente de puces à la location, avec une rémunération sous forme de partage de revenus. Initialement présentée comme une façon de limiter le risque de contrebande vers la Chine, la mesure…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "afa069195787",
+          "title": "Cdiscount remet en stock la PS5 Slim à son prix officiel, une semaine avant Noël",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2391311-cdiscount-remet-en-stock-la-ps5-slim-a-son-prix-officiel-une-semaine-avant-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-18T10:22:10+00:00",
+          "summary": "La PS5 Slim avec lecteur à 649 € et l'Édition Numérique à 599 € sont de nouveau disponibles chez Cdiscount ce vendredi 18 décembre, vendues et expédiées par l'enseigne elle-même, sans invitation. Comme lors de la précédente vague, le stock risque de fondre en quelques minutes.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "07b1d646b183",
+          "title": "« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic propose jusqu’à 100 millions de dollars pour les vérifier",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
+          "category": "ia",
+          "published_at": "2026-12-18T10:15:59+00:00",
+          "summary": "En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financer les laboratoires qui voudraient les vérifier.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b6212e829769",
+          "title": "Wade Forster Behind The Campaign – Recap",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/wade-forster-behind-the-campaign-recap/",
+          "category": "musique",
+          "published_at": "2026-12-18T10:00:00+00:00",
+          "summary": "Australian country music artist Wade Forster started releasing tracks himself in 2021, soon finding fans in Texas and later securing management. In quick succession, he released his second album (Gooseneck Party in November 2025) and third album (The Aftermath in August 2026).…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8ce7973c232c",
+          "title": "Threads launches a close-friends style feature",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/threads-launches-a-close-friends-style-feature/",
+          "category": "ia",
+          "published_at": "2026-12-18T10:00:00+00:00",
+          "summary": "Threads has a new option for posts that aren&#8217;t meant for everyone. Threads Friends lets users post to a hand-picked group of up to 50 followers.\n\n\n\nIf you&#8217;ve used Close Friends on Instagram, it will feel familiar. A green star marks each post, and only people on the…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ee8039b518b5",
+          "title": "Sorana turns her major label experience into a video game",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/18/sorana-turns-her-major-label-experience-into-a-video-game/",
+          "category": "musique",
+          "published_at": "2026-12-18T10:00:00+00:00",
+          "summary": "Romanian-born hyperpop artist Sorana designs her own costumes and light-up wigs, and her marketing impressed us before when she left iPods full of unreleased songs around the city for fans to find. So we weren't expecting a standard rollout from her first fully self-funded…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6f7b8033b2d5",
+          "title": "Tesla sort un Model Y toutes les 58 secondes, mais l’usine de Berlin touche déjà le plafond",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2403997-tesla-sort-un-model-y-toutes-les-58-secondes-mais-lusine-de-berlin-touche-deja-le-plafond.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-18T09:53:40+00:00",
+          "summary": "L'usine Tesla de Grünheide, près de Berlin, assemble désormais environ 7 500 Model Y par semaine, d'après son directeur André Thierig. Ce rythme est le maximum possible avec l'installation actuelle. Il a été atteint plus tard que prévu : en juin 2026, Tesla visait le mois…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "511d262acadf",
+          "title": "Chronique d’une cyberattaque presque parfaite : 1Password raconte comment un faux recruteur LinkedIn a permis à des hackers d’infiltrer ses serveurs",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html",
+          "category": "ia",
+          "published_at": "2026-12-18T09:45:00+00:00",
+          "summary": "Le gestionnaire de mots de passe 1Password a publié le 17 décembre 2026 l’analyse technique de l’intrusion révélée le 25 novembre. Une approche sur LinkedIn auprès de l’un de ses développeurs a suffi pour que des pirates déploient leur propre code sur ses serveurs.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c35f95665362",
+          "title": "Claude peut désormais remplacer la dictée de votre ordinateur",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html",
+          "category": "ia",
+          "published_at": "2026-12-18T09:24:11+00:00",
+          "summary": "Anthropic lance en bêta une nouvelle fonction de Claude qui déclenche, d'un simple raccourci clavier, une dictée vocale capable de corriger automatiquement ce que vous dites. C'est le système dont rêvent les utilisateurs de produits Apple, alors que la dictée native du Mac et de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "49bffd414109",
+          "title": "Loup mal-aimé d’Intermarché : la peluche officielle de la publicité est disponible, comment l’acheter et l’avoir à temps pour Noël ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-la-peluche-officielle-est-disponible-comment-lacheter.html",
+          "category": "ia",
+          "published_at": "2026-12-18T09:05:46+00:00",
+          "summary": "Le loup « mal-aimé » d'Intermarché a fait son grand retour avant Noël 2026. Le 5 décembre, l'enseigne a dévoilé une nouvelle publicité. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Ce 16 décembre, Intermarché a annoncé sa disponibilité,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1df850d23ce6",
+          "title": "La plus petite manette de Microsoft, la Xbox Nano, n’a jamais été aussi peu chère",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2403759-la-plus-petite-manette-de-microsoft-la-xbox-nano-na-jamais-ete-aussi-peu-chere.html",
+          "category": "ia",
+          "published_at": "2026-12-18T09:03:54+00:00",
+          "summary": "[Deal du jour] Sortie début novembre, la Xbox Nano est la plus petite manette jamais conçue par Microsoft. À une semaine de Noël, Cdiscount la propose à 44,99 € au lieu de 49,99 € grâce à un code promo.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f415436f7597",
+          "title": "L’Attaque des Titans : l’adaptation hollywoodienne du manga a trouvé son nouveau réalisateur, et il vous dit sûrement quelque chose",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2403961-lattaque-des-titans-ladaptation-hollywoodienne-du-manga-a-trouve-son-nouveau-realisateur-et-il-vous-dit-surement-quelque-chose.html",
+          "category": "ia",
+          "published_at": "2026-12-18T08:39:42+00:00",
+          "summary": "Après plusieurs années de développement et un premier changement de réalisateur, l’adaptation américaine en prises de vues réelles de L’Attaque des Titans semble enfin prendre forme. Warner Bros. a confié la réalisation du long-métrage à J.A. Bayona, cinéaste espagnol à qui l’on…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "77f0e2bcfa39",
+          "title": "Exploration spatiale : l’Europe veut renforcer son indépendance, sans lâcher ses alliés",
+          "source": "Next INpact",
+          "url": "https://next.ink/274516/exploration-spatiale-leurope-veut-renforcer-son-independance-sans-lacher-ses-allies/",
+          "category": "ia",
+          "published_at": "2026-12-18T08:35:12+00:00",
+          "summary": "Dans ces temps budgétaires difficiles pour la recherche, le budget de l&#8217;Agence spatiale européenne pour 2027 a été conforté par ses pays membres. L&#8217;agence en a profité pour faire valider par les États une réallocation de 260 millions d&#8217;euros pour des programmes…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fdb79c8c60db",
+          "title": "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/",
+          "category": "musique",
+          "published_at": "2026-12-18T07:13:29+00:00",
+          "summary": "Justice is served on the ARIA Albums Chart, as the French electronic music duo nab the week’s best debut.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d6ae273d9d3f",
+          "title": "Nintendo ne veut plus de n’importe quoi dans son eShop",
+          "source": "Next INpact",
+          "url": "https://next.ink/274688/nintendo-ne-veut-plus-de-nimporte-quoi-dans-son-eshop/",
+          "category": "ia",
+          "published_at": "2026-12-18T07:08:00+00:00",
+          "summary": "Quiconque s&#8217;étant déjà rendu sur l&#8217;eShop ces derniers temps a pu se rendre compte à quel point la boutique de Nintendo est infestée de jeux d&#8217;une qualité très médiocre et de clones de titres existants, souvent générés par IA sur un coin de table par des…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ae4894900532",
+          "title": "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/",
+          "category": "ia",
+          "published_at": "2026-12-18T06:36:06+00:00",
+          "summary": "The University of Knoxville fan and Iowa University fan join together to raise money for two children's hospitals before Dec. 19's College Football Playoff game.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4b25f26d8be6",
+          "title": "☕️ L’Arabie saoudite crée un géant du jeu vidéo autour d’Electronic Arts",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/larabie-saoudite-cree-un-geant-du-jeu-video-autour-delectronic-arts/",
+          "category": "institutionnel",
+          "published_at": "2026-12-18T06:35:00+00:00",
+          "summary": "Naissance d&#8217;un géant du jeu vidéo. Le PIF, le fonds public d&#8217;investissement d&#8217;Arabie saoudite, a lancé Savvy Entertainment, une nouvelle société qui compte dans ses rangs Electronic Arts. C&#8217;est d&#8217;ailleurs Andrew Wilson, le directeur général…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0043889e2724",
+          "title": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
+          "source": "Next INpact",
+          "url": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
+          "category": "ia",
+          "published_at": "2026-12-18T05:53:00+00:00",
+          "summary": "Mistral se relance dans la course aux modèles d&#8217;IA à poids ouverts avec deux nouveautés : Mistral 5 Nano et surtout Mistral 5 Flash, présenté comme l&#8217;équivalent des modèles ouverts chinois les plus performants. Avec ses nouveaux modèles&#160;Mistral 5&#160;(baptisés…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6ce327f32fee",
+          "title": "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/",
+          "category": "musique",
+          "published_at": "2026-12-18T05:48:03+00:00",
+          "summary": "Check out the must-hear releases of the week.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "04fa2d172465",
+          "title": "Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/",
+          "category": "musique",
+          "published_at": "2026-12-18T04:13:02+00:00",
+          "summary": "Celebrating Jackson's final concert, the project takes a bow in the top 10 on Top Album Sales.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "articles": [
+        {
+          "id": "1c21406b173e",
+          "title": "Live Nation and Ticketmaster ask court to let them appeal BOTS Act ruling now, arguing it ‘will shape the obligations of every company that operates an online ticket marketplace’",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/live-nation-and-ticketmaster-ask-court-to-let-them-appeal-bots-act-ruling-now-arguing-it-will-shape-the-obligations-of-every-company-that-operates-an-online-ticket-marketplace/",
+          "category": "musique",
+          "published_at": "2026-12-17T16:44:24+00:00",
+          "summary": "The companies want the Ninth Circuit to decide whether multi-account buying counts as circumvention.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "141ae77e752a",
+          "title": "Sphere Entertainment and Universal Destinations plan 18,000-seat Sphere at Universal Orlando, with VICI Properties lined up to finance it",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/sphere-entertainment-and-universal-destinations-plan-18000-seat-sphere-at-universal-orlando-with-vici-properties-lined-up-to-finance-it/",
+          "category": "musique",
+          "published_at": "2026-12-17T16:43:57+00:00",
+          "summary": "The venue next to Epic Universe would join Abu Dhabi and National Harbor in Sphere's development pipeline.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fec02a361036",
+          "title": "Judge rejects most of Samsung’s bid to throw out Dua Lipa’s $15M lawsuit over her photo on TV boxes",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/judge-rejects-most-of-samsungs-bid-to-throw-out-dua-lipas-15m-lawsuit-over-her-photo-on-tv-boxes/",
+          "category": "ia",
+          "published_at": "2026-12-17T16:43:24+00:00",
+          "summary": "Dua Lipa's copyright, false endorsement, and right-of-publicity claims will proceed. Only her trademark claims were dismissed.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9b424b06c572",
+          "title": "Anna’s Archive, sued by Spotify and the majors over 86M-track scrape, says it is locked out of its servers: ‘This will likely be the end’",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/",
+          "category": "musique",
+          "published_at": "2026-12-17T16:43:03+00:00",
+          "summary": "Hit with more than USD $340 million in US default judgments this year, the shadow library says it can't refund donations and doesn't know who shut it down.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e6d327d5fd5d",
+          "title": "India’s Zee Entertainment to take controlling stake in live events company White Fox for $2.9m",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/indias-zee-entertainment-to-take-controlling-stake-in-live-events-company-white-fox-for-2-9m/",
+          "category": "ia",
+          "published_at": "2026-12-17T16:42:28+00:00",
+          "summary": "White Fox, which has presented Justin Bieber and David Guetta, is moving its live business into a new Zee-controlled company.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "001370a0fc79",
+          "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
+          "category": "ia",
+          "published_at": "2026-12-17T16:40:50+00:00",
+          "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\"\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "adc7b5b59bb5",
+          "title": "Après avoir mis de l’IA générative partout, Adobe ajoute un bouton pour la désactiver",
+          "source": "Next INpact",
+          "url": "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/",
+          "category": "ia",
+          "published_at": "2026-12-17T16:40:36+00:00",
+          "summary": "La dernière nouveauté d’Adobe en matière d’IA générative ? Pouvoir s’en passer. Photoshop et Lightroom inaugurent un réglage qui devrait rassurer les professionnels pour lesquels l’utilisation, même involontaire, de cette technologie pose de sérieux problèmes. Après avoir passé…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e2e3d1b68bda",
+          "title": "Passer root en un clin d’œil : encore une « sale » faille dans le noyau Linux",
+          "source": "Next INpact",
+          "url": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
+          "category": "ia",
+          "published_at": "2026-12-17T16:13:00+00:00",
+          "summary": "« Dirty », c’est le mot de l’année 2026 pour toute une famille de failles permettant à un compte utilisateur de passer root sans autre forme de procès. Après Dirty Frag, Dirty Pipe et Dirty COW, voici Dirty Wrap. Les correctifs sont disponibles, pensez à vous mettre à jour au…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4a7ace686cf9",
+          "title": "☕️ Le nouvel Outlook recule, la version classique supportée jusqu’en 2035",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/le-nouvel-outlook-recule-la-version-classique-supportee-jusquen-2035/",
+          "category": "ia",
+          "published_at": "2026-12-17T15:56:03+00:00",
+          "summary": "C’est sans doute une victoire pour un grand nombre d’utilisateurs&#160;: dans une note disponible dans la console d’administration de Microsoft 365, l’éditeur annonce non seulement que le support d’Outlook Classic est étendu jusqu’en 2035 «&#160;au moins&#160;», mais en plus que…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "10d1d4eb03f3",
+          "title": "Phoebe Bridgers hides album demos in fans’ phone pouches",
+          "source": "Music Ally",
+          "url": "https://musically.com/2026/12/17/phoebe-bridgers-hides-album-demos-in-fans-phone-pouches/",
+          "category": "musique",
+          "published_at": "2026-12-17T15:50:02+00:00",
+          "summary": "Phoebe Bridgers' phone-free shows have been one of the most talked-about music marketing stories of the year, and her campaign even picked up our Music Ally Marketing Award for Best Campaign Rollout. Now that the tour has finally made it to Europe, she's found another way to…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4081a78018b4",
+          "title": "☕️ AppLovin propose 1,5 milliard de dollars pour racheter Criteo",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/applovin-propose-15-milliard-de-dollars-pour-racheter-criteo/",
+          "category": "ia",
+          "published_at": "2026-12-17T15:36:37+00:00",
+          "summary": "Criteo, pionnier français de la publicité ciblée en ligne, va passer sous bannière américaine. AppLovin a déposé une offre ferme de rachat en numéraire qui pourrait déboucher sur une acquisition en bonne et due forme mi-2027, après la consultation des représentants du personnel…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a84457543299",
+          "title": "[Màj] Samsung, Airzone, Withings : quand les intégrations gratuites deviennent payantes",
+          "source": "Next INpact",
+          "url": "https://next.ink/265416/airzone-withings-quand-des-fonctions-connectees-gratuites-deviennent-payantes/",
+          "category": "ia",
+          "published_at": "2026-12-17T15:15:11+00:00",
+          "summary": "L&#8217;achat de matériels domotiques comprend souvent tout un lot de fonctions connectées pour les exploiter depuis d&#8217;autres plateformes. Il arrive pourtant que les entreprises derrière ces produits changent brutalement de logique commerciale, des capacités gratuites…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "e3282704c90d",
           "title": "Conquête de la fusion nucléaire : deux tokamaks, deux records du monde, zéro électricité",
