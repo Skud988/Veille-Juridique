@@ -1,9 +1,264 @@
 {
-  "generated_at": "2026-12-18T15:00:33.923851+00:00",
+  "generated_at": "2026-12-19T14:13:03.153601+00:00",
   "days": [
+    {
+      "date": "2026-12-19",
+      "articles": [
+        {
+          "id": "1d4878decb7b",
+          "title": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
+          "category": "ia",
+          "published_at": "2026-12-19T14:03:00+00:00",
+          "summary": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre Obsidian et Hindsight.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "09144770a7d7",
+          "title": "À l’occasion de la sortie d’Avengers: Doomsday, on a classé les 5 films Avengers du pire au meilleur",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2403557-a-loccasion-de-la-sortie-davengers-doomsday-on-a-classe-les-films-avengers-du-pire-au-meilleur.html",
+          "category": "ia",
+          "published_at": "2026-12-19T12:40:00+00:00",
+          "summary": "Maintenant qu'Avengers: Doomsday est enfin sorti en France, le 16 décembre 2026, on peut se lancer dans un classement des 5 films réunissant les super-héros de Marvel.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f8c8fd0d2cbf",
+          "title": "Flock : au pied l’IA !",
+          "source": "Next INpact",
+          "url": "https://next.ink/274925/flock-au-pied-lia/",
+          "category": "ia",
+          "published_at": "2026-12-19T12:37:00+00:00",
+          "summary": "Amodei ne manque pas de mordant pour vendre sa portée de modèles, même si tout le monde s’inquiète encore et toujours que la marmaille numérique un tantinet joueuse ne se fasse la malle, au point que même Microsoft se mette à flipper. Mais ces entités se sont déjà barrées bien…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e2e4cff71823",
+          "title": "La Fnac fait tomber les écouteurs Sony WF-1000XM5 à 129,99 € pour noël",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404061-la-fnac-fait-tomber-les-ecouteurs-sony-wf-1000xm5-a-12999-e-pour-noel.html",
+          "category": "ia",
+          "published_at": "2026-12-19T11:23:00+00:00",
+          "summary": "[Deal du jour] La Fnac fait baisser le prix des écouteurs sans fil Sony WF-1000XM5. Ces intra-auriculaires à réduction de bruit passent à 129,99 € au lieu de 319 €, leur prix à leur sortie.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "36c442986c10",
+          "title": "Rachat de SFR par Bouygues Telecom, Free et Orange : on sait enfin ce que vont devenir les 8 000 salariés concernés",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html",
+          "category": "ia",
+          "published_at": "2026-12-19T11:15:00+00:00",
+          "summary": "Après six mois de négociations, Bouygues Telecom, Free et Orange ont trouvé un accord avec les syndicats de SFR. Si 5 000 salariés devraient se voir proposer un CDI chez l’un des trois concurrents, les 3 000 autres resteront chez SFR pendant plusieurs années.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6b3c60115003",
+          "title": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
+          "category": "ia",
+          "published_at": "2026-12-19T11:00:00+00:00",
+          "summary": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise américaine assume de limiter les capacités de son IA dans ce domaine et entend même…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7f3170ab2a94",
+          "title": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
+          "category": "ia",
+          "published_at": "2026-12-19T09:47:11+00:00",
+          "summary": "Accusé de publier des démonstrations mathématiques incompréhensibles, Levent Alpöge a présenté ses excuses le 18 décembre. Le chercheur affirme avoir rencontré d’importantes difficultés avec les garde-fous de l’intelligence artificielle de son propre employeur.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d3dd27cbeaec",
+          "title": "Rachat de SFR : engagements signés, y compris avec les syndicats",
+          "source": "Next INpact",
+          "url": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
+          "category": "ia",
+          "published_at": "2026-12-19T09:07:37+00:00",
+          "summary": "Une nouvelle étape importante est franchie dans la vente de SFR (2e opérateur français) avec la signature de deux accords. Le premier engageant avec Bouygues Telecom, Free et Orange pour les activités télécoms, le second avec les syndicats sur le volet social. Les rumeurs…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a04768438ee4",
+          "title": "Sciences, histoire, cinéma : voici 5 BD documentaires incontournables à glisser sous le sapin",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2401055-sciences-histoire-cinema-voici-5-bd-documentaires-incontournables-a-glisser-sous-le-sapin.html",
+          "category": "musique",
+          "published_at": "2026-12-19T09:00:00+00:00",
+          "summary": "Vous cherchez une idée cadeau originale pour Noël ? Et si vous glissiez une BD documentaire sous le sapin ? À mi-chemin entre le livre et la bande dessinée, ces ouvrages permettent de découvrir, d'apprendre et de s'évader tout en passant un excellent moment. Voici 5 albums qui…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "da2e336741cc",
+          "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+          "category": "ia",
+          "published_at": "2026-12-19T08:55:31+00:00",
+          "summary": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démission. Le chercheur estime que les progrès de l’IA sont tels que les scientifiques pourraient bientôt perdre l’un de leurs…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1586e0c2b2dc",
+          "title": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html",
+          "category": "ia",
+          "published_at": "2026-12-19T08:02:43+00:00",
+          "summary": "OpenAI a dévoilé ce 18 décembre GPT-Live-1.2, un nouveau modèle d’intelligence artificielle capable de traiter simultanément le son et la vidéo. De quoi permettre à ChatGPT d’intervenir spontanément en fonction de ce que vous lui montrez.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "abfc5927ce93",
+          "title": "Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
+          "category": "ia",
+          "published_at": "2026-12-19T07:24:32+00:00",
+          "summary": "The Irish singer's shows in Hartford, New Orleans, Houston, Denver and Phoenix have been called off, with no reason given.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f8b5e24ff388",
+          "title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
+          "category": "ia",
+          "published_at": "2026-12-19T01:42:49+00:00",
+          "summary": "The pop singer/songwriter gifted Ori Jean-Charles $100,000, five seasons after retiring her regular Sia Prize.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ce911f7753aa",
+          "title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
+          "category": "musique",
+          "published_at": "2026-12-19T00:45:27+00:00",
+          "summary": "Rex Orange Country, Herencia de Grandes and Corridos del Rey &#38; Mike Bahía also dropped new music.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "41ce30c494b5",
+          "title": "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/",
+          "category": "musique",
+          "published_at": "2026-12-19T00:35:46+00:00",
+          "summary": "The New Orleans bounce music artist alleges Lizzo did not get a license to copy her 2003 song “Gin in My System.”",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "81f51b67dc67",
+          "title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
+          "category": "musique",
+          "published_at": "2026-12-19T00:04:14+00:00",
+          "summary": "Over the last two years, the veteran executive — who also worked at Interscope — has built a roster of 19 artists at ALTA and launched a publishing division.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "articles": [
+        {
+          "id": "28294dd23fd8",
+          "title": "BTS Pilgrimage: ARMY Visits Iconic BTS Spots in Korea | Billboard News Special",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/video/bts-pilgrimage-army-visits-iconic-bts-spots-in-korea/",
+          "category": "ia",
+          "published_at": "2026-12-18T23:59:55+00:00",
+          "summary": "ARMY is turning the “BTS pilgrimage” into a real-life journey — visiting the places tied to BTS’ story across Korea. In this Billboard News Special, fans from around the world share what it means to walk through BTS history ahead of the group’s long-awaited return to the stage.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f40019e82190",
+          "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
+          "category": "musique",
+          "published_at": "2026-12-18T18:53:59+00:00",
+          "summary": "The lawsuit is the latest in a series of cases brought by music companies against brands over music used in social media marketing.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ea5354a51bae",
+          "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/",
+          "category": "ia",
+          "published_at": "2026-12-18T17:33:20+00:00",
+          "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "037a7136f660",
+          "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+          "category": "musique",
+          "published_at": "2026-12-18T17:20:45+00:00",
+          "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "815d64e52837",
+          "title": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
+          "source": "Next INpact",
+          "url": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
+          "category": "ia",
+          "published_at": "2026-12-18T16:24:37+00:00",
+          "summary": "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la « triche ». Dans cette première partie, nous attaquons avec…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8957bc34b07e",
+          "title": "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/",
+          "category": "ia",
+          "published_at": "2026-12-18T16:17:00+00:00",
+          "summary": "Firefox est l’une des applications à avoir le plus rapidement mis en place un équivalent Snap sur Ubuntu. Au dam d’une partie des utilisateurs, qui reprochent à ce format de conteneur une lenteur au démarrage, une consommation supérieure d’espace disque et un contrôle trop…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "44f441bf9b55",
+          "title": "☕️ Google lance un modèle à poids ouverts en biomédecine",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
+          "category": "ia",
+          "published_at": "2026-12-18T16:02:00+00:00",
+          "summary": "On a beaucoup parlé des avancées de détection en imagerie médicale grâce à l&#8217;IA générative, même si on a pu observer que le revers de la médaille pouvait être une baisse des capacités de détection par le personnel médical. Les fabricants de matériel vont pouvoir maintenant…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "272134d92a42",
+          "title": "Télécoms : le grand démantèlement de l’empire de Patrick Drahi",
+          "source": "Next INpact",
+          "url": "https://next.ink/274857/telecoms-le-grand-demantelement-de-lempire-de-patrick-drahi/",
+          "category": "ia",
+          "published_at": "2026-12-18T15:46:00+00:00",
+          "summary": "L&#8217;empire de Patrick Drahi se réduit comme peau de chagrin, aussi bien aux États-Unis qu&#8217;en France. Le milliardaire s&#8217;apprête à perdre le contrôle d&#8217;Optimum, son câblo-opérateur américain croulant sous les dettes, tandis que la vente de SFR à ses trois…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a55647f3ea5f",
+          "title": "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
+          "category": "ia",
+          "published_at": "2026-12-18T15:22:00+00:00",
+          "summary": "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d&#8217;IA générative. Newsweek amène sa pierre à l&#8217;édifice en attaquant OpenAI [PDF]. Cette…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "7ab6ce0c220e",
           "title": "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
