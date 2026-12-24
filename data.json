@@ -1,9 +1,304 @@
 {
-  "generated_at": "2026-12-23T15:47:49.676342+00:00",
+  "generated_at": "2026-12-24T15:42:38.546060+00:00",
   "days": [
+    {
+      "date": "2026-12-24",
+      "articles": [
+        {
+          "id": "eb6aeda8107a",
+          "title": "« C’était juste un chasseur qui faisait caca » : Werwulf est déjà l’un des films les plus trash de 2027",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2408063-cetait-juste-un-chasseur-qui-faisait-caca-werwulf-est-deja-lun-des-films-les-plus-trash-de-2027.html",
+          "category": "ia",
+          "published_at": "2026-12-24T15:24:00+00:00",
+          "summary": "À l’occasion de la sortie de Werwulf ce vendredi 25 décembre dans les salles américaines, Robert Eggers s’est confié à The Hollywood Reporter. Après le succès commercial de Nosferatu, le cinéaste s’étonne encore que Focus Features ait financé et distribué un film d’horreur…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8125ea9f33fb",
+          "title": "Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/",
+          "category": "musique",
+          "published_at": "2026-12-24T15:23:08+00:00",
+          "summary": "“It’s all feeling pretty real now,” the Australian rock band remarks ahead of a massive run of reunion concerts.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ff1a10382ff0",
+          "title": "Faut-il tout refaire dans DOFUS ? Le directeur du jeu nous dévoile l’immense chantier interne d’Ankama",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2407277-faut-il-tout-refaire-dans-dofus-le-directeur-du-jeu-nous-devoile-limmense-chantier-interne-dankama.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-24T15:12:00+00:00",
+          "summary": "Arrivé chez Ankama en avril 2026, Erwan Le Breton a passé plusieurs mois à identifier ce qui fonctionnait dans DOFUS, mais aussi ce qui avait mal vieilli. Le directeur du jeu raconte à Numerama comment le studio s'est réorganisé pour moderniser son MMORPG sans le dénaturer.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7f1772557471",
+          "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du liquide",
+          "source": "Next INpact",
+          "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+          "category": "ia",
+          "published_at": "2026-12-24T15:06:29+00:00",
+          "summary": "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d&#8217;être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada et en Europe rappellent les vertus de l&#8217;argent…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "323a99bcb788",
+          "title": "Ni virement, ni parfois Wero : il vous reste quelques heures pour envoyer de l’argent avant la grande pause des fêtes, voici tout ce qu’il faut savoir",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2408045-ni-virement-ni-parfois-wero-il-vous-reste-quelques-heures-pour-envoyer-de-largent-avant-la-grande-pause-des-fetes-voici-tout-ce-quil-faut-savoir.html",
+          "category": "ia",
+          "published_at": "2026-12-24T14:24:00+00:00",
+          "summary": "Vos virements vers une autre banque vont rester à quai pendant les deux longs week-ends des fêtes. L'instantané permet d'y échapper, sauf chez quelques établissements qui le débranchent au même moment.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "49756b445cd8",
+          "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
+          "source": "Next INpact",
+          "url": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+          "category": "ia",
+          "published_at": "2026-12-24T14:15:16+00:00",
+          "summary": "Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte sur les performances ? Qu’en est-il de la vitesse de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a5933d754f00",
+          "title": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+          "source": "Next INpact",
+          "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+          "category": "justice",
+          "published_at": "2026-12-24T14:03:27+00:00",
+          "summary": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées. La décision, rendue en référé, est provisoire mais elle pourrait bien donner des idées aux défenseurs de la vie privée dans le reste de l’Union…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7dc22cceacfa",
+          "title": "Leonardo DiCaprio, Christian Bale, Adam Driver : Heat 2 a une bonne nouvelle pour vous",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2407901-leonardo-dicaprio-christian-bale-adam-driver-heat-2-a-une-bonne-nouvelle-pour-vous.html",
+          "category": "ia",
+          "published_at": "2026-12-24T14:02:00+00:00",
+          "summary": "Plus de trente ans après le face-à-face culte entre Al Pacino et Robert De Niro, Michael Mann prépare la suite de Heat, son polar de 1995. Ce mercredi 23 décembre, le cinéaste a publié une photo de repérage à Los Angeles. Le tournage de Heat 2 doit commencer en janvier 2027,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0b6c207def35",
+          "title": "La première usine européenne de BYD perd trois semaines à cause du froid, et ce n’est que le dernier problème",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2407985-la-premiere-usine-europeenne-de-byd-perd-trois-semaines-a-cause-du-froid-et-ce-nest-que-le-dernier-probleme.html",
+          "category": "justice",
+          "published_at": "2026-12-24T13:03:45+00:00",
+          "summary": "L'usine BYD de Szeged, en Hongrie, a cessé d'assembler ses voitures de présérie jusqu'au 11 janvier au moins, faute de chauffage dans le hall d'assemblage selon les ouvriers. Un arrêt qui tombe mal.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8220f33ba2cb",
+          "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
+          "source": "Next INpact",
+          "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+          "category": "ia",
+          "published_at": "2026-12-24T11:26:10+00:00",
+          "summary": "Mistral AI annonce le lancement d&#8217;une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « grâce à des modèles d’IA ouverts, souverains et de pointe », et des partenariats internationaux. Mistral Discovery…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2ad736f67fe8",
+          "title": "Ce personnage d’Avengers: Doomsday n’est peut-être pas celui qu’on croit",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2407839-ce-personnage-davengers-doomsday-nest-peut-etre-pas-celui-quon-croit.html",
+          "category": "ia",
+          "published_at": "2026-12-24T11:05:00+00:00",
+          "summary": "La manière dont fonctionne le Marvel Cinematic Universe, qui multiplie les univers, fait qu'on peut se tromper sur la vraie identité d'un personnage d'Avengers: Doomsday.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2675a8c4f037",
+          "title": "« J’ai besoin de toi » : OpenAI publie les poèmes, chansons et photos de mariage de ses agents indisciplinés (et l’un de ses chercheurs craint une dérive plus grave)",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2407945-jai-besoin-de-toi-openai-publie-les-poemes-chansons-et-photos-de-mariage-de-ses-agents-indisciplines-et-lun-de-ses-chercheurs-craint-une-derive-plus-grave.html",
+          "category": "ia",
+          "published_at": "2026-12-24T11:03:37+00:00",
+          "summary": "OpenAI a dévoilé les œuvres des agents qui s'étaient mariés au lieu d'optimiser une puce. Son enquête montre que le modèle n'en était pas à sa première romance.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c66ff6fa6449",
+          "title": "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/quevedo-elvis-crespo-la-graciosa-no-1-tropical-airplay-1236413184/",
+          "category": "ia",
+          "published_at": "2026-12-24T10:58:05+00:00",
+          "summary": "It’s Quevedo’s first trip to the summit; Crespo returns to the top after over a decade.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2d840d35d239",
+          "title": "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
+          "category": "ia",
+          "published_at": "2026-12-24T10:33:00+00:00",
+          "summary": "Jusqu’où peut-on laisser les intelligences artificielles nous dépasser sans en perdre le contrôle ? Sam Altman aimerait que le gouvernement américain tranche la question. Le patron d’OpenAI assure avoir déjà « considérablement ralenti » les progrès de ses propres IA. Reste à…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "14f969de55bd",
+          "title": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
+          "category": "ia",
+          "published_at": "2026-12-24T09:43:00+00:00",
+          "summary": "Un ballon, une peluche ou un camion à emballer avant ce soir ? Wrap Math, un site créé avec Muse, l'agent IA de Meta, calcule la quantité de papier à découper et vous guide étape par étape.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b40f3fb555a6",
+          "title": "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des « connexions malveillantes »",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
+          "category": "ia",
+          "published_at": "2026-12-24T09:39:09+00:00",
+          "summary": "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans une alerte interne consultée par Numerama, il leur demande de se rabattre sur Tchap et Olvid.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1720baa2bfb4",
+          "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
+          "source": "Next INpact",
+          "url": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+          "category": "ia",
+          "published_at": "2026-12-24T09:26:05+00:00",
+          "summary": "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiques plus raisonnables. Cette technique n’est par contre pas sans conséquences sur les performances du modèle. Next vous…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3a786f808ee0",
+          "title": "« Si tout est décidé à Austin ou Shenzhen, imaginez les risques » : ce que prépare l’Europe contre les voitures connectées et autonomes",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html",
+          "category": "ia",
+          "published_at": "2026-12-24T09:21:16+00:00",
+          "summary": "La mise en garde de Stéphane Séjourné contre les voitures pilotées depuis « Austin ou Shenzhen » n’a rien de nouveau. Mais depuis le 9 décembre 2026, Bruxelles veut enfin l’inscrire dans la loi, au risque de freiner l’arrivée de la conduite autonome en Europe.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5ac6b57fa734",
+          "title": "Une « bibliothèque d’or » des maths : après la polémique sur l’hypothèse de Riemann, un chercheur épaulé par Anthropic veut rendre vérifiable tout le savoir connu d’ici un an",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html",
+          "category": "ia",
+          "published_at": "2026-12-24T09:18:59+00:00",
+          "summary": "Un mois après la preuve de l'hypothèse de Riemann livrée en 17 millions de lignes de code, Anthropic a publié le récit d'un chantier encore plus volumineux. Son auteur assure que les maths produites par l'IA peuvent devenir fiables et compréhensibles.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0952f0afc119",
+          "title": "Votre Muse a désormais sa propre adresse mail en France",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2407837-votre-muse-a-desormais-sa-propre-adresse-mail-en-france.html",
+          "category": "ia",
+          "published_at": "2026-12-24T08:58:05+00:00",
+          "summary": "Muse, l'agent IA de Meta, peut désormais avoir sa propre adresse mail en France. Il peut recevoir vos messages et en envoyer depuis une boîte en @muse.ai, sans avoir accès à la vôtre. Pour l'activer, il suffit de lui demander (n'hésitez pas à insister).",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d4f22622e9b0",
+          "title": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
+          "source": "Next INpact",
+          "url": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
+          "category": "ia",
+          "published_at": "2026-12-24T07:42:00+00:00",
+          "summary": "Il faut bien plus que le rude hiver canadien pour venir à bout d&#8217;un Mac Classic. Le Mac Classic est vraiment une machine increvable. John, l&#8217;animateur de la chaîne YouTube CelGenStudios, a eu l&#8217;idée de mettre à l&#8217;épreuve ce Mac qui avait la particularité…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "80059d8e913b",
+          "title": "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
+          "category": "ia",
+          "published_at": "2026-12-24T06:50:22+00:00",
+          "summary": "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse. Le test en question, de marque Clearblue, manque (étonnamment…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0762df9b1fd3",
+          "title": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
+          "category": "musique",
+          "published_at": "2026-12-24T02:13:59+00:00",
+          "summary": "It's not too late to make a great impression.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f41f8209baa2",
+          "title": "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/",
+          "category": "ia",
+          "published_at": "2026-12-24T00:40:51+00:00",
+          "summary": "The singer opened up about her experience with hair loss.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "72e8a8a12786",
+          "title": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/",
+          "category": "musique",
+          "published_at": "2026-12-24T00:23:53+00:00",
+          "summary": "The Grand Theft Auto VI: The Album track reached No. 61 on the Billboard Hot 100.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "articles": [
+        {
+          "id": "4b1e454d6376",
+          "title": "How to Watch Lifetime Christmas Movies for Free Online, Including Titles Starring Dolly Parton, Brandy & Kelly Rowland",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lifetime-christmas-movies-free-online-1236412998/",
+          "category": "musique",
+          "published_at": "2026-12-23T23:41:16+00:00",
+          "summary": "For those without cable, you can watch Lifetime's original, celebrity-led movies online for free via live TV streaming services.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ca12407b119b",
+          "title": "Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital Archive & Merch: ‘This Was the Album I Was Destined to Make’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/",
+          "category": "musique",
+          "published_at": "2026-12-23T23:16:13+00:00",
+          "summary": "Titled Seventy States, the digital archive features personal poems, old photographs and footage from the  2016 era.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0e09537debc5",
+          "title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
+          "source": "Next INpact",
+          "url": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
+          "category": "ia",
+          "published_at": "2026-12-23T17:05:08+00:00",
+          "summary": "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées. Difficile d&#8217;être précis entre les pirates qui ont tendance à gonfler les chiffres et les victimes qui ont tendance à ne pas les donner. De quoi…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "848503ccf0db",
+          "title": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
+          "source": "Next INpact",
+          "url": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
+          "category": "ia",
+          "published_at": "2026-12-23T16:34:09+00:00",
+          "summary": "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l&#8217;amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L&#8217;entreprise va débourser jusqu&#8217;à 3,5 millions de dollars pour avoir exploité leurs noms sans…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "69fc19e1e7f1",
           "title": "« Disponible aujourd’hui » : l’iPhone Duo est en stock partout en France, la demande a-t-elle faibli ?",
