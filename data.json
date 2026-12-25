@@ -1,9 +1,184 @@
 {
-  "generated_at": "2026-12-24T15:42:38.546060+00:00",
+  "generated_at": "2026-12-25T15:46:17.196269+00:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "articles": [
+        {
+          "id": "bf4fe7bdeb76",
+          "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+          "category": "musique",
+          "published_at": "2026-12-25T15:00:00+00:00",
+          "summary": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "92d3b16f571b",
+          "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
+          "category": "musique",
+          "published_at": "2026-12-25T15:00:00+00:00",
+          "summary": "Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8265901598c3",
+          "title": "Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
+          "category": "ia",
+          "published_at": "2026-12-25T14:55:52+00:00",
+          "summary": "This 'Vintage Pop Stardom' episode of the 'Greatest Pop Stars' podcast looks at Mariah in the second half of her 'Daydream' era, making chart history and getting snubbed at award shows.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d1b765e1f28",
+          "title": "NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/",
+          "category": "musique",
+          "published_at": "2026-12-25T14:00:00+00:00",
+          "summary": "The NBA holiday games tipoff with San Antonio Spurs vs. New York Knicks — watch live on Dec. 25 online free.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8edaed7e361e",
+          "title": "Harry Potter sur HBO vs les films : 5 scènes majeures qui changent déjà tout dès les deux premiers épisodes",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2406567-harry-potter-sur-hbo-vs-les-films-5-scenes-majeures-qui-changent-deja-tout-des-les-deux-premiers-episodes.html",
+          "category": "ia",
+          "published_at": "2026-12-25T13:20:00+00:00",
+          "summary": "C’était la grande crainte des fans à l’annonce de la série : assister à un simple copier-coller plan par plan du film Harry Potter à l’école des sorciers. Nous avons vu les deux premiers épisodes en avant-première, avant leur mise en ligne sur HBO Max ce vendredi 25 décembre…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7c5c93b7a578",
+          "title": "Comment activer sa carte-cadeau Netflix ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/807775-comment-utiliser-ma-carte-cadeau-netflix.html",
+          "category": "ia",
+          "published_at": "2026-12-25T12:20:00+00:00",
+          "summary": "On vous a offert une carte-cadeau pour regarder Netflix ? Voilà comment l'activer en ligne, combien de temps elle vous permet de tenir selon votre forfait et quoi faire si vous êtes déjà abonné.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6f98d28cfc58",
+          "title": "Nintendo Switch 2 : nos 8 conseils pour bien démarrer avec la console",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/1984501-nos-6-conseils-pour-bien-demarrer-avec-votre-nintendo-switch-2.html",
+          "category": "ia",
+          "published_at": "2026-12-25T10:30:00+00:00",
+          "summary": "Vous avez trouvé une Nintendo Switch 2 sous le sapin et vous souhaitez la maîtriser à 100 % ? Transfert des données, réglages cachés, jeux Switch 1 améliorés : voici nos recommandations pour bien démarrer.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "79377ba78ac6",
+          "title": "Harry Potter : on a vu les deux premiers épisodes de la série HBO et c’est un sans faute (critique sans spoiler)",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2404583-harry-potter-on-a-vu-les-deux-premiers-episodes-de-la-serie-hbo-et-cest-un-sans-faute-critique-sans-spoiler.html",
+          "category": "ia",
+          "published_at": "2026-12-25T10:00:00+00:00",
+          "summary": "Nous avons pu découvrir en avant-première les deux premiers épisodes de la très attendue série Harry Potter de HBO, lors d’une projection presse. Vous pouvez ranger vos craintes et votre nostalgie défensive : cette nouvelle adaptation développe ce que les films avaient dû couper…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "374dce5e5fd5",
+          "title": "Pourquoi votre chien risque de détester Noël (et les bons réflexes pour l’aider à moins stresser)",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2407643-pourquoi-votre-chien-risque-de-detester-noel-et-les-bons-reflexes-pour-laider-a-moins-stresser.html",
+          "category": "ia",
+          "published_at": "2026-12-25T09:35:00+00:00",
+          "summary": "Si Noël est synonyme de fête et de retrouvailles pour nous, c’est souvent une tout autre histoire pour nos chiens. Entre les horaires bouleversés, le brouhaha des invités et les dangers cachés sur la table du réveillon, les fêtes de fin d'année mettent leur équilibre à rude…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "eb3d9c7b919a",
+          "title": "Harry Potter : à quelle heure voir les premiers épisodes de la série HBO ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2407987-harry-potter-a-quelle-heure-voir-les-premiers-episodes-de-la-serie-hbo.html",
+          "category": "ia",
+          "published_at": "2026-12-25T06:00:00+00:00",
+          "summary": "Aujourd'hui, c'est Noël. Mais c'est aussi le début de la diffusion de la série événement adaptée de la saga Harry Potter. Les deux premiers épisodes seront disponibles à partir de 9h, ce vendredi 25 décembre, sur HBO Max.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "255b80455990",
+          "title": "How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/",
+          "category": "ia",
+          "published_at": "2026-12-25T00:15:00+00:00",
+          "summary": "HBO Max doesn't offer a free trial, but we found a loophole that lets you watch the new series for free during its premiere on Christmas Day.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d3bbace3b320",
+          "title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+          "category": "musique",
+          "published_at": "2026-12-25T00:14:37+00:00",
+          "summary": "He played on recordings by Elvis Presley and produced albums for Joan Baez, Jimmy Buffett, Dan Fogelberg and many others.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "articles": [
+        {
+          "id": "aeae64473534",
+          "title": "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/",
+          "category": "musique",
+          "published_at": "2026-12-24T22:33:38+00:00",
+          "summary": "Even before \"White Christmas\" blanketed airwaves, Billboard was covering \"insiders whisper[ing]\" about the Irving Berlin song.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7659ae2490bb",
+          "title": "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/",
+          "category": "musique",
+          "published_at": "2026-12-24T21:43:58+00:00",
+          "summary": "The BLACKPINK singer teases a new era following a string of solo releases and collaborations.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "d11995a6fa39",
+          "title": "On a trouvé la meilleure vidéo de feu de cheminée entre Netflix, Disney+, HBO Max et YouTube",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/1219400-on-a-cherche-le-meilleur-feu-de-cheminee-entre-netflix-disney-et-youtube.html",
+          "category": "ia",
+          "published_at": "2026-12-24T17:00:00+00:00",
+          "summary": "Même sans vrai feu de cheminée à la maison, il est possible de créer une ambiance qui s'en approche. Les plateformes de vidéo proposent plusieurs programmes centrés sur des bûches crépitantes, et Netflix en a ajouté six cette année.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "915e4d4f86d0",
+          "title": "Next vous souhaite un joyeux réveillon de Noël !",
+          "source": "Next INpact",
+          "url": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
+          "category": "ia",
+          "published_at": "2026-12-24T16:17:00+00:00",
+          "summary": "L’ensemble de l’équipe vous souhaite de passer un excellent réveillon de Noël avec vos proches. C’est la dernière ligne droite avant de passer en 2027. On vous épargne le traditionnel chapelet sur l’année chargée, les défis à venir… Profitez du moment présent, avec amis et…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8517685e8ebd",
+          "title": "A Knight of the Seven Kingdoms saison 2 : le calendrier complet des épisodes dévoilé",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2408139-a-knight-of-the-seven-kingdoms-saison-2-le-calendrier-complet-des-episodes-devoile.html",
+          "category": "ia",
+          "published_at": "2026-12-24T15:59:19+00:00",
+          "summary": "HBO a annoncé le 10 décembre la date de la saison 2 d’A Knight of the Seven Kingdoms (Chroniques du Chevalier Errant sur HBO Max en France), le spin-off de Game of Thrones consacré à Dunk et à son écuyer Egg. Les six épisodes sortiront au rythme d’un par semaine, du dimanche 21…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "eb6aeda8107a",
           "title": "« C’était juste un chasseur qui faisait caca » : Werwulf est déjà l’un des films les plus trash de 2027",
@@ -37,6 +212,16 @@
         {
           "id": "7f1772557471",
           "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du liquide",
+          "source": "Next INpact",
+          "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+          "category": "ia",
+          "published_at": "2026-12-24T15:06:29+00:00",
+          "summary": "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d&#8217;être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada et en Europe rappellent les vertus de l&#8217;argent…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5f9760c5982f",
+          "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
           "source": "Next INpact",
           "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
           "category": "ia",
