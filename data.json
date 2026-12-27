@@ -1,9 +1,114 @@
 {
-  "generated_at": "2026-12-26T14:54:38.762403+00:00",
+  "generated_at": "2026-12-27T15:20:42.953510+00:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "articles": [
+        {
+          "id": "3cbae79b51f0",
+          "title": "L’essai du Jaecoo 5 et du Tesla FSD sous le sapin pour plusieurs pays : le récap Vroom de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2407855-lessai-du-jaecoo-5-et-du-tesla-fsd-sous-le-sapin-pour-plusieurs-pays-le-recap-vroom-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-27T14:16:00+00:00",
+          "summary": "À la une sur Vroom cette semaine : Robin partage son avis sur le Jaecoo 5 électrique, un étrange miracle de Noël de Tesla en Suisse et en Allemagne.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "84b640964a3d",
+          "title": "J’ai testé la chaise ergonomique Sihoo Doro C300 Pro V2 : mon dos dit oui, mes coudes hésitent encore",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2406311-jai-teste-la-chaise-ergonomique-sihoo-doro-c300-pro-v2-mon-dos-dit-oui-mes-coudes-hesitent-encore.html",
+          "category": "ia",
+          "published_at": "2026-12-27T11:35:00+00:00",
+          "summary": "Que vaut la Sihoo Doro C300 Pro V2 quand on y passe ses journées de travail ? J'ai pu tester ce fauteuil ergonomique bardé de réglages pendant deux semaines, voici mon avis.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e316c0869a9a",
+          "title": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
+          "category": "ia",
+          "published_at": "2026-12-27T09:30:00+00:00",
+          "summary": "Trois actualités à retenir cette semaine dans le cyberespace, une fronde d'utilisateurs et de concurrents contre la décision d'Anthropic de brider son prochain Claude Opus pour le pré-entraînement d'IA, un dépôt de 222 notes de cryptographie signées Claude que les experts…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "08f82923af5a",
+          "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+          "category": "ia",
+          "published_at": "2026-12-27T08:11:25+00:00",
+          "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8903b943855f",
+          "title": "On accepte de dépenser sans compter pour une vieille thermique, mais pas pour une électrique",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2407917-on-accepte-de-depenser-sans-compter-pour-une-vieille-thermique-mais-pas-pour-une-electrique.html",
+          "category": "ia",
+          "published_at": "2026-12-27T07:18:00+00:00",
+          "summary": "Une vieille thermique du siècle dernier à 15 000 € ? C'est la passion. Une électrique neuve au même prix ? C'est encore trop cher. Cherchez l'erreur. Voilà un édito de la newsletter Watt Else du 24 décembre 2026 qui risque de faire grincer les dents des amateurs de vieilles…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "articles": [
+        {
+          "id": "d40a23a1829e",
+          "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+          "category": "ia",
+          "published_at": "2026-12-26T21:49:28+00:00",
+          "summary": "The lavish event took place Dec. 20 in Los Angeles.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f5117597fb7a",
+          "title": "North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
+          "category": "musique",
+          "published_at": "2026-12-26T18:58:45+00:00",
+          "summary": "The college bowl season continues with a Boxing Day game airing live on national TV",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ae200581704e",
+          "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+          "category": "ia",
+          "published_at": "2026-12-26T18:55:14+00:00",
+          "summary": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4920e0ac3a42",
+          "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2026-12-26T17:05:00+00:00",
+          "summary": "OpenAI affirme que son IA a démontré un problème mathématique vieux de plus de 60 ans. SpaceX a rattrapé le Super Heavy, le propulseur du Starship, juste après le 16e lancement de la fusée. Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "724a920baa6b",
+          "title": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-26T15:30:00+00:00",
+          "summary": "Pour voter à l'élection présidentielle de 2027, il faut être inscrit sur les listes électorales au plus tard le 5 mars 2027, ou le 1er avril dans quelques cas précis. Le scrutin a en effet été avancé aux 11 et 25 avril, a annoncé l'Élysée le 23 décembre 2026.",
+          "summary_type": "extrait source"
+        },
         {
           "id": "15a2375b0207",
           "title": "« 123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose",
