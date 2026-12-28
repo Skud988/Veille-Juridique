@@ -1,6 +1,301 @@
 {
-  "generated_at": "2026-12-27T15:20:42.953510+00:00",
+  "generated_at": "2026-12-28T19:00:47.984136+00:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "articles": [
+        {
+          "id": "c3ee5a8b2a47",
+          "title": "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/ethel-cain-slams-lana-del-rey-rumored-all-about-ethel-diss-1236413894/",
+          "category": "ia",
+          "published_at": "2026-12-28T18:50:06+00:00",
+          "summary": "Del Rey has been teasing the leaked song, reportedly about Cain, for more than a year.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c1587b5a0ee1",
+          "title": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/mariah-carey-all-i-want-for-christmas-tops-hot-100-26-weeks/",
+          "category": "ia",
+          "published_at": "2026-12-28T17:50:38+00:00",
+          "summary": "Led by “All I Want for Christmas Is You,” carols claim the chart's top 49 spots.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f6c0466cfead",
+          "title": "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/top-latin-artists-female-year-end-chart-2026/",
+          "category": "musique",
+          "published_at": "2026-12-28T17:29:01+00:00",
+          "summary": "These are the leading ladies who topped the charts this year. Find out who made the cut below.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "db3cb50c3bab",
+          "title": "10 Things You Should Know About Bing Crosby, Who Has the No. 1 Album on the Billboard 200",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/bing-crosby-fun-facts-to-know/",
+          "category": "musique",
+          "published_at": "2026-12-28T17:11:41+00:00",
+          "summary": "He recorded collabs with everyone from The Mills Brothers to David Bowie.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "56ef02449c7f",
+          "title": "Harry Potter : la série HBO vous donne envie de lire les livres ? Voici notre guide ultime des éditions",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2397249-harry-potter-la-serie-hbo-vous-donne-envie-de-lire-les-livres-voici-notre-guide-ultime-des-editions.html",
+          "category": "ia",
+          "published_at": "2026-12-28T16:53:27+00:00",
+          "summary": "Avec l'arrivée de la série Harry Potter sur HBO Max, diffusée depuis le 25 décembre, les aventures du célèbre petit sorcier risquent bien de retrouver une place de choix dans nos lectures de 2027. L'occasion idéale de (re)découvrir les romans, que ce soit pour vous ou pour faire…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ea2e063fb0ad",
+          "title": "La petite fusée Vega C a profité du couac d’Ariane 6 pour la doubler sur le pas de tir de Kourou",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html",
+          "category": "ia",
+          "published_at": "2026-12-28T16:43:43+00:00",
+          "summary": "Une fusée Vega C a placé en orbite six satellites radar italiens Nimbus SAR ce lundi 28 décembre 2026, depuis Kourou, avec cinq jours de retard. Elle a dû attendre à cause d'Ariane 6, qui reste bloquée au sol jusqu'en janvier.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7fea7f044b03",
+          "title": "Microsoft le gardait secret depuis 34 ans : le code source de Windows 3.1 fuite sur Internet à cause d’un vieux CD d’IBM",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
+          "category": "ia",
+          "published_at": "2026-12-28T16:05:54+00:00",
+          "summary": "Le code source de Windows 3.1 a été publié le jour de Noël sur Internet Archive, sans autorisation connue de Microsoft. Il provient d'un CD lié à un système d'exploitation d'IBM, et des passionnés ont déjà réussi à le faire fonctionner.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a2f6bdf5a878",
+          "title": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
+          "source": "Next INpact",
+          "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+          "category": "ia",
+          "published_at": "2026-12-28T16:03:00+00:00",
+          "summary": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu&#8216;Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "376d5938e71d",
+          "title": "A Complete List of BLACKPINK’s Solo Projects (So Far)",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/blackpink-members-solo-projects-list/",
+          "category": "musique",
+          "published_at": "2026-12-28T15:49:39+00:00",
+          "summary": "ROSÉ, JENNIE, JISOO and LISA have all released their own music.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "591d0497f559",
+          "title": "☕️ Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
+          "category": "ia",
+          "published_at": "2026-12-28T15:36:11+00:00",
+          "summary": "«&#160;Bliss » est une des images les plus iconiques du petit monde PC : le fond d&#8217;écran de Windows XP a effectivement accompagné des millions d&#8217;utilisateurs pendant des années. Est-ce qu&#8217;il fallait pour autant une version modernisée ? Chacun jugera de la…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a1c86465256b",
+          "title": "La Google Pixel Watch 5, l’une des meilleures montres connectées de 2026, est 160 € moins chère sur Amazon",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2408963-la-google-pixel-watch-5-lune-des-meilleures-montres-connectees-de-2026-est-160-e-moins-chere-sur-amazon.html",
+          "category": "ia",
+          "published_at": "2026-12-28T15:29:20+00:00",
+          "summary": "[Deal du jour] Présentée par Google en août 2026, la Pixel Watch 5 connaît déjà une sérieuse baisse de prix. Amazon affiche la version 41 mm à 259,84 € au lieu de 419 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "85418f432c6b",
+          "title": "BYD offre la conduite assistée en ville gratuite à vie sur 3 millions de voitures",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2408901-byd-offre-la-conduite-assistee-en-ville-gratuite-a-vie-sur-3-millions-de-voitures.html",
+          "category": "ia",
+          "published_at": "2026-12-28T15:15:31+00:00",
+          "summary": "Depuis le 27 décembre 2026, BYD déploie par mise à jour à distance une aide à la conduite en ville sur environ 3 millions de voitures en Chine, avec la promesse qu'elle restera gratuite à vie. Chez Tesla, le FSD ne se vend plus qu'en abonnement.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "90034dac57c2",
+          "title": "Le Problème à trois corps saison 2 : tout savoir sur la suite de la série Netflix",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/1658194-le-probleme-a-3-corps-saison-2-tout-ce-que-lon-sait-sur-la-suite-de-la-serie-netflix.html",
+          "category": "ia",
+          "published_at": "2026-12-28T14:51:31+00:00",
+          "summary": "La série de science-fiction de Netflix revient le jeudi 14 janvier 2027 avec une saison 2 de six épisodes. Sortie, histoire, casting, bande-annonce... Voici tout ce que vous devez savoir sur la suite du Problème à trois corps, adaptée de la saga de Liu Cixin.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "47667d9fb9dd",
+          "title": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
+          "source": "Next INpact",
+          "url": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
+          "category": "ia",
+          "published_at": "2026-12-28T14:23:39+00:00",
+          "summary": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure judiciaire montrent aussi que le groupe n’avait guère intérêt à…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1dd8c0b53e84",
+          "title": "Bien avant GTA 6, Rockstar préparait un autre jeu à Miami… mais le projet a été annulé",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2408891-bien-avant-gta-6-rockstar-preparait-un-autre-jeu-a-miami-mais-le-projet-a-ete-annule.html",
+          "category": "ia",
+          "published_at": "2026-12-28T14:22:25+00:00",
+          "summary": "Avant de faire de Vice City l'immense terrain de jeu de GTA 6, Rockstar avait déjà envisagé Miami comme insipration pour un épisode de la licence. À la fin des années 1990, le studio travaillait sur un opus intermédiaire de GTA qui devait se dérouler dans la ville de Floride.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5b0ba3a42203",
+          "title": "« Je ne vous pensais pas si occupés » : OpenAI remet encore les compteurs de Codex à zéro, et ses serveurs commencent à le sentir",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html",
+          "category": "ia",
+          "published_at": "2026-12-28T14:02:29+00:00",
+          "summary": "OpenAI a rechargé les quotas d'utilisation de Codex pour la troisième fois en trois jours. Un cadeau de Noël apprécié des développeurs, mais dont la date de fin n'a pas été donnée.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a50ba86d9bec",
+          "title": "Des fabricants de consoles rétro épinglés pour leur recours à des puces mémoire Flash usagées",
+          "source": "Next INpact",
+          "url": "https://next.ink/275753/des-fabricants-de-consoles-retro-epingles-pour-leur-recours-a-des-puces-memoire-flash-usagees/",
+          "category": "ia",
+          "published_at": "2026-12-28T13:26:34+00:00",
+          "summary": "Des acquéreurs de consoles rétro portables commercialisées par les marques Anbernic et Mangmi ont découvert que leurs appareils, pourtant récents, embarquaient des puces mémoire vieilles de plusieurs années, et parfois associées à des taux d&#8217;usure importants. Des symptômes…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ddac6b744207",
+          "title": "« Tout se passe comme je l’avais prévu » : le patron de la NASA trolle les internautes sur le retour du mythique avion SR-71 Blackbird",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2408755-tout-se-passe-comme-je-lavais-prevu-le-patron-de-la-nasa-trolle-les-internautes-sur-le-retour-du-mythique-avion-sr-71-blackbird.html",
+          "category": "ia",
+          "published_at": "2026-12-28T12:31:00+00:00",
+          "summary": "La NASA fait le tour des musées américains pour identifier et évaluer des pièces de SR-71 Blackbird, et le 25 décembre 2026, son administrateur Jared Isaacman a commenté la nouvelle avec une réplique de l'empereur Palpatine. Fin octobre, il affirmait encore que l'agence se…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f356f7a078ec",
+          "title": "Faut-il interdire les lunettes connectées en France ? Attention à ne pas se tromper de cible",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2408709-faut-il-interdire-les-lunettes-connectees-en-france-attention-a-ne-pas-se-tromper-de-cible.html",
+          "category": "ia",
+          "published_at": "2026-12-28T12:23:00+00:00",
+          "summary": "Aux Pays-Bas, les lunettes connectées Meta Ray-Ban sont désormais interdites à la vente, la justice redoutant des «&nbsp;intrusions illicites, systématiques et à grande échelle dans la vie privée ». Une première en Europe qui donne déjà des envies un peu partout sur le…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b429ffc73d40",
+          "title": "L’Argentine songe à interdire les véhicules hybrides et électriques « made in China », mais BYD s’en sort mieux que Ford et Tesla",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2408793-largentine-songe-a-interdire-les-vehicules-hybrides-et-electriques-made-in-china-mais-byd-sen-sort-mieux-que-ford-et-tesla.html",
+          "category": "ia",
+          "published_at": "2026-12-28T11:45:00+00:00",
+          "summary": "Un député argentin propose de bannir pendant dix ans les voitures électriques et hybrides fabriquées en Chine. Un texte inspiré des mesures américaines, mais qui pourrait surtout piéger Ford, General Motors, Tesla et certains constructeurs européens.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "be7e1024d4a8",
+          "title": "Oubliez la trêve des fêtes de fin d’année : les astronautes enchaînent trois sorties spatiales pour une pompe de 2006 sur l’ISS",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2408731-pas-de-repit-pour-les-fetes-une-troisieme-sortie-programmee-pour-reparer-la-pompe-de-la-station-spatiale.html",
+          "category": "ia",
+          "published_at": "2026-12-28T11:15:00+00:00",
+          "summary": "Deux sorties extravéhiculaires ont déjà eu lieu pour réparer la pompe en panne à l'extérieur de la Station spatiale internationale (ISS). Une troisième et dernière doit avoir lieu dans le courant de la semaine pour que la situation revienne enfin à la normale.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f038c98a4940",
+          "title": "L’éditeur scientifique Springer Nature inaccessible depuis 4 jours après un incident cyber",
+          "source": "Next INpact",
+          "url": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
+          "category": "ia",
+          "published_at": "2026-12-28T11:05:26+00:00",
+          "summary": "Springer Nature, l&#8217;un des plus gros éditeurs scientifiques, a été touché par un « incident de cybersécurité ». Depuis le 24 décembre dernier, aucun article publié chez cet éditeur n&#8217;est accessible en ligne. Les outils d&#8217;édition, de relecture par les pairs et de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "32e5c2b00c7b",
+          "title": "Cinquante jours plus tard : Mistral AI prévient des utilisateurs de son assistant IA Vibe qu’un intrus a pu accéder à leurs fichiers, sans savoir dire lesquels ont été copiés",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html",
+          "category": "ia",
+          "published_at": "2026-12-28T10:22:15+00:00",
+          "summary": "Mistral AI a informé par mail certains de ses clients d'une intrusion dans Vibe, son assistant IA. Du code, des documents et des identifiants ont pu être consultés début novembre.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4f562bb73ada",
+          "title": "Amendes.gouv.fr toujours suspendu, quatre jours après une suspicion d’attaque",
+          "source": "Next INpact",
+          "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/",
+          "category": "ia",
+          "published_at": "2026-12-28T09:52:25+00:00",
+          "summary": "Le site amendes.gouv.fr, dédié au télépaiement des contraventions, répond toujours aux abonnés absents lundi 28 décembre, quatre jours après une suspicion d&#8217;attaque survenue sur les infrastructures du prestataire en charge de son exploitation. Si les radars du Père Noël…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7f152b3440ff",
+          "title": "La dernière saison d’Emily in Paris est moquée à cause d’une scène ridicule",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2408675-la-derniere-saison-demily-in-paris-est-moquee-a-cause-dune-scene-ridicule.html",
+          "category": "ia",
+          "published_at": "2026-12-28T09:52:04+00:00",
+          "summary": "Une séquence de la dernière saison de la série Emily in Paris, diffusée sur Netflix, fait jaser. Les internautes ont cru y voir l'actrice principale remplacée par une poupée en plein dérapage d'une voiture. Lily Collins a démenti : il s'agissait de sa doublure cascade.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b2b9094a84cf",
+          "title": "Amazon fait baisser le prix de l’Instax Mini 13 à moins de 70 € juste avant les photos du réveillon",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2408691-amazon-fait-baisser-le-prix-de-linstax-mini-13-a-moins-de-70-e-juste-avant-les-photos-du-reveillon.html",
+          "category": "ia",
+          "published_at": "2026-12-28T09:47:01+00:00",
+          "summary": "[Deal du jour] Le réveillon du Nouvel An approche, et avec lui les photos de groupe. Amazon fait passer l'Instax Mini 13 de Fujifilm à 69,99 € au lieu de 81,49 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5c82def8a94c",
+          "title": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+          "category": "ia",
+          "published_at": "2026-12-28T08:48:59+00:00",
+          "summary": "L&#8217;entreprise d&#8217;Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l&#8217;a signalé l&#8217;un des sites automatisés de relevés de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "351191f9c460",
+          "title": "Starshield : SpaceX reconnaît avoir imposé des restrictions à l’armée ukrainienne",
+          "source": "Next INpact",
+          "url": "https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/",
+          "category": "ia",
+          "published_at": "2026-12-28T08:08:23+00:00",
+          "summary": "Les drones ukrainiens allaient trop vite au goût de SpaceX. L&#8217;entreprise reconnaît avoir imposé une limite de vitesse à Starlink en Ukraine, au motif que le contrat souscrit par l&#8217;armée américaine pour le compte de Kiev excluait les usages aériens. SpaceX admet avoir…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c4e34ad9442d",
+          "title": "MATCH Act : Donald Trump dit non à une loi qu’il va laisser passer",
+          "source": "Next INpact",
+          "url": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
+          "category": "institutionnel",
+          "published_at": "2026-12-28T06:53:27+00:00",
+          "summary": "Donald Trump ne signera finalement pas la loi durcissant les restrictions à l’exportation vers la Chine des équipements de fabrication de puces. Mais le président américain ne s’opposera pas non plus à son entrée en vigueur, au grand dam des industriels européens. Donald Trump…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "articles": [
