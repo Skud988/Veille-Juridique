@@ -1,9 +1,334 @@
 {
-  "generated_at": "2026-12-28T19:00:47.984136+00:00",
+  "generated_at": "2026-12-29T16:31:53.455743+00:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "articles": [
+        {
+          "id": "38b4cf8be2b4",
+          "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
+          "source": "Next INpact",
+          "url": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
+          "category": "ia",
+          "published_at": "2026-12-29T16:24:57+00:00",
+          "summary": "Les salariés grévistes du datacenter OVHcloud de Gravelines et leurs représentants syndicaux se donnent rendez-vous le 4 janvier pour décider des suites à donner au mouvement, entré mardi dans son 20e jour de grève. Alors que les discussions sont au point mort, ils dénoncent…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1118008ea70f",
+          "title": "Harry Potter sur HBO : tous les détails cachés et clins d’œil que vous avez peut-être manqués dans les deux premiers épisodes",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2409691-harry-potter-sur-hbo-tous-les-details-caches-et-clins-doeil-que-vous-avez-peut-etre-manques-dans-les-deux-premiers-episodes.html",
+          "category": "ia",
+          "published_at": "2026-12-29T16:13:37+00:00",
+          "summary": "La série Harry Potter de HBO ne manque pas de petits détails destinés aux fans de la saga. En seulement deux épisodes, les plus attentifs auront sûrement pointé leur TV du doigt plusieurs fois. Voici les clins d'œil, références et autres secrets dissimulés dans les deux premiers…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "7d984314d901",
+          "title": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
+          "source": "Next INpact",
+          "url": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
+          "category": "ia",
+          "published_at": "2026-12-29T16:11:31+00:00",
+          "summary": "En pleine pénurie de mémoire vive, les puces du chinois CXMT ont de quoi intéresser les constructeurs occidentaux, à commencer par Apple. Le Pentagone vient justement de retirer le fabricant de sa liste noire. La mémoire vive du fabricant chinois CXMT (ChangXin Memory…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3236c302f762",
+          "title": "Mauvaise nouvelle pour les abonnés Canal+ : leurs données ont pu fuiter, voici ce que l’on sait",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
+          "category": "ia",
+          "published_at": "2026-12-29T16:05:10+00:00",
+          "summary": "Canal+ alerte ses abonnés après un incident de sécurité chez Isoskèle, une filiale de La Poste chargée de mettre à jour leurs coordonnées. Noms, adresses et numéros de téléphone ont pu être consultés.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "4efbb750d362",
+          "title": "PlayStation s'autorise à entraîner des IA avec vos données : comment vous y opposer",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html",
+          "category": "ia",
+          "published_at": "2026-12-29T16:00:37+00:00",
+          "summary": "Sony a attendu la période de Noël pour prévenir les joueurs que sa charte de confidentialité avait changé. Elle l'autorise désormais à utiliser leurs données personnelles pour entraîner des modèles d'intelligence artificielle. Aucun réglage ne permet de refuser, mais le RGPD…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f53505b5c108",
+          "title": "Où regarder tous les films du studio Ghibli en streaming ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/1492672-ou-voir-tous-les-films-de-ghibli-en-streaming.html",
+          "category": "justice",
+          "published_at": "2026-12-29T15:59:24+00:00",
+          "summary": "Mon voisin Totoro, Le Tombeau des Lucioles, Le Château ambulant, Princesse Mononoké... Depuis déjà plus de 40 ans, le studio Ghibli nous offre des chefs-d'œuvre du cinéma d'animation. Si vous cherchez où voir ces classiques du studio Ghibli en streaming, la réponse s'appelle…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0b3827261349",
+          "title": "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/bing-crosby-mariah-carey-lady-gaga-chart-highlights-jan-2/",
+          "category": "musique",
+          "published_at": "2026-12-29T15:42:56+00:00",
+          "summary": "All of Billboard’s charts update each Tuesday.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9770561cb5f5",
+          "title": "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/aria-vega-latin-mafia-rainao-chuyin-latin-up-and-comers/",
+          "category": "ia",
+          "published_at": "2026-12-29T15:42:38+00:00",
+          "summary": "From Venezuelan merenguetón to Dominican bachata and Mexican corridos, revisit the 12 acts we spotlighted this year.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "22a163505d43",
+          "title": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+          "category": "ia",
+          "published_at": "2026-12-29T15:29:01+00:00",
+          "summary": "Un attaquant est entré dans un environnement de test de Google en exploitant une faille liée à l'identifiant d'un employé. L'entreprise assure que les données de ses clients n'ont pas été touchées, mais reste vague sur ce qui a été copié.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9b5097185e68",
+          "title": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+          "category": "ia",
+          "published_at": "2026-12-29T15:25:11+00:00",
+          "summary": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l&#8217;entreprise, « l&#8217;attaquant a exploité une faille liée aux identifiants d&#8217;un employé pour se…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "80cc5a66b9f2",
+          "title": "Attaque de Cuba par les États-Unis : des soupçons de paris d’initiés sur Polymarket",
+          "source": "Next INpact",
+          "url": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
+          "category": "ia",
+          "published_at": "2026-12-29T15:11:15+00:00",
+          "summary": "Sur Polymarket, des utilisateurs ont créé des comptes et parié sur « une frappe américaine contre Cuba d&#8217;ici le 31 décembre », empochant ainsi des gains de plusieurs dizaines de milliers de dollars, mais soulevant aussi des suspicions de probables délits d&#8217;initiés.…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6c36a78d1671",
+          "title": "L’ID. Up aperçue sans camouflage : voici à quoi ressemble la prochaine citadine à 20 000 euros de Volkswagen",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html",
+          "category": "ia",
+          "published_at": "2026-12-29T14:59:01+00:00",
+          "summary": "Une petite Volkswagen électrique noire, sans camouflage, a été filmée sur une autoroute allemande par un compte TikTok inconnu jusqu'ici. Il s'agirait d'un prototype de l'ID.&nbsp;Up, la citadine à environ 20&nbsp;000&nbsp;euros que la marque promet pour 2027.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "32f681b22d14",
+          "title": "Pour le futur de Star Wars, Dave Filoni recycle la recette de la trilogie originale avec le duel Empire contre rebelles",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2409681-pour-le-futur-de-star-wars-dave-filoni-recycle-la-recette-de-la-trilogie-originale-avec-le-duel-empire-contre-rebelles.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-29T14:27:27+00:00",
+          "summary": "Dans une interview accordée au magazine SFX, relayée ce lundi 28 décembre par GamesRadar, Dave Filoni, président de Lucasfilm, explique vouloir faire de la guerre entre Thrawn et la Nouvelle République, au cœur de la saison 2 d'Ahsoka, le décor d'autres récits Star Wars.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "50403b6f2c2f",
+          "title": "☕️ Gmail fait une croix sur Gmailify et la récupération des courriels par POP",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/",
+          "category": "ia",
+          "published_at": "2026-12-29T14:15:46+00:00",
+          "summary": "La résolution de Gmail pour la nouvelle année : une cure de minceur. Deux fonctions vont en effet disparaitre en janvier, qui permettaient aux utilisateurs d&#8217;organiser et de recevoir les messages provenant d&#8217;autres fournisseurs. La première est Gmailify, qui devait…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2364fa0e53e7",
+          "title": "Frankie Valli’s Brother Bobby Recalls Final Moments With Four Seasons Singer: ‘He Was Really Suffering’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/frankie-valli-brother-bobby-final-moments-4-seasons-singer-1236414338/",
+          "category": "ia",
+          "published_at": "2026-12-29T14:13:12+00:00",
+          "summary": "Valli died on Dec. 20 at age 92 from pneumonia due to respiratory failure.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f03a683e8081",
+          "title": "The Year in Charts: Billboard’s Top 5 Male Latin Artists of 2026",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/top-male-latin-artists-2026-billboard-charts/",
+          "category": "musique",
+          "published_at": "2026-12-29T14:00:00+00:00",
+          "summary": "Check out the men who made the biggest impression on the charts this year.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6589080aca24",
+          "title": "Judge enters final judgment against Kanye West over unlicensed ‘Donda’ listening party sample, with damages totaling $438,558",
+          "source": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/",
+          "category": "ia",
+          "published_at": "2026-12-29T13:36:38+00:00",
+          "summary": "The total is below the $564,046 calculated by an expert for ARA at trial. That figure was based on ticket sales, Apple's payment to livestream the event, merchandise, and sales of a Yeezy x GAP jacket.\nSource",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ebd7035d932e",
+          "title": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
+          "category": "musique",
+          "published_at": "2026-12-29T13:07:49+00:00",
+          "summary": "The singer ran down his epic 2026, which included a Rolling Stone cover story, a Hunger Games soundtrack song and performing on SNL.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "970d06fbec6c",
+          "title": "En santé, la propension des LLM à approuver les positions de l’utilisateur est dangereuse",
+          "source": "Next INpact",
+          "url": "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/",
+          "category": "ia",
+          "published_at": "2026-12-29T13:01:44+00:00",
+          "summary": "Lorsqu&#8217;un LLM est utilisé dans une conversation sur la santé face à un utilisateur récalcitrant aux conseils de santé, les réponses qu&#8217;il génère tendent à approuver, petit à petit, les positions de l&#8217;utilisateur et ainsi le conforter dans une situation…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "c5af2bebea0d",
+          "title": "Pourquoi La Nasa a baladé une fusée décapitée jusqu’à son pas de tir",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2409281-pourquoi-la-nasa-a-balade-une-fusee-decapitee-jusqua-son-pas-de-tir.html",
+          "category": "institutionnel",
+          "published_at": "2026-12-29T13:00:13+00:00",
+          "summary": "La Nasa a conduit ce lundi 28 décembre une version partielle de la fusée d'Artémis III jusqu'à son pas de tir, en Floride. Le test de remplissage prévu le 6 janvier doit montrer si les fuites d'hydrogène des deux missions précédentes sont réglées.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8cf71e5ff820",
+          "title": "Une semaine de panne informatique pour les plus grands journaux scientifiques au monde, et toujours aucune nouvelle",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2409401-une-semaine-de-panne-informatique-pour-les-plus-grands-journaux-scientifiques-au-monde-et-toujours-aucune-nouvelle.html",
+          "category": "ia",
+          "published_at": "2026-12-29T12:01:00+00:00",
+          "summary": "Depuis le 24 décembre, les sites liés à l’éditeur Springer Nature sont inaccessibles. Une panne liée à un « incident de cybersécurité », dont l’éditeur n’a pas détaillé la nature, et qui inquiète le milieu de la recherche.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "cfcc059b8cee",
+          "title": "La Up revient chez Volkswagen : « Nous poursuivons cette histoire à succès »",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2409391-la-up-revient-chez-volkswagen-nous-poursuivons-cette-histoire-a-succes.html",
+          "category": "ia",
+          "published_at": "2026-12-29T11:00:00+00:00",
+          "summary": "On s’en doutait&nbsp;: le concept ID. EVERY1 ne rejoindra pas la gamme en tant qu’ID.1. La future citadine électrique à 20 000 € attendue en 2027 s’appellera finalement ID. Up.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "60b4be79b600",
+          "title": "Citrix alerte sur un piratage de son service de gestion des terminaux",
+          "source": "Next INpact",
+          "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+          "category": "ia",
+          "published_at": "2026-12-29T10:58:51+00:00",
+          "summary": "Citrix informe avoir été victime d&#8217;un piratage le 24 décembre dernier. L&#8217;attaquant a réussi à accéder à des données client issues de Citrix Endpoint Management (CEM), son service de gestion des terminaux. L&#8217;entreprise indique avoir comblé la faille exploitée…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "deb7bc3e19d3",
+          "title": "Starlink en Ukraine : menacé par le Congrès, SpaceX avoue avoir appliqué un « code de la route » aux drones ukrainiens",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2409371-starlink-en-ukraine-menace-par-le-congres-spacex-avoue-avoir-applique-un-code-de-la-route-aux-drones-ukrainiens.html",
+          "category": "ia",
+          "published_at": "2026-12-29T10:31:00+00:00",
+          "summary": "SpaceX reconnaît avoir bridé à la mi-octobre 2026 les terminaux Starlink de l'armée ukrainienne, qui perdaient la connexion au-delà de 129&nbsp;km/h. L'entreprise s'appuie sur un contrat de l'US Air Force qui excluait tout usage sur des drones.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5aabbdf06b57",
+          "title": "Une Tesla bloquée 9 minutes à un passage à niveau : Elon Musk promet un correctif pour le FSD",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2409331-une-tesla-bloquee-9-minutes-a-un-passage-a-niveau-elon-musk-promet-un-correctif-pour-le-fsd.html",
+          "category": "justice",
+          "published_at": "2026-12-29T10:09:04+00:00",
+          "summary": "Elon Musk a promis le 27 décembre 2026 un correctif pour le FSD de Tesla, qu'il juge «&nbsp;trop paranoïaque&nbsp;» aux passages à niveau. Une Tesla équipée du FSD en version 15.2 est restée plus de neuf minutes à l'arrêt devant des voies libres.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a28a47c17502",
+          "title": "Finalement, un répit pour les PV : le site des amendes est toujours fermé après un piratage, mais les retardataires auront droit à un délai « de tolérance »",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2409399-finalement-un-repit-pour-les-pv-le-site-des-amendes-est-toujours-ferme-apres-un-piratage-mais-les-retardataires-auront-droit-a-un-delai-de-tolerance.html",
+          "category": "ia",
+          "published_at": "2026-12-29T09:59:01+00:00",
+          "summary": "Les automobilistes qui n'ont pas pu payer leur contravention à temps ne devraient pas être sanctionnés. L'administration n'a toutefois pas précisé combien de jours elle leur accordait.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "899e7871a34e",
+          "title": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
+          "source": "Next INpact",
+          "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
+          "category": "ia",
+          "published_at": "2026-12-29T09:13:56+00:00",
+          "summary": "Les clients OpenAI qui disposent d&#8217;un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d&#8217;application iPhone ou iPad, et d&#8217;en tester ou d&#8217;en modifier directement l&#8217;aperçu. L&#8217;environnement de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a14adc3786ae",
+          "title": "[Màj] Anthropic reconnait la collecte des données de configuration d’appareils via Claude",
+          "source": "Next INpact",
+          "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+          "category": "ia",
+          "published_at": "2026-12-29T07:57:01+00:00",
+          "summary": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu&#8216;Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests,…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "17e7bebebeee",
+          "title": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
+          "source": "Next INpact",
+          "url": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
+          "category": "ia",
+          "published_at": "2026-12-29T07:07:00+00:00",
+          "summary": "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entraîner des modèles d&#8217;IA. Les joueurs PlayStation un peu curieux ont pu se plonger dans la charte de confidentialité…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "64a47697104f",
+          "title": "Liaison, espionnage et puces NVIDIA : la justice singapourienne poursuit Megaspeed",
+          "source": "Next INpact",
+          "url": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/",
+          "category": "ia",
+          "published_at": "2026-12-29T06:12:36+00:00",
+          "summary": "À Singapour, la justice poursuit Megaspeed pour son rôle présumé dans la revente frauduleuse de 576 serveurs NVIDIA. L’entreprise était autrefois dirigée par Alice Huang, dont la liaison avec Jensen Huang lui a provoqué bien des problèmes. Megaspeed, l&#8217;entreprise au cœur…",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "articles": [
+        {
+          "id": "fb26e4ea5967",
+          "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
+          "category": "ia",
+          "published_at": "2026-12-28T22:56:47+00:00",
+          "summary": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "8d1d2da34226",
+          "title": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+          "category": "ia",
+          "published_at": "2026-12-28T20:28:14+00:00",
+          "summary": "Arrêtez nous si vous avez déjà lu ou entendu ça quelque part : le ministère de l&#8217;Économie a de nouveau été la cible d&#8217;une intrusion qui a débouché sur un vol de données, rapporte l&#8217;AFP (via Le Monde). Bercy a révélé ce lundi 28 décembre qu&#8217;une attaque…",
+          "summary_type": "extrait source"
+        },
         {
           "id": "c3ee5a8b2a47",
           "title": "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’",
