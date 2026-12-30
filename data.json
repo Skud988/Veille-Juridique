@@ -1,9 +1,344 @@
 {
-  "generated_at": "2026-12-29T16:31:53.455743+00:00",
+  "generated_at": "2026-12-30T16:28:16.999657+00:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "articles": [
+        {
+          "id": "0ca619ecd82a",
+          "title": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+          "source": "Next INpact",
+          "url": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
+          "category": "ia",
+          "published_at": "2026-12-30T16:22:00+00:00",
+          "summary": "Le directeur du Superintelligence Labs de Meta a également avancé que «&#160;les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les gouvernements…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "0e22d3573fba",
+          "title": "Tesla FSD : 23 pays l’ont déjà adopté, la France a voté oui mais refuse encore de l’activer",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2272643-voici-tous-les-pays-ou-est-disponible-le-tesla-fsd-toujours-pas-en-france.html",
+          "category": "ia",
+          "published_at": "2026-12-30T16:17:28+00:00",
+          "summary": "Déployé officiellement aux États-Unis en 2022, le FSD de Tesla ne sort de l'Amérique du Nord que depuis 2025. Longtemps attendu en Europe, le logiciel d'aide à la conduite n'a été autorisé dans certains pays de l'Union que depuis le printemps 2026. Voici la liste complète.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f862cbe47902",
+          "title": "Face aux cyberattaques, l’État débranche des sites et prévient que ce n’est pas fini",
+          "source": "Next INpact",
+          "url": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/",
+          "category": "ia",
+          "published_at": "2026-12-30T16:11:20+00:00",
+          "summary": "La France est victime de nombreuses cyberattaques, avec des fuites de données, et les systèmes officiels ne sont pas épargnés, loin de là. Des vagues de mises à jour sont en cours, après des cyberattaques mais aussi de manière préventive. Le Premier ministre prévient : « nous…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "913f0dd84bef",
+          "title": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
+          "source": "Next INpact",
+          "url": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
+          "category": "ia",
+          "published_at": "2026-12-30T15:54:14+00:00",
+          "summary": "Après Starlink autour de la Terre, l&#8217;entreprise d&#8217;Elon Musk veut mettre en place un réseau satellitaire pour les communications sur la Lune et entre la Terre et son satellite naturel. SpaceX a formellement demandé l&#8217;autorisation à l&#8217;agence américaine de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "304bb1401d98",
+          "title": "The Defining Moments for Reparto Music in 2026",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/cuba-reparto-music-defining-moments/",
+          "category": "musique",
+          "published_at": "2026-12-30T15:00:00+00:00",
+          "summary": "From the Billboard charts to international collabs, here's why Cuba's reparto music had one of its best years yet.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "51484e524543",
+          "title": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+          "source": "Next INpact",
+          "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+          "category": "ia",
+          "published_at": "2026-12-30T14:56:45+00:00",
+          "summary": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauces par ses…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1495ab21ade0",
+          "title": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/",
+          "category": "ia",
+          "published_at": "2026-12-30T14:09:52+00:00",
+          "summary": "Mise à jour du 30 décembre à 15h00. Le pirate 0xRuby a mis en vente ce qu’il affirme avoir récupéré sur le site de l’Assemblée nationale (via un dump des bases de données). Le total représenterait 35 millions de lignes et près de 60 000 comptes. Il y aurait également les secrets…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "03f619a38a27",
+          "title": "L’Autriche a voté pour le Tesla FSD en Europe, mais l’interdit quand même sur ses routes",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2410349-lautriche-a-vote-pour-le-tesla-fsd-en-europe-mais-linterdit-quand-meme-sur-ses-routes.html",
+          "category": "ia",
+          "published_at": "2026-12-30T14:08:45+00:00",
+          "summary": "Le ministère autrichien des Transports a prévenu que le FSD de Tesla restera interdit sur les routes du pays, même après le feu vert européen attendu entre mi-janvier et fin janvier 2027. La réglementation autrichienne n'autorise aujourd'hui que deux aides à la conduite.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2777b5bb4c13",
+          "title": "Le MacBook Air M5 avec 24 Go de mémoire et 1 To de stockage baisse son prix de presque 300 €",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2392541-le-macbook-air-m5-avec-24-go-de-memoire-et-1-to-de-stockage-baisse-son-prix-de-presque-300.html",
+          "category": "ia",
+          "published_at": "2026-12-30T14:00:00+00:00",
+          "summary": "[Deal du jour] JoyBuy baisse le prix du MacBook Air 13 pouces équipé de la puce M5, dans sa version avec 24 Go de mémoire unifiée et 1 To de stockage. Il passe à 1 673 € au lieu de 1 949 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "52085d9ef33e",
+          "title": "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/latin/jorge-drexler-taraca-grammy-nominations-2027-interview-1236414595/",
+          "category": "musique",
+          "published_at": "2026-12-30T14:00:00+00:00",
+          "summary": "Just days before wrapping a year of unexpected success with Taracá, the award-winning Uruguayan singer-songwriter welcomes Billboard Español into his Madrid workspace.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "637744661c11",
+          "title": "« Comment revenir avec mon ex » : contrairement à ce qu’il a dit, Google ne vous empêchera pas de chercher cette requête",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/politique/2410493-comment-revenir-avec-mon-ex-contrairement-a-ce-quil-a-dit-google-ne-vous-empechera-pas-de-chercher-cette-requete.html",
+          "category": "ia",
+          "published_at": "2026-12-30T13:53:53+00:00",
+          "summary": "Le compte hispanophone de Google a annoncé qu'il fermerait l'onglet des internautes tentés de reconquérir leur ex. Pour comprendre la plaisanterie, il fallait regarder le calendrier.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "dd3aafdcff58",
+          "title": "☕️ Flock : Assemblée défacée",
+          "source": "Next INpact",
+          "url": "https://next.ink/brief-article/flock-assemblee-defacee/",
+          "category": "ia",
+          "published_at": "2026-12-30T13:37:15+00:00",
+          "summary": "Le site de l’Assemblée nationale s’est fait défacer, comme plein de services publics français. Il faut voir le verre à moitié plein : il y a bien pire !",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "62dd3ac65aaa",
+          "title": "Ce bâtiment belge a plus d’un siècle, et il referme ses fissures tout seul",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2410243-ce-batiment-belge-a-plus-dun-siecle-et-il-referme-ses-fissures-tout-seul.html",
+          "category": "ia",
+          "published_at": "2026-12-30T12:30:00+00:00",
+          "summary": "Le béton, sous certaines conditions, peut réparer seul ses propres fissures. Un mécanisme ancien, pas toujours très bien compris, qui semble fonctionner pendant plus d'un siècle si l'on en croit ces nouveaux travaux.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "32f367981849",
+          "title": "Avec l’IA générative, une littérature scientifique envahie par les citations hallucinées",
+          "source": "Next INpact",
+          "url": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
+          "category": "ia",
+          "published_at": "2026-12-30T11:23:42+00:00",
+          "summary": "Alors que la recherche s&#8217;appuie sur les travaux préexistants, l&#8217;utilisation de l&#8217;IA générative crée parfois des citations de travaux qui n&#8217;ont jamais existé. Une étude portant sur 5,5 millions d&#8217;articles scientifiques publiés en 2025 a dénombré plus…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "72f1333eb796",
+          "title": "« Il faudra encore accepter ces interruptions » : après les piratages en série, Sébastien Lecornu demande aux Français de s’habituer aux sites en maintenance",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html",
+          "category": "ia",
+          "published_at": "2026-12-30T11:21:54+00:00",
+          "summary": "Alors que plusieurs sites publics sont hors ligne après des cyberattaques avérées ou suspectées, le Premier ministre a défendu ces coupures ce 30 décembre. Il promet aussi d'accélérer la sécurisation de l'État et l'application de la loi Résilience.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "da8205ed5cd6",
+          "title": "Vous pouvez lire l’intégralité du script de Spider-Man: Brand New Day",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2410169-vous-pouvez-lire-lintegralite-du-script-de-spider-man-brand-new-day.html",
+          "category": "ia",
+          "published_at": "2026-12-30T11:03:06+00:00",
+          "summary": "L'intégralité du script de Spider-Man: Brand New Day, plus gros succès de l'année au cinéma, est désormais disponible en ligne. Au menu, près de 160 pages de dialogues et de scènes décrites.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "799a1a2d8829",
+          "title": "[MàJ] Comparatif géant d’une centaine d’IA pour coder en local : 29 petits modèles jusqu’à 5B",
+          "source": "Next INpact",
+          "url": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
+          "category": "ia",
+          "published_at": "2026-12-30T10:33:17+00:00",
+          "summary": "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la « triche ». Dans cette première partie, nous attaquons avec…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "efe9bc11bedf",
+          "title": "605 satellites pour connecter la Lune : SpaceX dévoile Lunarlink, un Starlink lunaire qui écrase le projet européen et ses 5 satellites",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
+          "category": "ia",
+          "published_at": "2026-12-30T10:21:48+00:00",
+          "summary": "SpaceX a demandé au régulateur américain l'autorisation de déployer Lunarlink, une constellation de 605 satellites pour couvrir la Lune et la route qui y mène. Le programme européen a aussi un projet, Moonlight, mais bien plus modeste.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "897c3773caa7",
+          "title": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
+          "category": "ia",
+          "published_at": "2026-12-30T10:16:40+00:00",
+          "summary": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux systèmes Linux, sans mot de passe administrateur. Un correctif est disponible depuis le 8 décembre.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "47c3174894b7",
+          "title": "Parfait pour le cinéma et les jeux, ce TV QD-Mini LED géant de 75 pouces à 144 Hz tombe sous les 800 €",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2410165-parfait-pour-le-cinema-et-les-jeux-ce-tv-qd-mini-led-geant-de-75-pouces-a-144-hz-tombe-sous-les-800-e.html",
+          "category": "ia",
+          "published_at": "2026-12-30T10:08:46+00:00",
+          "summary": "[Deal du jour] Les longues soirées d'hiver sont propices aux sessions cinéma et jeux vidéo. Joybuy fait justement chuter le prix du TCL 75Q7C, un téléviseur QD-Mini LED de 75 pouces idéal pour jouer et regarder des films et séries. Il passe à 799,99 € au lieu de 1 399,99 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2949dd3ada54",
+          "title": "3,7 millions de Tesla sous enquête : une signature de design qui pourrait coûter cher",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2410177-37-millions-de-tesla-sous-enquete-une-signature-de-design-qui-pourrait-couter-cher.html",
+          "category": "ia",
+          "published_at": "2026-12-30T10:07:42+00:00",
+          "summary": "L'enquête américaine sur les poignées de porte électroniques de Tesla vise désormais 3,7&nbsp;millions de voitures, contre 174&nbsp;290 au départ. La NHTSA l'a élargie ce lundi 28&nbsp;décembre&nbsp;2026.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a9fd77549e31",
+          "title": "Prime au rétrofit : l’aide de l’État définitivement supprimée au 1er janvier 2027",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2410079-prime-au-retrofit-laide-de-letat-definitivement-supprimee-au-1er-janvier-2027.html",
+          "category": "loi",
+          "published_at": "2026-12-30T09:28:05+00:00",
+          "summary": "Le décret a été publié au Journal officiel ce mercredi 30 décembre. La prime au rétrofit est supprimée au 1er janvier 2027. Seules les conversions facturées au plus tard ce jeudi 31 décembre y ont encore droit.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "789e983544fe",
+          "title": "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html",
+          "category": "ia",
+          "published_at": "2026-12-30T09:24:02+00:00",
+          "summary": "En juillet 2025, le Polonais Przemysław Dębiak était le seul humain à finir devant l'IA d'OpenAI lors de la finale mondiale d'AtCoder. Fin décembre 2026, il a raconté sur X son année face à l'IA générative : la défaite des humains qu'il a commentée en direct, puis les tests où…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a82b8685a8cd",
+          "title": "GTA 6 : Rockstar aurait discrètement durci son système de romance, et les joueurs sont mécontents",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2410077-gta-6-rockstar-aurait-discretement-durci-son-systeme-de-romance-et-les-joueurs-sont-mecontents.html",
+          "category": "ia",
+          "published_at": "2026-12-30T09:02:00+00:00",
+          "summary": "Rockstar Games aurait apporté des changements au système de romance dans GTA 6, qui permet d'entretenir la relation entre Jason et Lucia. Il serait encore plus punitif qu'avant.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "3ca7cb6002ff",
+          "title": "Une série d’arrestations décime les chefs présumés du groupe de pirates ShinyHunters",
+          "source": "Next INpact",
+          "url": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/",
+          "category": "ia",
+          "published_at": "2026-12-30T08:09:00+00:00",
+          "summary": "La récente inculpation, aux USA, de deux Normands d&#8217;une vingtaine d&#8217;années, n&#8217;est qu&#8217;un énième épisode de la saga ShinyHunters, ce groupe de pirates apparu en France en 2019, et qui n&#8217;a cessé depuis de s&#8217;étendre à l&#8217;international. Ces…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b17dacaee0d3",
+          "title": "Microsoft raconte comment les agents IA ont réécrit l’interface de Photos",
+          "source": "Next INpact",
+          "url": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
+          "category": "ia",
+          "published_at": "2026-12-30T07:01:54+00:00",
+          "summary": "Les agents IA ont écrit l&#8217;essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft, qui ont toutefois dû consacrer une bonne partie de l&#8217;année à mettre au point des outils pour vérifier le…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "2ff32f8f2304",
+          "title": "Baekhyun, Chen and Xiumin Will Split With EXO in Early 2027",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/",
+          "category": "ia",
+          "published_at": "2026-12-30T06:06:16+00:00",
+          "summary": "The three singers will officially split from the boyband with effect from Jan. 8.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "f64a76bc2768",
+          "title": "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
+          "category": "musique",
+          "published_at": "2026-12-30T05:15:57+00:00",
+          "summary": "Rodrigo takes out top spot on the final ARIA Albums Chart for 2026 with \"You Seem Pretty Sad For A Girl So In Love,\" and brings some festive cheer to the singles frame with “take me home (4 christmas).”",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e1ae240a6854",
+          "title": "LES PERFORMANCES 2026 DES ARTISTES DE LA MUSIQUE EN FRANCE",
+          "source": "SNEP",
+          "url": "https://snepmusique.com/chiffres-ressources/les-performances-2026/",
+          "category": "musique",
+          "published_at": "2026-12-30T04:55:02+00:00",
+          "summary": "The post LES PERFORMANCES 2026 DES ARTISTES DE LA MUSIQUE EN FRANCE appeared first on SNEP.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "1eae689d8d7d",
+          "title": "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+          "category": "ia",
+          "published_at": "2026-12-30T01:50:14+00:00",
+          "summary": "The \"Let's Get Loud\" singer gave fans a glimpse of her Christmas celebrations on TikTok, sharing festive dinner moments and gifts, including one particularly cheeky pair of socks.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "ee7ceee6ca05",
+          "title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
+          "category": "ia",
+          "published_at": "2026-12-30T00:30:00+00:00",
+          "summary": "Our top 10 picks for the best pairs of the year.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "articles": [
+        {
+          "id": "0d68e0a1dd34",
+          "title": "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/the-boyz-ju-haknyeon-reacts-court-wins-label-fight/",
+          "category": "musique",
+          "published_at": "2026-12-29T21:35:04+00:00",
+          "summary": "A Seoul court recently threw out a multimillion-dollar lawsuit filed by THE BOYZ member’s former label and ruled that a reporter's claims he paid for sex were false.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "6ce155ea9d0e",
+          "title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
+          "category": "musique",
+          "published_at": "2026-12-29T21:19:01+00:00",
+          "summary": "\"Here’s to 2027,\" she wrote on IG. \"Let’s see what else we got on the hard drive.\"",
+          "summary_type": "extrait source"
+        },
         {
           "id": "38b4cf8be2b4",
           "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
