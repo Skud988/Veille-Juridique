@@ -1,9 +1,184 @@
 {
-  "generated_at": "2027-01-01T16:44:25.117199+00:00",
+  "generated_at": "2027-01-02T15:22:01.701834+00:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "articles": [
+        {
+          "id": "24ea35e74714",
+          "title": "Départ d’Artémis III, essai de ravitaillement du Starship, baptême du feu de la fusée Maia : le calendrier des 10 missions spatiales cruciales à suivre en 2027",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2409059-artemis-iii-starship-fusee-maia-le-calendrier-des-10-missions-spatiales-a-suivre-en-2027.html",
+          "category": "ia",
+          "published_at": "2027-01-02T14:02:00+00:00",
+          "summary": "Répétition en orbite pour Artémis III, première station spatiale privée, télescope européen chasseur d’exoplanètes, retour d’échantillons d’un astéroïde… L’année 2027 s’annonce chargée. Voici les 10 grands rendez-vous spatiaux à surveiller.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "aac49ae88d2d",
+          "title": "Dolly Parton Is the 2027 Rose Parade’s Posthumous Grand Marshal: Here’s How to Watch the Annual Event Free Online",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/culture/product-recommendations/2027-pasadena-rose-parade-how-to-watch-free-online-1236414892/",
+          "category": "musique",
+          "published_at": "2027-01-02T14:00:00+00:00",
+          "summary": "For the first time in its history, the Rose Parade has been postponed due to severe weather. The parade will now air live on Saturday, Jan. 2, 2027, at 8 a.m. Here’s where to watch for free.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b239d5c3b707",
+          "title": "Amazon retire 130 € à l’Oura Ring 5, la bague connectée la plus compacte de la marque",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2411289-amazon-retire-130-e-a-loura-ring-5-la-bague-connectee-la-plus-compacte-de-la-marque.html",
+          "category": "ia",
+          "published_at": "2027-01-02T13:12:00+00:00",
+          "summary": "[Deal du jour] Juste à temps pour les bonnes résolutions de janvier, Amazon fait passer l'Oura Ring 5 de 429 € à 299 €. Sortie en juin 2026, la dernière bague connectée d'Oura perd ainsi 130 €.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a81807f36a7d",
+          "title": "Flock : Petit Best-of Vol.2",
+          "source": "Next INpact",
+          "url": "https://next.ink/274069/flock-petit-best-of-vol-2/",
+          "category": "ia",
+          "published_at": "2027-01-02T12:37:00+00:00",
+          "summary": "Et voici la seconde session de rétrospective pour cette année 2026, car il en fallait bien deux. Deux BD sont offertes directement sous vos yeux, pour les autres, il faudra jouer du clic sur les images titres correspondantes pour y accéder. Commençons par une leçon de vie. Car…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "58858bd5f367",
+          "title": "« Nous savons désormais qu’elle est vraie » : l’IA a aidé à prouver l’hypothèse de Riemann, le graal des maths, mais il faut encore réussir à l’expliquer",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/sciences/2409625-nous-savons-desormais-quelle-est-vraie-lia-a-aide-a-prouver-lhypothese-de-riemann-le-graal-des-maths-mais-il-faut-encore-reussir-a-lexpliquer.html",
+          "category": "ia",
+          "published_at": "2027-01-02T12:31:00+00:00",
+          "summary": "Le 20 novembre 2026, le mathématicien Levent Alpöge a annoncé avoir prouvé une généralisation de l’hypothèse de Riemann grâce au chatbot Claude. La vérification d’une preuve passe par la relecture des pairs, mais aussi par des assistants informatiques comme Lean. Alpöge…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "70e70955763b",
+          "title": "Rails bloqués, vols annulés, routes encombrées : le bilan de la tempête Éric au lendemain du Nouvel An",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2411665-rails-bloques-vols-annules-routes-encombrees-le-bilan-de-la-tempete-eric-au-lendemain-du-nouvel-an.html",
+          "category": "ia",
+          "published_at": "2027-01-02T10:54:21+00:00",
+          "summary": "La tempête Éric a couché entre 500 et 700 arbres sur les voies ferrées ce vendredi 1er janvier, et la SNCF rouvre ses lignes une par une ce samedi 2 janvier. Routes et aéroports ont aussi été touchés, mais moins fortement.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "513cc5e80961",
+          "title": "La SNCF annule des trains à cause de la tempête : comment savoir si mon train circule ?",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/1629410-la-sncf-annule-des-trains-a-cause-de-la-chaleur-comment-savoir-si-mon-train-circule.html",
+          "category": "ia",
+          "published_at": "2027-01-02T10:32:00+00:00",
+          "summary": "La tempête Éric a perturbé plusieurs lignes de la SNCF. Des suppressions de trains sont annoncées ce vendredi 1er et ce samedi 2 janvier 2027. Comment savoir si mon train est annulé ? Voilà comment vérifier si votre train est maintenu.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "9cac15b20046",
+          "title": "Optimus Gen 3 : Tesla montre ses robots jouant au foot, le web y voit deux humains déguisés",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2411649-optimus-gen-3-tesla-montre-ses-robots-jouant-au-foot-le-web-y-voit-deux-humains-deguises.html",
+          "category": "ia",
+          "published_at": "2027-01-02T09:40:34+00:00",
+          "summary": "Tesla a publié ce jeudi 31 décembre une vidéo de deux robots Optimus Gen 3 qui jouent au football, sans aucun pilotage humain selon la marque. Des milliers d'internautes y voient plutôt deux humains déguisés, mais aucune preuve n'appuie cette thèse à ce stade.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a56025441a44",
+          "title": "Plus de 9 400 Model Y en un mois : comment Tesla a terminé 2026 en trombe sur le marché français",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2411639-plus-de-9-400-model-y-en-un-mois-comment-tesla-a-termine-2026-en-trombe-sur-le-marche-francais.html",
+          "category": "ia",
+          "published_at": "2027-01-02T08:22:44+00:00",
+          "summary": "Tesla signe une fin d’année historique en France avec 13 752 immatriculations en décembre 2026. Le Model Y s’offre même la première place toutes motorisations confondues, loin devant la Renault Clio.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "26e708cf96fe",
+          "title": "Ces superbes dioramas de l’âge d’or de la PlayStation 1 sortent bientôt, et sont en précommande",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2305221-ces-superbes-dioramas-de-lage-dor-de-la-ps1-sortent-bientot-et-sont-en-precommande.html",
+          "category": "ia",
+          "published_at": "2027-01-02T08:10:00+00:00",
+          "summary": "[Précommande] Oui, ils sont magnifiques. Et oui, ils rendraient parfaitement bien sur une bibliothèque. Ces dioramas de l'histoire de la PS1 représentant des scènes de plusieurs jeux vidéo cultes de la console de Sony. Et en plus, ils ne sont pas si chers que ça. Que demander de…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "5fd197c7bc4b",
+          "title": "Un film d’animation Demon Slayer fait entièrement par IA, la fatigue qui s’installe dans WoW forever, et une mise à jour (très) attendue sur GTA 6, c’est le récap pop culture de la semaine",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2411225-un-film-danimation-demon-slayer-fait-entierement-par-ia-la-fatigue-qui-sinstalle-dans-wow-forever-et-une-mise-a-jour-tres-attendue-sur-gta-6-cest-le-recap-pop-culture-de-la-semaine.html",
+          "category": "ia",
+          "published_at": "2027-01-02T06:45:00+00:00",
+          "summary": "Un fan a réalisé un film Demon Slayer de 103 minutes entièrement à l'aide de l'IA générative, et ça n'a pas du tout plu à Sony, qui possède les droits de la licence. Le niveau 60 de World of Warcraft: Forever ne plaît pas non plus aux joueuses et aux joueurs, qui se lassent déjà…",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "e7484c69c6c7",
+          "title": "87 092 voitures électriques en décembre : un record historique en France, porté par Tesla et Renault",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/vroom/2411627-87-092-voitures-electriques-en-decembre-un-record-historique-en-france-porte-par-tesla-et-renault.html",
+          "category": "ia",
+          "published_at": "2027-01-02T05:53:50+00:00",
+          "summary": "Avec 87 092 immatriculations en décembre 2026, la voiture électrique pulvérise son record mensuel en France. Le Tesla Model Y domine encore, mais la bataille fait rage derrière lui avec des volumes qui n’ont plus rien à voir avec les années précédentes.",
+          "summary_type": "extrait source"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "articles": [
+        {
+          "id": "2e59397f8ff6",
+          "title": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
+          "category": "ia",
+          "published_at": "2027-01-01T23:28:46+00:00",
+          "summary": "New Year's Day brought the trailer and official release date for the upcoming Jeff Feuerzeig-directed film chronicling the band's career.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "a6f49a6fdbbb",
+          "title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
+          "category": "ia",
+          "published_at": "2027-01-01T20:49:29+00:00",
+          "summary": "The Odyssey star has previously cited Swift as an inspiration.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "46aaf21ea653",
+          "title": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
+          "category": "ia",
+          "published_at": "2027-01-01T19:15:22+00:00",
+          "summary": "The pop star's post follows a year-end email update she sent to fans on New Year’s Eve.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "fd60c997d525",
+          "title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/",
+          "category": "ia",
+          "published_at": "2027-01-01T17:55:52+00:00",
+          "summary": "The singer shared the exciting news on New Year’s Eve.",
+          "summary_type": "extrait source"
+        },
+        {
+          "id": "b842eae2a600",
+          "title": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026",
+          "source": "Numerama",
+          "url": "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html",
+          "category": "ia",
+          "published_at": "2027-01-01T17:13:00+00:00",
+          "summary": "2026 n'a pas été qu'une année de crises et de hausses de prix : plusieurs épisodes majeurs ont rythmé l'année. Numerama vous propose une sélection des 7 réussites qui ont marqué l'année des nouvelles technologies. Un autre article est consacré aux ratés de l'année.",
+          "summary_type": "extrait source"
+        },
         {
           "id": "685dc394a390",
           "title": "2026, l’année où des petits points rouges perdus au fond de l’Univers ont fasciné les astronomes",
